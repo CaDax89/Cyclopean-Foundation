@@ -1,6 +1,7 @@
 {
     "name": "Cyclopean Foundations Revised",
     "id": "aa924fd4-6423-4468-8e82-b90701814cd2",
+    "version": 1,
     "icon": "./images/Cyclopean Foundations.png",
     "meta": {
         "dirty": [],
@@ -17,7 +18,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>The brutish man charges at you with single-minded fury, but you haven't found the missing ship just to cut and run now.  His talents prove no match for yours, and within a minute, the man lies on his back on the ship's deck, groaning and clutching his head with both hands.  With witnesses hard to come by, you demand that the man tell everything he knows.  The man thrashes for a moment, and his eyes snap open with a roar.  \"The dreamer stirs!  In stone it lies dead, with stone shall it awaken!\"  He spews a series of words that you can't even begin to identify until finally his eyes roll backward and he drops back unconscious, twitching lightly.  Is this man possessed?  A fanatic?  Both?  You can only assume that he is a sailor based on his tattoos and clothing, but he is clearly more than that.  His work on the ship served some darker power, willing or otherwise.</blockquote>\nAdd this card to the victory display and remember that you \"subdued the attacker.\"\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nThe brutish man charges at you with single-minded fury, but you haven't found the missing ship just to cut and run now.  His talents prove no match for yours, and within a minute, the man lies on his back on the ship's deck, groaning and clutching his head with both hands.  With witnesses hard to come by, you demand that the man tell everything he knows.  The man thrashes for a moment, and his eyes snap open with a roar.  \"The dreamer stirs!  In stone it lies dead, with stone shall it awaken!\"  He spews a series of words that you can't even begin to identify until finally his eyes roll backward and he drops back unconscious, twitching lightly.  Is this man possessed?  A fanatic?  Both?  You can only assume that he is a sailor based on his tattoos and clothing, but he is clearly more than that.  His work on the ship served some darker power, willing or otherwise.\n:::\nAdd this card to the victory display and remember that you \"subdued the attacker.\"\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -499,7 +500,7 @@
             "back": {
                 "name": "Up the River",
                 "index": "1b",
-                "text": "<blockquote>There's no shortage of palms waiting to be greased, but you manage to weed out the irrelevant information from the parts that actually point you in the right direction.  Several sailors saw the Myra Louise sail into Arkham last night, but it sailed straight through Arkham further upriver without making any stops.</blockquote>\nEach investigator loses all of their clues.  Reveal each <t>Arkham</t> location, then remove all clues from each location in play.\nPut the set-aside Main Deck, Wheelhouse, and Engine Room locations into play.\nRemove the Unfriendly Ports encounter set from the game.  Shuffle the encounter deck if it was searched.  This set is indicated by the following icon:\n<center><image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\13 - Icons\\Unfriendly Ports.png\" 0.35in>",
+                "text": "::: blockquote\nThere's no shortage of palms waiting to be greased, but you manage to weed out the irrelevant information from the parts that actually point you in the right direction.  Several sailors saw the Myra Louise sail into Arkham last night, but it sailed straight through Arkham further upriver without making any stops.\n:::\nEach investigator loses all of their clues.  Reveal each <t>Arkham</t> location, then remove all clues from each location in play.\nPut the set-aside Main Deck, Wheelhouse, and Engine Room locations into play.\nRemove the Unfriendly Ports encounter set from the game.  Shuffle the encounter deck if it was searched.  This set is indicated by the following icon:\n::: center\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\13 - Icons\\Unfriendly Ports.png\" 0.35in>",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -526,7 +527,7 @@
             "back": {
                 "name": "Dark Deeds at Work",
                 "index": "2b",
-                "text": "<blockquote>You move cautiously up the gangplank to the Myra Louise's deck and peer over the railing.  On the opposite side, a towering man hoists a body in an expensive suit and hurls it over the side of the ship.  You crane your head up to get a good look at the body, but it's just enough for the man to spot you as he turns back toward the ship.\n\"Who the hell're you?!\" he bellows, advancing toward you with powerful strides.</blockquote>\nSpawn the set-aside Bill Bledsoe at the Main Deck.",
+                "text": "::: blockquote\nYou move cautiously up the gangplank to the Myra Louise's deck and peer over the railing.  On the opposite side, a towering man hoists a body in an expensive suit and hurls it over the side of the ship.  You crane your head up to get a good look at the body, but it's just enough for the man to spot you as he turns back toward the ship.\n\"Who the hell're you?!\" he bellows, advancing toward you with powerful strides.\n:::\nSpawn the set-aside Bill Bledsoe at the Main Deck.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -553,7 +554,7 @@
             "back": {
                 "name": "Only Just Begun",
                 "index": "3b",
-                "text": "<blockquote>Your search of the Myra Louise has provided some very strange insights, but there's no sign of the actual cargo you were hired to find.  You decide to retreat with the information you've gathered to figure out where to try next.</blockquote>\n(<resolution><b>R3</b>)",
+                "text": "::: blockquote\nYour search of the Myra Louise has provided some very strange insights, but there's no sign of the actual cargo you were hired to find.  You decide to retreat with the information you've gathered to figure out where to try next.\n:::\n(<resolution><b>R3</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -578,7 +579,7 @@
             "back": {
                 "name": "Sheets of Rain",
                 "index": "1b",
-                "text": "<blockquote>A sudden surge in wind brings the approaching storm in force.  Rain plasters you all at once, and the gale nearly pushes you off balance.  You brace yourself against the storm and push on, determined not to let the weather end your investigation early.</blockquote>\nSearch the encounter deck and discard pile for a copy of Driving Rain and put it into play.  Shuffle the encounter deck if it was searched.",
+                "text": "::: blockquote\nA sudden surge in wind brings the approaching storm in force.  Rain plasters you all at once, and the gale nearly pushes you off balance.  You brace yourself against the storm and push on, determined not to let the weather end your investigation early.\n:::\nSearch the encounter deck and discard pile for a copy of Driving Rain and put it into play.  Shuffle the encounter deck if it was searched.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -603,7 +604,7 @@
             "back": {
                 "name": "Webbed Hands and      Razor Teeth",
                 "index": "2b",
-                "text": "<blockquote>From out of the water rises a grotesque figure, skin shining from any nearby lights.  Its posture and rapid approach clearly show the creature's intentions of attacking you.  You scramble to defend yourself against this added menace.</blockquote>\nSearch the encounter deck and discard pile for a <t>Deep One</t>or <t>Hybrid</t>enemy and spawn it at the lead investigator's location (2 enemies instead if there are 3 or 4 investigators in the game).  Shuffle the encounter deck if it was searched.",
+                "text": "::: blockquote\nFrom out of the water rises a grotesque figure, skin shining from any nearby lights.  Its posture and rapid approach clearly show the creature's intentions of attacking you.  You scramble to defend yourself against this added menace.\n:::\nSearch the encounter deck and discard pile for a <t>Deep One</t>or <t>Hybrid</t>enemy and spawn it at the lead investigator's location (2 enemies instead if there are 3 or 4 investigators in the game).  Shuffle the encounter deck if it was searched.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -628,7 +629,7 @@
             "back": {
                 "name": "Flashes of Nightmare",
                 "index": "3b",
-                "text": "<blockquote>Your endurance finally peaks between the fearsome attackers, battering weather, and waves of pain inside your mind.  You collapse down in agony, unable to keep up your search any longer.</blockquote>\nEach investigator is defeated and takes 1 physical or mental trauma (your choice).",
+                "text": "::: blockquote\nYour endurance finally peaks between the fearsome attackers, battering weather, and waves of pain inside your mind.  You collapse down in agony, unable to keep up your search any longer.\n:::\nEach investigator is defeated and takes 1 physical or mental trauma (your choice).",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -680,7 +681,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>After a few tense minutes of reassurance, you manage to calm the stoker, but you find some difficulty in speaking with him.  His thick accent and broken grammar show that he hasn't been in America for very long.  The man collapses to his seat and rubs his forehead with tearful relief.  \"You are... save me from them.  Men with guns.  They say to stand at corner.  Not let us talk.  I hear sound of them take cargo.\"  The stoker licks his dry lips as he tries to focus his memories.  \"Boat stop and we wait long time.  Then... air turn... waves.  Strange sight and sound.  Then... monsters come.  Fight men with guns.  I hide in coal, but... friends not fast.\"  He looks to the bodies of his former crewmates and makes the sign of the cross.  You comfort the man and assure him of his safety while making a mental note of what happened to the ship's cargo.</blockquote>\nAdd this card to the victory display and remember that you \"talked to a survivor.\"\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nAfter a few tense minutes of reassurance, you manage to calm the stoker, but you find some difficulty in speaking with him.  His thick accent and broken grammar show that he hasn't been in America for very long.  The man collapses to his seat and rubs his forehead with tearful relief.  \"You are... save me from them.  Men with guns.  They say to stand at corner.  Not let us talk.  I hear sound of them take cargo.\"  The stoker licks his dry lips as he tries to focus his memories.  \"Boat stop and we wait long time.  Then... air turn... waves.  Strange sight and sound.  Then... monsters come.  Fight men with guns.  I hide in coal, but... friends not fast.\"  He looks to the bodies of his former crewmates and makes the sign of the cross.  You comfort the man and assure him of his safety while making a mental note of what happened to the ship's cargo.\n:::\nAdd this card to the victory display and remember that you \"talked to a survivor.\"\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -1124,7 +1125,7 @@
             "back": {
                 "name": "Someone Else's Problem",
                 "index": "1b",
-                "text": "<blockquote>As you mingle with the other socialites and criminals, it quickly becomes apparent that the auction has a lot going on beneath the surface.  Mixed into the crowds are several dark figures that keep trying to corner and eliminate you, and you're not even sure if they're with the O'Bannions or not.  However, between the action, you are able to observe yet another out-of-place figure.  Tips from other patrons help you to identify a member of the Sheldon Gang – one of the O'Bannions' rivals – casing the auction house.  You pass this tip to the O'Bannion sentries, who advance into the crowd, leaving you free access to the back rooms.  Duty is one thing, but bad blood is another.</blockquote>\nReveal Service Corridor and put the set-aside Storage Vault location into play.",
+                "text": "::: blockquote\nAs you mingle with the other socialites and criminals, it quickly becomes apparent that the auction has a lot going on beneath the surface.  Mixed into the crowds are several dark figures that keep trying to corner and eliminate you, and you're not even sure if they're with the O'Bannions or not.  However, between the action, you are able to observe yet another out-of-place figure.  Tips from other patrons help you to identify a member of the Sheldon Gang – one of the O'Bannions' rivals – casing the auction house.  You pass this tip to the O'Bannion sentries, who advance into the crowd, leaving you free access to the back rooms.  Duty is one thing, but bad blood is another.\n:::\nReveal Service Corridor and put the set-aside Storage Vault location into play.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -1151,7 +1152,7 @@
             "back": {
                 "name": "The Warped Idol",
                 "index": "2b",
-                "text": "<blockquote>Your search through the auction storage grows steadily more frustrating.  Actual tons of artifacts are nowhere to be found, and you keep grappling with some strange force that threatens to eject you from the storage room entirely.  As you move to lift another crate, a small bundle slides off and drops to the ground.  Your eye catches the word \"Mycenae\" stamped across the paper, and you immediately seize and unwrap it.  Beneath the waxed paper is a curious stone object, about the size of a bottle, carved into an unrecognizable shape.  The figurine proves difficult to hold, as its contours do not match up to what you see before you.  You don't have much time to examine the object before the sound of echoing footsteps brings you back to the present.  There will be time for study later, and there are more unanswered questions to consider.</blockquote>\nChoose an investigator to take control of the set-aside Warped Idol.  For the remainder of the scenario, this asset does not take up any slots.\nAdd a <tablet> token to the chaos bag for the remainder of the campaign.\nSpawn the set-aside O'Bannion Sentry at Service Corridor.  Put the set-aside Broker's Office into play.",
+                "text": "::: blockquote\nYour search through the auction storage grows steadily more frustrating.  Actual tons of artifacts are nowhere to be found, and you keep grappling with some strange force that threatens to eject you from the storage room entirely.  As you move to lift another crate, a small bundle slides off and drops to the ground.  Your eye catches the word \"Mycenae\" stamped across the paper, and you immediately seize and unwrap it.  Beneath the waxed paper is a curious stone object, about the size of a bottle, carved into an unrecognizable shape.  The figurine proves difficult to hold, as its contours do not match up to what you see before you.  You don't have much time to examine the object before the sound of echoing footsteps brings you back to the present.  There will be time for study later, and there are more unanswered questions to consider.\n:::\nChoose an investigator to take control of the set-aside Warped Idol.  For the remainder of the scenario, this asset does not take up any slots.\nAdd a <tablet> token to the chaos bag for the remainder of the campaign.\nSpawn the set-aside O'Bannion Sentry at Service Corridor.  Put the set-aside Broker's Office into play.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -1178,7 +1179,7 @@
             "back": {
                 "name": "Close the Deal",
                 "index": "3b",
-                "text": "<b>If there are at least 1<investigator> clues on Nora Shanley:</b>\n<blockquote>After minutes of pleading and badgering, the woman lets out an exasperated exhale of smoke.  \"Alright, alright, fine.  I've seen a lot of stupid people mess with the O'Bannions before, but this has got to take the cake.  I want to hear your reason for all this, and it had better be a good one.\"</blockquote>\n(<resolution><b>R2</b>)\n<b>Otherwise:</b>\n<blockquote>You make for the exits as discreetly as possible, but the O'Bannions catch sight of you leaving the backroom on your way out.  The gangsters look far angrier than you expected, and a bit worn out, giving you a small advantage in the race for the front door.</blockquote>\n(<resolution><b>R1</b>)",
+                "text": "<b>If there are at least 1<investigator> clues on Nora Shanley:</b>\n::: blockquote\nAfter minutes of pleading and badgering, the woman lets out an exasperated exhale of smoke.  \"Alright, alright, fine.  I've seen a lot of stupid people mess with the O'Bannions before, but this has got to take the cake.  I want to hear your reason for all this, and it had better be a good one.\"\n:::\n(<resolution><b>R2</b>)\n<b>Otherwise:</b>\n::: blockquote\nYou make for the exits as discreetly as possible, but the O'Bannions catch sight of you leaving the backroom on your way out.  The gangsters look far angrier than you expected, and a bit worn out, giving you a small advantage in the race for the front door.\n:::\n(<resolution><b>R1</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -1205,7 +1206,7 @@
             "back": {
                 "name": "One Final Bid",
                 "index": "1b",
-                "text": "<blockquote>\"Ladies and gentlemen, this concludes tonight's auction.\"  The auctioneer bangs his gavel a final time before stepping down from the lectern, the abruptness leaving the bidders in a slight uproar.  The O'Bannions rush through the final transactions and herd the rest toward the exits.  With no further business, your presence here will only be tolerated a short while longer.</blockquote>",
+                "text": "::: blockquote\n\"Ladies and gentlemen, this concludes tonight's auction.\"  The auctioneer bangs his gavel a final time before stepping down from the lectern, the abruptness leaving the bidders in a slight uproar.  The O'Bannions rush through the final transactions and herd the rest toward the exits.  With no further business, your presence here will only be tolerated a short while longer.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -1231,7 +1232,7 @@
             "back": {
                 "name": "Past Due",
                 "index": "2b",
-                "text": "<blockquote>Before you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"</blockquote>\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
+                "text": "::: blockquote\nBefore you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"\n:::\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -1257,7 +1258,7 @@
             "back": {
                 "name": "Past Due",
                 "index": "2b",
-                "text": "<blockquote>Before you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"</blockquote>\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
+                "text": "::: blockquote\nBefore you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"\n:::\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -1743,7 +1744,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>The final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n</blockquote>\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n<center><b>Victory 2.</b>",
+                "text": "::: blockquote\nThe final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n:::\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n::: center\n<b>Victory 2.</b>",
                 "type": "story",
                 "victory": "Victory 2."
             },
@@ -1777,7 +1778,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>The final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n</blockquote>\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n<center><b>Victory 2.</b>",
+                "text": "::: blockquote\nThe final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n:::\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n::: center\n<b>Victory 2.</b>",
                 "type": "story",
                 "victory": "Victory 2."
             },
@@ -2094,7 +2095,7 @@
             "back": {
                 "name": "Best Laid Plans",
                 "index": "1b",
-                "text": "<blockquote>Finally, the fog of deception surrounding the expedition is beginning to lift.  With the evidence you've gathered, you make your departure from the manor, sparing one final moment of silence for the murdered financier.</blockquote>\nIf the investigators found 5 or fewer pieces of evidence in Wycliffe's manor, (<resolution><b>R2</b>).\nIf the investigators found all 6 pieces of evidence in Wycliffe's manor, (<resolution><b>R3</b>).",
+                "text": "::: blockquote\nFinally, the fog of deception surrounding the expedition is beginning to lift.  With the evidence you've gathered, you make your departure from the manor, sparing one final moment of silence for the murdered financier.\n:::\nIf the investigators found 5 or fewer pieces of evidence in Wycliffe's manor, (<resolution><b>R2</b>).\nIf the investigators found all 6 pieces of evidence in Wycliffe's manor, (<resolution><b>R3</b>).",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -2120,7 +2121,7 @@
             "back": {
                 "name": "The Professionals",
                 "index": "1b",
-                "text": "<blockquote>Footsteps sound from the front of the manor as a trio of dark suited men enter.  They say nothing, but observe for a moment before unpacking weapons and other tools from a briefcase.  The other agents within the manor all give them a wide berth with a clear deference of rank as the three men set to work.</blockquote>\nSpawn the set-aside Tick Tock Men at Entry Hall.  Shuffle the encounter discard pile back into the encounter deck.",
+                "text": "::: blockquote\nFootsteps sound from the front of the manor as a trio of dark suited men enter.  They say nothing, but observe for a moment before unpacking weapons and other tools from a briefcase.  The other agents within the manor all give them a wide berth with a clear deference of rank as the three men set to work.\n:::\nSpawn the set-aside Tick Tock Men at Entry Hall.  Shuffle the encounter discard pile back into the encounter deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -2146,7 +2147,7 @@
             "back": {
                 "name": "Cleaning House",
                 "index": "1b",
-                "text": "<blockquote>All at once, a great commotion sounds from the front of the house.  Men in dark suits file inside with weapons drawn and other tools at hand.  They spread throughout the manor with driven purpose, working to erase everything you're working toward.  Your interference has become a priority problem to these men.</blockquote>\nPut the set-aside Tick Tock Men into play next to the agenda deck.  Shuffle the encounter discard pile back into the encounter deck.",
+                "text": "::: blockquote\nAll at once, a great commotion sounds from the front of the house.  Men in dark suits file inside with weapons drawn and other tools at hand.  They spread throughout the manor with driven purpose, working to erase everything you're working toward.  Your interference has become a priority problem to these men.\n:::\nPut the set-aside Tick Tock Men into play next to the agenda deck.  Shuffle the encounter discard pile back into the encounter deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -2173,7 +2174,7 @@
             "back": {
                 "name": "Never Happened",
                 "index": "2b",
-                "text": "<blockquote>For the first time all night, through all the commotion and violence, you hear a brief silence.  And then, a door slams shut.  Footsteps grow louder toward you.  Another door slams, and more footsteps join the first.  Louder and closer, more footsteps and more slamming doors.  You flee the mansion just ahead of a hail of bullets that stream after you, one of them striking your shoulder in the escape.</blockquote>\nEach undefeated investigator who has not resigned is defeated and takes a physical trauma.",
+                "text": "::: blockquote\nFor the first time all night, through all the commotion and violence, you hear a brief silence.  And then, a door slams shut.  Footsteps grow louder toward you.  Another door slams, and more footsteps join the first.  Louder and closer, more footsteps and more slamming doors.  You flee the mansion just ahead of a hail of bullets that stream after you, one of them striking your shoulder in the escape.\n:::\nEach undefeated investigator who has not resigned is defeated and takes a physical trauma.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -2978,7 +2979,7 @@
             "back": {
                 "name": "Into the Grand Lodge",
                 "index": "1b",
-                "text": "<b>If Luther Lynch is in the victory display:</b>\n<blockquote>With the situation as urgent as it is, you decide that it isn't worth trying to explain yourself.  The man could be a cultist, for all you know, and is preventing your passage.  After a brief struggle, you render him unconscious and proceed further into temple.</blockquote>\nShuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.\n<b>If the investigators parleyed with Luther Lynch:</b>\n<blockquote>Something about the imposing man strikes you as being more principled than the assailants you've encountered.  You show the man that you mean to help the masonic order and quickly explain some of the threats that you seek to prevent.  He looks back to the temple interior in thought before he slowly nods and stands to let you pass.  \"It is my duty to defend the grand lodge from those who seek to do it harm,\" he finally utters, \"and though you are uninitiated, you will help me perform this duty if I allow you to pass.\"</blockquote>\nDisengage Luther Lynch and flip him to his story asset side.  Shuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.",
+                "text": "<b>If Luther Lynch is in the victory display:</b>\n::: blockquote\nWith the situation as urgent as it is, you decide that it isn't worth trying to explain yourself.  The man could be a cultist, for all you know, and is preventing your passage.  After a brief struggle, you render him unconscious and proceed further into temple.\n:::\nShuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.\n<b>If the investigators parleyed with Luther Lynch:</b>\n::: blockquote\nSomething about the imposing man strikes you as being more principled than the assailants you've encountered.  You show the man that you mean to help the masonic order and quickly explain some of the threats that you seek to prevent.  He looks back to the temple interior in thought before he slowly nods and stands to let you pass.  \"It is my duty to defend the grand lodge from those who seek to do it harm,\" he finally utters, \"and though you are uninitiated, you will help me perform this duty if I allow you to pass.\"\n:::\nDisengage Luther Lynch and flip him to his story asset side.  Shuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -3003,7 +3004,7 @@
             "back": {
                 "name": "One Down",
                 "index": "2b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n<blockquote>The man collapses down, but one last expression of accomplishment lingers on his face before he expires.  These traitors are fanatically devoted to their cause to the point where death means nothing to them.  Worse yet, the temple is still rife with saboteurs, which can only mean that there is at least one more traitor commanding them.</blockquote>\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n<blockquote>Your target suddenly cuts and runs, surprisingly nimbly for his age, and disappears around a corner.  You attempt to pursue, but you find nothing but an empty hallway as you round the same corner.  Despite his disappearance, his agents continue their attacks on you, which must mean there is at least one more traitor still within the grand lodge giving them directions.</blockquote>\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
+                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nThe man collapses down, but one last expression of accomplishment lingers on his face before he expires.  These traitors are fanatically devoted to their cause to the point where death means nothing to them.  Worse yet, the temple is still rife with saboteurs, which can only mean that there is at least one more traitor commanding them.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n::: blockquote\nYour target suddenly cuts and runs, surprisingly nimbly for his age, and disappears around a corner.  You attempt to pursue, but you find nothing but an empty hallway as you round the same corner.  Despite his disappearance, his agents continue their attacks on you, which must mean there is at least one more traitor still within the grand lodge giving them directions.\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -3028,7 +3029,7 @@
             "back": {
                 "name": "Second Strike",
                 "index": "3b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n<blockquote>The second traitor falls back with a gurgle, twitching and attempting to summon his strength for one final struggle, but failing.  The infiltrators continue to stalk the halls in the silence after his death, which means there is yet another commander to quash.</blockquote>\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n<blockquote>You can't pin the second traitor down in time before he disappears in what can only be described as a crack in space.  The cultist followers still rally inside the temple, which can only mean that there is another rat to sniff out.</blockquote>\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
+                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nThe second traitor falls back with a gurgle, twitching and attempting to summon his strength for one final struggle, but failing.  The infiltrators continue to stalk the halls in the silence after his death, which means there is yet another commander to quash.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n::: blockquote\nYou can't pin the second traitor down in time before he disappears in what can only be described as a crack in space.  The cultist followers still rally inside the temple, which can only mean that there is another rat to sniff out.\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -3053,7 +3054,7 @@
             "back": {
                 "name": "Rule of Three",
                 "index": "4b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n<blockquote>With a final blow, the third traitor falls slain, and a stark silence washes over the grand lodge.  Without leadership remaining at the temple, the cult agents have no doubt moved on to other pursuits, which leaves you to figure out just what those pursuits may be.</blockquote>\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n(<resolution><b>R3)\n<b>Otherwise:</b>\n<blockquote>The third traitor vanishes, disappearing between ripples of air.  Their mastery of the spatial warping power have proved to be an infuriating obstacle, though you find yourself standing in silent halls.  The cult has retreated, but where to and for what purpose?</blockquote>\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.\n(<resolution><b>R3)",
+                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nWith a final blow, the third traitor falls slain, and a stark silence washes over the grand lodge.  Without leadership remaining at the temple, the cult agents have no doubt moved on to other pursuits, which leaves you to figure out just what those pursuits may be.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n(<resolution><b>R3)\n<b>Otherwise:</b>\n::: blockquote\nThe third traitor vanishes, disappearing between ripples of air.  Their mastery of the spatial warping power have proved to be an infuriating obstacle, though you find yourself standing in silent halls.  The cult has retreated, but where to and for what purpose?\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.\n(<resolution><b>R3)",
                 "type": "act_back"
             },
             "encounter_number": "8",
@@ -3079,7 +3080,7 @@
             "back": {
                 "name": "Spatial Stirring",
                 "index": "1b",
-                "text": "<b>If there are 3 cards in the Traitor Deck:</b>\n<blockquote>A vibration ripples through the air, not physically harming you but changing the atmosphere ever so slightly.  Without your interference, this will likely be the mere beginning of something far worse.</blockquote>\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her deck: That investigator discards 1 additional card.\"\n<b>Otherwise:</b>\n<blockquote>With the exposures already beginning, the remaining traitors are keeping their intentions masked.  If you weren't considered a threat before, you certainly are now.</blockquote>",
+                "text": "<b>If there are 3 cards in the Traitor Deck:</b>\n::: blockquote\nA vibration ripples through the air, not physically harming you but changing the atmosphere ever so slightly.  Without your interference, this will likely be the mere beginning of something far worse.\n:::\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her deck: That investigator discards 1 additional card.\"\n<b>Otherwise:</b>\n::: blockquote\nWith the exposures already beginning, the remaining traitors are keeping their intentions masked.  If you weren't considered a threat before, you certainly are now.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -3105,7 +3106,7 @@
             "back": {
                 "name": "Profane Prayers",
                 "index": "2b",
-                "text": "<b>If there are 2 or more cards in the Traitor Deck:</b>\n<blockquote>Whispers part the still air of the temple.  They are not uttered in any language devised by human minds, and send goose-bumps over your skin at the very sound of their syllables.  Now you begin to see the deeper source of this madness.</blockquote>\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her hand: That investigator discards 1 additional card.\"\n<b>Otherwise: </b>\n<blockquote>With more of the officers unmasked as infiltrators, you have inspired hesitation in the enemy.  Whatever immortal force they serve, they are still mortal servants, and their dark work cannot be completed if you dispatch them all here and now.</blockquote>",
+                "text": "<b>If there are 2 or more cards in the Traitor Deck:</b>\n::: blockquote\nWhispers part the still air of the temple.  They are not uttered in any language devised by human minds, and send goose-bumps over your skin at the very sound of their syllables.  Now you begin to see the deeper source of this madness.\n:::\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her hand: That investigator discards 1 additional card.\"\n<b>Otherwise: </b>\n::: blockquote\nWith more of the officers unmasked as infiltrators, you have inspired hesitation in the enemy.  Whatever immortal force they serve, they are still mortal servants, and their dark work cannot be completed if you dispatch them all here and now.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -3131,7 +3132,7 @@
             "back": {
                 "name": "Back into Obscurity",
                 "index": "3b",
-                "text": "<blockquote>Another force wracks your brain, like an echo of the first ripple but much stronger, and you feel your psyche being stretched and sheared.  You endure the pain for minutes on end until finally you collapse, utterly bewildered.  This must have been the final effort from the traitors to incapacitate you and give themselves a further advantage.  Unfortunately, it worked.</blockquote>\nEach investigator who has not resigned is defeated and suffers a mental trauma.",
+                "text": "::: blockquote\nAnother force wracks your brain, like an echo of the first ripple but much stronger, and you feel your psyche being stretched and sheared.  You endure the pain for minutes on end until finally you collapse, utterly bewildered.  This must have been the final effort from the traitors to incapacitate you and give themselves a further advantage.  Unfortunately, it worked.\n:::\nEach investigator who has not resigned is defeated and suffers a mental trauma.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -3177,7 +3178,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Glen Conroy pulls a jeweled knife from inside his blazer and raises it threateningly as he backs away.  Amid the standoff, he barks to his nearby minions to retrieve hidden caches of valuable weapons and artifacts scattered around the building.  His preparations will be a problem.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Glen Conroy and this card from the game.",
+                "text": "::: blockquote\nGlen Conroy pulls a jeweled knife from inside his blazer and raises it threateningly as he backs away.  Amid the standoff, he barks to his nearby minions to retrieve hidden caches of valuable weapons and artifacts scattered around the building.  His preparations will be a problem.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Glen Conroy and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -3213,7 +3214,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Hector Sutton's eyes scan around you, as if focusing on something that did not exist in this reality.  He cracks his cane on a nearby pillar and the world seems to fold together at that point, shortening space.  Your brain rejects what it sees, but the man is ready to slow you down personally.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Hector Sutton and this card from the game.",
+                "text": "::: blockquote\nHector Sutton's eyes scan around you, as if focusing on something that did not exist in this reality.  He cracks his cane on a nearby pillar and the world seems to fold together at that point, shortening space.  Your brain rejects what it sees, but the man is ready to slow you down personally.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Hector Sutton and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -3248,7 +3249,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Paul Kellerman slinks back to the edges of the room, signalling his subordinates within the building.  The obstacles and attacks against you will be harder to avoid as long as he remains to coordinate them.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove\nPaul Kellerman and this card from the game.",
+                "text": "::: blockquote\nPaul Kellerman slinks back to the edges of the room, signalling his subordinates within the building.  The obstacles and attacks against you will be harder to avoid as long as he remains to coordinate them.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove\nPaul Kellerman and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -3283,7 +3284,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Rodney Duvall's posture loosens, but his sharp eyes stay fixed upon you, a glint of malice beginning to rise behind them.  His slight smile remains, but he says nothing as he takes a handgun from his coat pocket.  He is ready -- eager even -- to end this deception and resume his duty of wholesale murder.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Rodney Duvall and this card from the game.",
+                "text": "::: blockquote\nRodney Duvall's posture loosens, but his sharp eyes stay fixed upon you, a glint of malice beginning to rise behind them.  His slight smile remains, but he says nothing as he takes a handgun from his coat pocket.  He is ready -- eager even -- to end this deception and resume his duty of wholesale murder.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Rodney Duvall and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -3370,7 +3371,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Ulysses Hill stands proudly as cult agitators around the building all call to him to lead them in prayer.  The man obliges at once, shutting his eyes and mouthing foul words which you know in your heart to be profane.  This fanaticism fuels your enemies and drives them to horrors you can only guess at.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Ulysses Hill and this card from the game.",
+                "text": "::: blockquote\nUlysses Hill stands proudly as cult agitators around the building all call to him to lead them in prayer.  The man obliges at once, shutting his eyes and mouthing foul words which you know in your heart to be profane.  This fanaticism fuels your enemies and drives them to horrors you can only guess at.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Ulysses Hill and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -3405,7 +3406,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Wallace Thorpe utters unearthly syllables and a faint blue glow begins to emanate around him.  The man regards you cautiously, gauging whether or not you will make the first move or if he will, still a patient foe after being unmasked.</blockquote>\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Wallace Thorpe and this card from the game.",
+                "text": "::: blockquote\nWallace Thorpe utters unearthly syllables and a faint blue glow begins to emanate around him.  The man regards you cautiously, gauging whether or not you will make the first move or if he will, still a patient foe after being unmasked.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Wallace Thorpe and this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -4631,7 +4632,7 @@
                     "circle",
                     "square"
                 ],
-                "flavor_text": "\"Every ship is a romantic object, except that we sail in. Embark, and the romance quits our vessel,\nand hangs on every other sail in the horizon.\"\n<right>-- Ralph Waldo Emerson",
+                "flavor_text": "\"Every ship is a romantic object, except that we sail in. Embark, and the romance quits our vessel,\nand hangs on every other sail in the horizon.\"\n::: right\n-- Ralph Waldo Emerson",
                 "illustration": "./images/Harbor - Guillem H Pongiluppi.jpg",
                 "illustrator": "Illus. Guillem H. Pongiluppi",
                 "level": "None",
@@ -4672,7 +4673,7 @@
             "back": {
                 "name": "Kingsport to Las Palmas",
                 "index": "1b",
-                "text": "<blockquote>You settle down in one of the small rooms reserved for the rare passenger that books a trip on the private steamboat.  You hope that the steamer will outpace your pursuers and give you a solid lead to Singapore.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Las Palmas</t>locations into play.\n<i>(Location placement on page 19 in the Campaign Guide.)</i>\nPut the set-aside Poisoned Supplies! story card into play next to the act deck.",
+                "text": "::: blockquote\nYou settle down in one of the small rooms reserved for the rare passenger that books a trip on the private steamboat.  You hope that the steamer will outpace your pursuers and give you a solid lead to Singapore.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Las Palmas</t>locations into play.\n<i>(Location placement on page 19 in the Campaign Guide.)</i>\nPut the set-aside Poisoned Supplies! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "3",
@@ -4699,7 +4700,7 @@
             "back": {
                 "name": "Kingsport to Gibraltar",
                 "index": "1b",
-                "text": "<blockquote>You close the door to your cabin and collapse onto the bed with a sigh of relief.  You can't be sure how many enemy agents are concealed among the passengers, but you have some consolation in your private room.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Gibraltar</t>locations into play.\n<i>(Location placement on page 21 in the Campaign Guide.)</i>\nPut the set-aside Harbor Blockade! story card into play next to the act deck.",
+                "text": "::: blockquote\nYou close the door to your cabin and collapse onto the bed with a sigh of relief.  You can't be sure how many enemy agents are concealed among the passengers, but you have some consolation in your private room.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Gibraltar</t>locations into play.\n<i>(Location placement on page 21 in the Campaign Guide.)</i>\nPut the set-aside Harbor Blockade! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "4",
@@ -4725,7 +4726,7 @@
             "back": {
                 "name": "Kingsport to Colón",
                 "index": "1b",
-                "text": "<blockquote>Cargo ships don't often carry passengers, but you offer the captain more than enough to cover your fare to Panama, and he grants you a spot in the crew's hammocks.  It's hardly first class, but you hope your enemies aren't counting on it.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Colón</t>locations into play.\n<i>(Location placement on page 22 in the Campaign Guide.)</i>\nPut the set-aside Ambush in the Canal! story card into play next to the act deck.",
+                "text": "::: blockquote\nCargo ships don't often carry passengers, but you offer the captain more than enough to cover your fare to Panama, and he grants you a spot in the crew's hammocks.  It's hardly first class, but you hope your enemies aren't counting on it.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Kingsport</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Kingsport</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Kingsport</t>location from the game.\nPut each of the set-aside <t>Colón</t>locations into play.\n<i>(Location placement on page 22 in the Campaign Guide.)</i>\nPut the set-aside Ambush in the Canal! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -4750,7 +4751,7 @@
             "back": {
                 "name": "Las Palmas to Cape Town",
                 "index": "2b",
-                "text": "<blockquote>Once the local police confirm that the poisoner has been dealt with, supplies are acquired and you set sail with minimal delays.  Still, you can't help but wonder how much time this incident bought your enemies.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Las Palmas</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Las Palmas</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Las Palmas</t>location from the game.\nPut each of the set-aside <t>Cape Town</t>locations into play.\n<i>(Location placement on page 20 in the Campaign Guide.)</i>\nPut the set-aside Sabotaged Engines! story card into play next to the act deck.",
+                "text": "::: blockquote\nOnce the local police confirm that the poisoner has been dealt with, supplies are acquired and you set sail with minimal delays.  Still, you can't help but wonder how much time this incident bought your enemies.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Las Palmas</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Las Palmas</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Las Palmas</t>location from the game.\nPut each of the set-aside <t>Cape Town</t>locations into play.\n<i>(Location placement on page 20 in the Campaign Guide.)</i>\nPut the set-aside Sabotaged Engines! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -4777,7 +4778,7 @@
             "back": {
                 "name": "Gibraltar to Port Said",
                 "index": "2b",
-                "text": "<blockquote>The old sea mines make quick work of the wreckage, blasting the hull apart and clearing the harbor for safe passage once more.  You encourage the captain to depart as soon as possible on the off-chance that the cultists have a second tanker ready and waiting.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Gibraltar</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Gibraltar</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Gibraltar</t>location from the game.\nPut each of the set-aside <t>Port Said</t>locations into play.\n<i>(Location placement on page 21 in the Campaign Guide.)</i>\nPut the set-aside Blackmailed Official! story card into play next to the act deck.",
+                "text": "::: blockquote\nThe old sea mines make quick work of the wreckage, blasting the hull apart and clearing the harbor for safe passage once more.  You encourage the captain to depart as soon as possible on the off-chance that the cultists have a second tanker ready and waiting.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Gibraltar</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Gibraltar</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Gibraltar</t>location from the game.\nPut each of the set-aside <t>Port Said</t>locations into play.\n<i>(Location placement on page 21 in the Campaign Guide.)</i>\nPut the set-aside Blackmailed Official! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -4802,7 +4803,7 @@
             "back": {
                 "name": "Colón to Suva",
                 "index": "2b",
-                "text": "<blockquote>Finally beaten back, the remaining assailants scatter into the nearby jungle or sink back into the water.  You board the next ship south through the canals and hope that you've seen the last of the cult's nearby agents.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Colón</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Colón</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Colón</t>location from the game.\nPut each of the set-aside <t>Suva</t>locations into play.\n<i>(Location placement on page 23 in the Campaign Guide.)</i>\nPut the set-aside Deep Ones Attack! story card into play next to the act deck.",
+                "text": "::: blockquote\nFinally beaten back, the remaining assailants scatter into the nearby jungle or sink back into the water.  You board the next ship south through the canals and hope that you've seen the last of the cult's nearby agents.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Colón</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Colón</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Colón</t>location from the game.\nPut each of the set-aside <t>Suva</t>locations into play.\n<i>(Location placement on page 23 in the Campaign Guide.)</i>\nPut the set-aside Deep Ones Attack! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "8",
@@ -4827,7 +4828,7 @@
             "back": {
                 "name": "Cape Town to Zanzibar",
                 "index": "3b",
-                "text": "<blockquote>You keep a vigilant watch at the harbor while the repairs are made to ensure that no further bombs are planted.  This culprit was more careful than the last, as you find no sign of them by the time the engines are fixed.  The captain orders immediate departure to not give the bomber another window to act.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Cape Town</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Cape Town</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Cape Town</t>location from the game.\nPut each of the set-aside <t>Zanzibar</t>locations into play.\n<i>(Location placement on page 20 in the Campaign Guide.)</i>\nPut the set-aside Framed for Murder! story card into play next to the act deck.",
+                "text": "::: blockquote\nYou keep a vigilant watch at the harbor while the repairs are made to ensure that no further bombs are planted.  This culprit was more careful than the last, as you find no sign of them by the time the engines are fixed.  The captain orders immediate departure to not give the bomber another window to act.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Cape Town</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Cape Town</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Cape Town</t>location from the game.\nPut each of the set-aside <t>Zanzibar</t>locations into play.\n<i>(Location placement on page 20 in the Campaign Guide.)</i>\nPut the set-aside Framed for Murder! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "9",
@@ -4853,7 +4854,7 @@
             "back": {
                 "name": "Port Said to Bombay",
                 "index": "3b",
-                "text": "<blockquote>With the harbormaster's family rescued, he reopens the Suez Canal quickly and quietly.  You return to the liner to prepare yourself for whatever trials and tribulations await in India.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Port Said</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Port Said</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Port Said</t>location from the game.\nPut each of the set-aside <t>Bombay</t>locations into play.\n<i>(Location placement on page 22 in the Campaign Guide.)</i>\nPut the set-aside Assassins Close In! story card into play next to the act deck.",
+                "text": "::: blockquote\nWith the harbormaster's family rescued, he reopens the Suez Canal quickly and quietly.  You return to the liner to prepare yourself for whatever trials and tribulations await in India.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Port Said</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Port Said</t> location with no clues on it and Victory X to the victory display.  Remove each other <t>Port Said</t>location from the game.\nPut each of the set-aside <t>Bombay</t>locations into play.\n<i>(Location placement on page 22 in the Campaign Guide.)</i>\nPut the set-aside Assassins Close In! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "10",
@@ -4879,7 +4880,7 @@
             "back": {
                 "name": "Suva to Sydney",
                 "index": "3b",
-                "text": "<blockquote>The seemingly-endless horde of monstrous fish creatures finally subsides, leaving the island quiet once again, but for the sounds of storm and sea.  You shudder to imagine how many such creatures still lurk in the Pacific, but you are free to continue on your journey for now.</blockquote>\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Suva</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Suva</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Suva</t>location from the game.\nPut each of the set-aside <t>Sydney</t>locations into play.\n<i>(Location placement on page 23 in the Campaign Guide.)</i>\nPut the set-aside Feverish Dreams! story card into play next to the act deck.",
+                "text": "::: blockquote\nThe seemingly-endless horde of monstrous fish creatures finally subsides, leaving the island quiet once again, but for the sounds of storm and sea.  You shudder to imagine how many such creatures still lurk in the Pacific, but you are free to continue on your journey for now.\n:::\nEach investigator loses all of their clues.  Remove all doom from the current agenda.  For each enemy in play, you must (choose one):\n<bullet> That enemy stays in play.  Move that enemy to Harborside if\nit is not already at Harborside.\n<bullet> Discard that enemy and place 1 doom on the current agenda.\nEach investigator at a <t>Suva</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).  Move each <t>Suva</t>location with no clues on it and Victory X to the victory display.  Remove each other <t>Suva</t>location from the game.\nPut each of the set-aside <t>Sydney</t>locations into play.\n<i>(Location placement on page 23 in the Campaign Guide.)</i>\nPut the set-aside Feverish Dreams! story card into play next to the act deck.",
                 "type": "act_back"
             },
             "encounter_number": "11",
@@ -4905,7 +4906,7 @@
             "back": {
                 "name": "Zanzibar to Singapore",
                 "index": "4b",
-                "text": "<blockquote>With the defeat of the actual murderer, you are able to explain to the police just what occurred.  Thankfully, they accept your explanation without any complaint and grant you permission to board the next ship to Singapore.</blockquote>\nEach investigator at a <t>Zanzibar</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nWith the defeat of the actual murderer, you are able to explain to the police just what occurred.  Thankfully, they accept your explanation without any complaint and grant you permission to board the next ship to Singapore.\n:::\nEach investigator at a <t>Zanzibar</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "12",
@@ -4931,7 +4932,7 @@
             "back": {
                 "name": "Bombay to Singapore",
                 "index": "4b",
-                "text": "<blockquote>The assassins bear down on you time and again, but you beat them back each time, until finally the survivors retreat into the dense backstreets of Bombay.  You catch your breath and make for the harbor immediately, hoping the ship is ready to set sail.</blockquote>\nEach investigator at a <t>Bombay</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nThe assassins bear down on you time and again, but you beat them back each time, until finally the survivors retreat into the dense backstreets of Bombay.  You catch your breath and make for the harbor immediately, hoping the ship is ready to set sail.\n:::\nEach investigator at a <t>Bombay</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "13",
@@ -4958,7 +4959,7 @@
             "back": {
                 "name": "Sydney to Singapore",
                 "index": "4b",
-                "text": "<blockquote>Exhausted but relieved, you finally are able to rest again.  The nightmares still lurk in your psyche, but they won't be enough to kill you outright.  Not yet, anyway.</blockquote>\nEach investigator at a <t>Sydney</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nExhausted but relieved, you finally are able to rest again.  The nightmares still lurk in your psyche, but they won't be enough to kill you outright.  Not yet, anyway.\n:::\nEach investigator at a <t>Sydney</t>location is defeated and takes 1 physical or 1 mental trauma (your choice).\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "14",
@@ -4985,7 +4986,7 @@
             "back": {
                 "name": "The Net Closes",
                 "index": "1b",
-                "text": "<blockquote>The sound of approaching footsteps fades in as you rush down a side street.  From behind, beside, and even in front of you, men in dark suits advance from the shadows.  You try to defend yourself, but with their numbers, the agents rapidly overwhelm you.</blockquote>\nEach investigator is defeated and suffers 1 physical or 1 mental trauma (your choice).",
+                "text": "::: blockquote\nThe sound of approaching footsteps fades in as you rush down a side street.  From behind, beside, and even in front of you, men in dark suits advance from the shadows.  You try to defend yourself, but with their numbers, the agents rapidly overwhelm you.\n:::\nEach investigator is defeated and suffers 1 physical or 1 mental trauma (your choice).",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -5025,7 +5026,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Bombay.</i></b>\n<blockquote>All at once, the dark figures begin to converge on your location.  With the cultists and their monstrous allies already tailing you, these added assassins could very well overwhelm you.  Until the ship to Singapore is ready to sail, you will have to defend yourself against these assailants.</blockquote>\n<for> Flip this card and move it to Victoria Terminus.",
+                "text": "::: center\n<b><i>Bombay.</i></b>\n::: blockquote\nAll at once, the dark figures begin to converge on your location.  With the cultists and their monstrous allies already tailing you, these added assassins could very well overwhelm you.  Until the ship to Singapore is ready to sail, you will have to defend yourself against these assailants.\n:::\n<for> Flip this card and move it to Victoria Terminus.",
                 "type": "story"
             },
             "back": {
@@ -5058,7 +5059,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Cape Town.</i></b>\n<blockquote>The ship's engineers report that an improvised bomb of some kind destroyed the ship's main drive shaft.  Unlike in Las Palmas, this is a problem that could take days, if not weeks to fix.  With no other ships heading eastward for some time, you have to find a way to speed up the repairs.  You must be careful, however.  Whoever sabotaged the engine may still be tailing you.</blockquote>\n<for> At the end of the investigation phase: Flip this card and resolve the revelation effect on the other side as if the last active investigator had drawn this card from the encounter deck.  Investigators may spend 1<investigator> clues as a group to ignore this effect.\n<for> If there are resource tokens on each <t>Cape Town</t>location: Remember that \"you have solved the Cape Town problem.\"  Move this card to the victory display.\n",
+                "text": "::: center\n<b><i>Cape Town.</i></b>\n::: blockquote\nThe ship's engineers report that an improvised bomb of some kind destroyed the ship's main drive shaft.  Unlike in Las Palmas, this is a problem that could take days, if not weeks to fix.  With no other ships heading eastward for some time, you have to find a way to speed up the repairs.  You must be careful, however.  Whoever sabotaged the engine may still be tailing you.\n:::\n<for> At the end of the investigation phase: Flip this card and resolve the revelation effect on the other side as if the last active investigator had drawn this card from the encounter deck.  Investigators may spend 1<investigator> clues as a group to ignore this effect.\n<for> If there are resource tokens on each <t>Cape Town</t>location: Remember that \"you have solved the Cape Town problem.\"  Move this card to the victory display.\n",
                 "text_region": {
                     "height": 1445,
                     "inherit": true
@@ -5090,7 +5091,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Colón.</i></b>\n<blockquote>As you disembark at Colón's port, you catch a glimpse of something moving in the bay -- several of the repulsive fish creatures allied with the cultists.  You freeze and scrutinize their movements as they glide upriver.  Your arrival surprised the cult's agents here in Panama, but they must be preparing some treachery for you further up the locks.</blockquote>\n<for> Flip this card and move it to Gatun Locks.",
+                "text": "::: center\n<b><i>Colón.</i></b>\n::: blockquote\nAs you disembark at Colón's port, you catch a glimpse of something moving in the bay -- several of the repulsive fish creatures allied with the cultists.  You freeze and scrutinize their movements as they glide upriver.  Your arrival surprised the cult's agents here in Panama, but they must be preparing some treachery for you further up the locks.\n:::\n<for> Flip this card and move it to Gatun Locks.",
                 "type": "story"
             },
             "back": {
@@ -5123,7 +5124,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Gibraltar.</i></b>\n<blockquote>A few short hours after your liner makes port, a derelict tanker limps into Gibraltar's harbor, barely afloat for the holes in its side.  It grinds to a halt on the rocks of the bay, making it impossible for large ships to pass by.  You have no doubt in mind that this event was concocted by your enemies, but you can't wait idly for the authorities to clear the ship.</blockquote>\n<free> Spend 4<investigator> clues as a group: Flip this card and resolve the revelation effect on the other side as if the lead investigator had drawn this card from the encounter deck.",
+                "text": "::: center\n<b><i>Gibraltar.</i></b>\n::: blockquote\nA few short hours after your liner makes port, a derelict tanker limps into Gibraltar's harbor, barely afloat for the holes in its side.  It grinds to a halt on the rocks of the bay, making it impossible for large ships to pass by.  You have no doubt in mind that this event was concocted by your enemies, but you can't wait idly for the authorities to clear the ship.\n:::\n<free> Spend 4<investigator> clues as a group: Flip this card and resolve the revelation effect on the other side as if the lead investigator had drawn this card from the encounter deck.",
                 "type": "story"
             },
             "back": {
@@ -5151,7 +5152,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Las Palmas.</i></b>\n<blockquote>You inspect the rations at the harbor and find that they have indeed been poisoned deliberately.  The captain can acquire more supplies easily enough, but he refuses to buy them until the poisoner has been caught.  You can't set sail without supplies, nor can you wait on the local police, so you'll have to track down the culprit yourself.</blockquote>\n<free> If you are at a <t>Las Palmas</t>location with no resource tokens on it, investigators at your location spend 1<investigator> clues as a group: Place a resource token on your location from the token bank.\n<for> If there are resource tokens on each <t>Las Palmas</t>location, flip this card and move it to the active investigator's location.",
+                "text": "::: center\n<b><i>Las Palmas.</i></b>\n::: blockquote\nYou inspect the rations at the harbor and find that they have indeed been poisoned deliberately.  The captain can acquire more supplies easily enough, but he refuses to buy them until the poisoner has been caught.  You can't set sail without supplies, nor can you wait on the local police, so you'll have to track down the culprit yourself.\n:::\n<free> If you are at a <t>Las Palmas</t>location with no resource tokens on it, investigators at your location spend 1<investigator> clues as a group: Place a resource token on your location from the token bank.\n<for> If there are resource tokens on each <t>Las Palmas</t>location, flip this card and move it to the active investigator's location.",
                 "type": "story"
             },
             "back": {
@@ -5184,7 +5185,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Port Said.</i></b>\n<blockquote>You argue on the docks with the harbormaster, but he will not be swayed by any appeal or reasoning.  You can tell, however, that he is tense and clammy, and he avoids looking you in the eyes as you speak.  The man is in mortal fear of something, but what?   Is he being forced to hold you here by the cultists?</blockquote>\n<for> If \"you found the blackmailers' hideout,\" flip this card and move it to the active investigator's location.",
+                "text": "::: center\n<b><i>Port Said.</i></b>\n::: blockquote\nYou argue on the docks with the harbormaster, but he will not be swayed by any appeal or reasoning.  You can tell, however, that he is tense and clammy, and he avoids looking you in the eyes as you speak.  The man is in mortal fear of something, but what?   Is he being forced to hold you here by the cultists?\n:::\n<for> If \"you found the blackmailers' hideout,\" flip this card and move it to the active investigator's location.",
                 "type": "story"
             },
             "back": {
@@ -5217,7 +5218,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Suva.</i></b>\n<blockquote>As your ship docks at Fiji, motion once again draws your attention to the water.  Dark figures mass together further out in the ocean, preparing for a massive assault all at once.  With nowhere to escape to, you'll have to prepare for their inevitable attack.</blockquote>\n<for> After the third doom is placed on the agenda, flip this card and move it to Harborside.",
+                "text": "::: center\n<b><i>Suva.</i></b>\n::: blockquote\nAs your ship docks at Fiji, motion once again draws your attention to the water.  Dark figures mass together further out in the ocean, preparing for a massive assault all at once.  With nowhere to escape to, you'll have to prepare for their inevitable attack.\n:::\n<for> After the third doom is placed on the agenda, flip this card and move it to Harborside.",
                 "type": "story"
             },
             "back": {
@@ -5250,7 +5251,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Sydney.</i></b>\n<blockquote>Something is amplifying your nightmares, to the point of seriously damaging your personal well-being.  You may not survive to board the next ship if you can't find the cause behind these spikes of intense delusions.</blockquote>\n<for> At the end of the round, flip this card and resolve its revelation effect.\n<for> If there are 4 clues on the current act: Remember that \"you have solved the Sydney problem.\"  Move this card to the victory display.\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b><i>Sydney.</i></b>\n::: blockquote\nSomething is amplifying your nightmares, to the point of seriously damaging your personal well-being.  You may not survive to board the next ship if you can't find the cause behind these spikes of intense delusions.\n:::\n<for> At the end of the round, flip this card and resolve its revelation effect.\n<for> If there are 4 clues on the current act: Remember that \"you have solved the Sydney problem.\"  Move this card to the victory display.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -5278,7 +5279,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<center><b><i>Zanzibar.</i></b>\n<blockquote>You open the door of your cabin to find the captain, stabbed through the heart with a ritual blade.  A crewman at the end of the hallway spots you and runs off, terrified.  Things do not look good for you.  If you want to prove your innocence and continue on your journey, you'll have to evade the police and track the true culprit yourself.</blockquote>\n<for> At the end of the round, each investigator must take 1 damage, lose 2 resources, or discard 1 card from his or her hand at random (choose one) while escaping the police.\n<free> Spend 4<investigator> clues as a group: Flip this card and move it to the location furthest from all investigators.",
+                "text": "::: center\n<b><i>Zanzibar.</i></b>\n::: blockquote\nYou open the door of your cabin to find the captain, stabbed through the heart with a ritual blade.  A crewman at the end of the hallway spots you and runs off, terrified.  Things do not look good for you.  If you want to prove your innocence and continue on your journey, you'll have to evade the police and track the true culprit yourself.\n:::\n<for> At the end of the round, each investigator must take 1 damage, lose 2 resources, or discard 1 card from his or her hand at random (choose one) while escaping the police.\n<free> Spend 4<investigator> clues as a group: Flip this card and move it to the location furthest from all investigators.",
                 "type": "story"
             },
             "back": {
@@ -5781,7 +5782,7 @@
             "back": {
                 "name": "First Flux",
                 "index": "1b",
-                "text": "<blockquote>Applying the knowledge gleaned from your initial observations, you work out a basic understanding of how the barrier works.  As you solidify your theories, the dome begins to wobble, its shape losing consistency.  If the mere knowledge of these arcane mechanics is enough to counter the barrier, then there may be hope for you yet.</blockquote>",
+                "text": "::: blockquote\nApplying the knowledge gleaned from your initial observations, you work out a basic understanding of how the barrier works.  As you solidify your theories, the dome begins to wobble, its shape losing consistency.  If the mere knowledge of these arcane mechanics is enough to counter the barrier, then there may be hope for you yet.\n:::",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -5808,7 +5809,7 @@
             "back": {
                 "name": "Second Shatter",
                 "index": "2b",
-                "text": "<blockquote>Your understanding of the second principle further weakens the shifting dome.  Cracks and splinters begin to cross through the various shapes and patterns, forming lines where the barrier takes longer to morph.  Once your knowledge is complete, you will be free.</blockquote>",
+                "text": "::: blockquote\nYour understanding of the second principle further weakens the shifting dome.  Cracks and splinters begin to cross through the various shapes and patterns, forming lines where the barrier takes longer to morph.  Once your knowledge is complete, you will be free.\n:::",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -5835,7 +5836,7 @@
             "back": {
                 "name": "Final Fracture",
                 "index": "3b",
-                "text": "<blockquote>Your final breakthrough proves to be a literal one, as your discovery of the dome's inner workings unravels it completely.  The geometric shapes fold into each other, winking out of existence or dissolving into the stonework of Singapore's landmarks, and leaving you free to leave the city as you will.</blockquote>\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nYour final breakthrough proves to be a literal one, as your discovery of the dome's inner workings unravels it completely.  The geometric shapes fold into each other, winking out of existence or dissolving into the stonework of Singapore's landmarks, and leaving you free to leave the city as you will.\n:::\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -5859,7 +5860,7 @@
             "back": {
                 "name": "Architectured Obstacles",
                 "index": "1b",
-                "text": "<blockquote>Your efforts to break the barrier have not gone unnoticed.  One of the renegade architects emerges from the shadows, shifting the spell to counter you more directly.</blockquote>\nSpawn the set-aside Barrier Architect at the closest location to the lead investigator without an investigator.\n<b>If there are 2 or 3 names listed under \"Cultists Alive:\"</b>\n<blockquote>Alongside the cultists maintaining the barrier, you spy a familiar face from the Grand Lodge in Philadelphia, who no doubt has revenge in mind from your earlier interference.</blockquote>\nChoose a listed name at random.  Search the collection for the <t>Traitor</t> enemy with that name and spawn it at the furthest location from all investigators.\n<b>Otherwise:</b>\n<blockquote>Your earlier efforts deprived the cultists of several capable agents, driving the remaining renegades to a more desperate state of mind.</blockquote>\nAttach the set-aside Maddening Designs to Barrier Architect.",
+                "text": "::: blockquote\nYour efforts to break the barrier have not gone unnoticed.  One of the renegade architects emerges from the shadows, shifting the spell to counter you more directly.\n:::\nSpawn the set-aside Barrier Architect at the closest location to the lead investigator without an investigator.\n<b>If there are 2 or 3 names listed under \"Cultists Alive:\"</b>\n::: blockquote\nAlongside the cultists maintaining the barrier, you spy a familiar face from the Grand Lodge in Philadelphia, who no doubt has revenge in mind from your earlier interference.\n:::\nChoose a listed name at random.  Search the collection for the <t>Traitor</t> enemy with that name and spawn it at the furthest location from all investigators.\n<b>Otherwise:</b>\n::: blockquote\nYour earlier efforts deprived the cultists of several capable agents, driving the remaining renegades to a more desperate state of mind.\n:::\nAttach the set-aside Maddening Designs to Barrier Architect.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -5883,7 +5884,7 @@
             "back": {
                 "name": "Fragmentation",
                 "index": "2b",
-                "text": "<blockquote>The scraping and receding barrier seems to lock into place, and with a fantastic display, the shapes all reform, combining and splitting, bending in ways that defy the world you inhabit.  The very sight puts a pressure on your mind that you can barely withstand.</blockquote>\nIn player order, each investigator tests <willpower> (5).  Each investigator that fails removes the top X cards of his or her deck from the game, where X is the amount he or she failed by.  If an investigator reveals a <tablet> or <elder_sign> token during this test, he or she automatically succeeds instead.",
+                "text": "::: blockquote\nThe scraping and receding barrier seems to lock into place, and with a fantastic display, the shapes all reform, combining and splitting, bending in ways that defy the world you inhabit.  The very sight puts a pressure on your mind that you can barely withstand.\n:::\nIn player order, each investigator tests <willpower> (5).  Each investigator that fails removes the top X cards of his or her deck from the game, where X is the amount he or she failed by.  If an investigator reveals a <tablet> or <elder_sign> token during this test, he or she automatically succeeds instead.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -5908,7 +5909,7 @@
             "back": {
                 "name": "Approaching Zero",
                 "index": "3b",
-                "text": "<blockquote>The abstract dome rushes downward and inward, closing on you ever faster until the sides and top crash upon you.  Your body seizes and your mind spasms from the unnatural sensation, for agonizing minutes until at last, darkness overtakes your vision.</blockquote>\nEach investigator is defeated and suffers a mental trauma.",
+                "text": "::: blockquote\nThe abstract dome rushes downward and inward, closing on you ever faster until the sides and top crash upon you.  Your body seizes and your mind spasms from the unnatural sensation, for agonizing minutes until at last, darkness overtakes your vision.\n:::\nEach investigator is defeated and suffers a mental trauma.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -5924,7 +5925,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<b><center>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n<blockquote>The impossible angles of intersection draw your notice as you inspect the barrier.  Time and time again you have encountered this spatial warping phenomenon, but is there method to it?  Only strict inspection of similar events will tell you for certain.</blockquote>\n<reaction> After you resolve a <b>Non-Euclidean</b> effect: Move 1 of your clues to this copy of <name>. (Group limit once per effect.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n::: blockquote\nThe impossible angles of intersection draw your notice as you inspect the barrier.  Time and time again you have encountered this spatial warping phenomenon, but is there method to it?  Only strict inspection of similar events will tell you for certain.\n:::\n<reaction> After you resolve a <b>Non-Euclidean</b> effect: Move 1 of your clues to this copy of <name>. (Group limit once per effect.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -5947,7 +5948,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<b><center>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n<blockquote>You could study the dome for months and not fully catalog each of the rules of nature it appears to break.  To weaken the barrier, you must consider the impossible, become familiar with it, and apply this alternative logic to dispelling the dome.</blockquote>\n<reaction> After a <t>Paradox</t>treachery at your location is discarded or removed from play (including discarding it after resolving its effects): Move 1 of your clues to this copy of <name>. (Group limit once per treachery.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n::: blockquote\nYou could study the dome for months and not fully catalog each of the rules of nature it appears to break.  To weaken the barrier, you must consider the impossible, become familiar with it, and apply this alternative logic to dispelling the dome.\n:::\n<reaction> After a <t>Paradox</t>treachery at your location is discarded or removed from play (including discarding it after resolving its effects): Move 1 of your clues to this copy of <name>. (Group limit once per treachery.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -5970,7 +5971,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<b><center>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n<blockquote>Even with the bizarre patterns and intersections of the barrier, there is more under the surface at work.  Many of the cultists act subtly as they oppose you, and this same careful scheming must apply to the dome.  You must learn their methods to challenge the madness.</blockquote>\n<reaction> After a hidden treachery at your location is discarded or removed from play (including discarding it after resolving its effects): Move 1 of your clues to this copy of <name>. (Group limit once per treachery.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n::: blockquote\nEven with the bizarre patterns and intersections of the barrier, there is more under the surface at work.  Many of the cultists act subtly as they oppose you, and this same careful scheming must apply to the dome.  You must learn their methods to challenge the madness.\n:::\n<reaction> After a hidden treachery at your location is discarded or removed from play (including discarding it after resolving its effects): Move 1 of your clues to this copy of <name>. (Group limit once per treachery.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -5993,7 +5994,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<b><center>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n<blockquote>As arcane as this impossible dome appears to be, it still must have been created by human agents.  The key to understanding how to unravel the barrier will be in understanding the cultists who created it.</blockquote>\n<reaction> After a <t>Conspirator</t>or <t>Cultist</t>enemy at your location is defeated or evaded: Move 1 of your clues to this copy of <name>. (Group limit once per enemy per round.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n::: blockquote\nAs arcane as this impossible dome appears to be, it still must have been created by human agents.  The key to understanding how to unravel the barrier will be in understanding the cultists who created it.\n:::\n<reaction> After a <t>Conspirator</t>or <t>Cultist</t>enemy at your location is defeated or evaded: Move 1 of your clues to this copy of <name>. (Group limit once per enemy per round.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -6016,7 +6017,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<b><center>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n<blockquote>The geometric barrier is a work of magic, of that there is no doubt, but you must determine if the underlying principles are the same.  The symbols and signs of magic ever-present within the dome must give some clue to breaking the spell.</blockquote>\n<reaction> After an <elder_sign>, <skull>, <cultist>, <tablet>, or <elder_thing> token is revealed during a skill test at your location: Move 1 of your clues to this copy of <name>. (Group limit once per test.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n<center><b>Victory 1.</b>",
+                "text": "::: center\n<b>Seal (<tablet>).</b>\nTokens on <name> cannot be released except by resolving the <b>Forced</b> ability on it.\n::: blockquote\nThe geometric barrier is a work of magic, of that there is no doubt, but you must determine if the underlying principles are the same.  The symbols and signs of magic ever-present within the dome must give some clue to breaking the spell.\n:::\n<reaction> After an <elder_sign>, <skull>, <cultist>, <tablet>, or <elder_thing> token is revealed during a skill test at your location: Move 1 of your clues to this copy of <name>. (Group limit once per test.)\n\n<for> If there are 3<investigator> clues on this copy of <name>: Release each token sealed on this copy of <name> and move it to the victory display.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -6779,7 +6780,7 @@
             "back": {
                 "name": "Landfall",
                 "index": "1b",
-                "text": "<blockquote>Sukiman steadies his ship as you plow through the waves forward, past another intersection of space.  Fragments of reality converge in front of you, bringing a towering volcano into view.  An island this size couldn't have possibly just emerged from Krakatoa's natural activity, which can only mean that the architects are at work here.</blockquote>\nRead <b>Scenario Interlude: End of the Line</b> in the Campaign Guide.",
+                "text": "::: blockquote\nSukiman steadies his ship as you plow through the waves forward, past another intersection of space.  Fragments of reality converge in front of you, bringing a towering volcano into view.  An island this size couldn't have possibly just emerged from Krakatoa's natural activity, which can only mean that the architects are at work here.\n:::\nRead <b>Scenario Interlude: End of the Line</b> in the Campaign Guide.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -6804,7 +6805,7 @@
             "back": {
                 "name": "Mounting Perils",
                 "index": "2b",
-                "text": "<blockquote>Through repeated movement around and through the peak, you are able to pinpoint smaller stone fixtures that maintain the warping field.  You easily deface the stones, and a clear path up to the peak appears nearby.  At the same time that the path appears, an ungodly gurgling roar thunders across the peak, and the sound of leathery wings echoes dully across the peak.  Something unearthly is atop the volcano with the architects.</blockquote>\nReveal Impossible Summit.  Spawn the set-aside Star Spawn of Cthulhu at Impossible Summit.\n<b>If there are 1 or more names listed under \"Cultists Alive:\"</b>\n<blockquote>The traitorous officers gather at the top of the peak, directly overseeing the final construction of their non-Euclidean monoliths.  You knew that there had to be a reckoning, and that time has finally come.</blockquote>\nSearch the collection for each <t>Traitor</t>enemy listed and spawn each at Impossible Summit.\n<b>Otherwise:</b>\n<blockquote>With your clearer view of the peak, the stone structures at the top appear more unstable than you expected.  Without the leadership and expertise of the masonic traitors, the project has proceeded haphazardly.</blockquote>\nPut this card next to the agenda deck.  Impossible Summit gains \"<for> At the end of the round, each investigator at Impossible Summit discards the top 3 cards of his or her deck.\"",
+                "text": "::: blockquote\nThrough repeated movement around and through the peak, you are able to pinpoint smaller stone fixtures that maintain the warping field.  You easily deface the stones, and a clear path up to the peak appears nearby.  At the same time that the path appears, an ungodly gurgling roar thunders across the peak, and the sound of leathery wings echoes dully across the peak.  Something unearthly is atop the volcano with the architects.\n:::\nReveal Impossible Summit.  Spawn the set-aside Star Spawn of Cthulhu at Impossible Summit.\n<b>If there are 1 or more names listed under \"Cultists Alive:\"</b>\n::: blockquote\nThe traitorous officers gather at the top of the peak, directly overseeing the final construction of their non-Euclidean monoliths.  You knew that there had to be a reckoning, and that time has finally come.\n:::\nSearch the collection for each <t>Traitor</t>enemy listed and spawn each at Impossible Summit.\n<b>Otherwise:</b>\n::: blockquote\nWith your clearer view of the peak, the stone structures at the top appear more unstable than you expected.  Without the leadership and expertise of the masonic traitors, the project has proceeded haphazardly.\n:::\nPut this card next to the agenda deck.  Impossible Summit gains \"<for> At the end of the round, each investigator at Impossible Summit discards the top 3 cards of his or her deck.\"",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -6829,7 +6830,7 @@
             "back": {
                 "name": "Not Written in Stone",
                 "index": "3b",
-                "text": "<blockquote>After your many experiences with the impossible angles and structures, you are beginning to understand.  You find the gaps in the bent space around their stone constructions and deface one of the keystones.</blockquote>\n(<resolution><b>R3</b>)",
+                "text": "::: blockquote\nAfter your many experiences with the impossible angles and structures, you are beginning to understand.  You find the gaps in the bent space around their stone constructions and deface one of the keystones.\n:::\n(<resolution><b>R3</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -6854,7 +6855,7 @@
             "back": {
                 "name": "Not Written in Stone",
                 "index": "3b",
-                "text": "<blockquote>After your many experiences with the impossible angles and structures, you are beginning to understand.  You find the gaps in the bent space around their stone constructions and deface one of the keystones.</blockquote>\n(<resolution><b>R3</b>)",
+                "text": "::: blockquote\nAfter your many experiences with the impossible angles and structures, you are beginning to understand.  You find the gaps in the bent space around their stone constructions and deface one of the keystones.\n:::\n(<resolution><b>R3</b>)",
                 "type": "act_back"
             },
             "encounter_number": "8",
@@ -6880,7 +6881,7 @@
             "back": {
                 "name": "Random Deviation",
                 "index": "1b",
-                "text": "<blockquote>The atmosphere cracks and shifts, and you can feel multiple fragments of space shifting around you.  Something is about to converge on you, but what?  Volcanic heat?  A gap in space?  An enemy lying in wait?  You can only trust your instincts and prepare for the first thing you expect.</blockquote>\nIn player order, name a trait out loud and discard the top card of the encounter deck.  If the discarded card does not have the named trait, take 1 damage and 1 horror or remove the top 3 cards of your deck from the game (choose one).  After each player has resolved this effect, shuffle the encounter discard pile back into the encounter deck.",
+                "text": "::: blockquote\nThe atmosphere cracks and shifts, and you can feel multiple fragments of space shifting around you.  Something is about to converge on you, but what?  Volcanic heat?  A gap in space?  An enemy lying in wait?  You can only trust your instincts and prepare for the first thing you expect.\n:::\nIn player order, name a trait out loud and discard the top card of the encounter deck.  If the discarded card does not have the named trait, take 1 damage and 1 horror or remove the top 3 cards of your deck from the game (choose one).  After each player has resolved this effect, shuffle the encounter discard pile back into the encounter deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -6906,7 +6907,7 @@
             "back": {
                 "name": "Molten Ejection",
                 "index": "2b",
-                "text": "<blockquote>An explosion rocks the air, and a wave of heat and ash sweeps across you.  Scattered chunks of tephra fling across the sky, though their trajectories are disjointed by the overlapping space.  It's a matter of chance whether you're in the path of any of the debris.</blockquote>\nIn player order, each investigator must decide (choose one):\n<bullet> If Warped Idol is ready, exhaust it.\n<bullet> If Immutable Sigil is ready, exhaust it.\n<bullet> Lose 1 action.  You cannot move this round.\n<bullet> Reveal a random chaos token.  If you reveal a <skull>, <cultist>, <tablet>,\n<elder_thing>, <auto_fail>, or <curse> token, take 2 damage or discard an asset\nyou control (choose one).",
+                "text": "::: blockquote\nAn explosion rocks the air, and a wave of heat and ash sweeps across you.  Scattered chunks of tephra fling across the sky, though their trajectories are disjointed by the overlapping space.  It's a matter of chance whether you're in the path of any of the debris.\n:::\nIn player order, each investigator must decide (choose one):\n<bullet> If Warped Idol is ready, exhaust it.\n<bullet> If Immutable Sigil is ready, exhaust it.\n<bullet> Lose 1 action.  You cannot move this round.\n<bullet> Reveal a random chaos token.  If you reveal a <skull>, <cultist>, <tablet>,\n<elder_thing>, <auto_fail>, or <curse> token, take 2 damage or discard an asset\nyou control (choose one).",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -6932,7 +6933,7 @@
             "back": {
                 "name": "Rise of R'lyeh",
                 "index": "3b",
-                "text": "<blockquote>A wave of force rushes out from the volcanic peak, reordering the world around it.  The air fragments like shattered glass and you feel yourself pulled in a dozen different directions at once, straining your mind and body with fantastic intensity.</blockquote>\nEach investigator is defeated and suffers a physical or mental trauma <i>(your choice).</i>",
+                "text": "::: blockquote\nA wave of force rushes out from the volcanic peak, reordering the world around it.  The air fragments like shattered glass and you feel yourself pulled in a dozen different directions at once, straining your mind and body with fantastic intensity.\n:::\nEach investigator is defeated and suffers a physical or mental trauma <i>(your choice).</i>",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -7973,7 +7974,7 @@
             "back": {
                 "name": "The Non-Euclidean Pillars",
                 "index": "1b",
-                "text": "<blockquote>After all that you have seen, you are surprised to find some method to the madness at hand.  The perspectives make sense in highly specific circumstances, impossible to truly comprehend, but like advanced scientific theories still work in practice.  Through much trial and error, you finally can make your way to the bases of these pillars.</blockquote>\nPut each set-aside copy of Impossible Pillar into play in the following orientations (in order, until each Impossible Pillar is in play): Down, Right, Left, Up.",
+                "text": "::: blockquote\nAfter all that you have seen, you are surprised to find some method to the madness at hand.  The perspectives make sense in highly specific circumstances, impossible to truly comprehend, but like advanced scientific theories still work in practice.  Through much trial and error, you finally can make your way to the bases of these pillars.\n:::\nPut each set-aside copy of Impossible Pillar into play in the following orientations (in order, until each Impossible Pillar is in play): Down, Right, Left, Up.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -8000,7 +8001,7 @@
             "back": {
                 "name": "Spatial Collapse",
                 "index": "2b",
-                "text": "<b>If there are 1 or more Impossible Pillars in play:</b>\n<blockquote>As the pillar crumbles and folds out of existence, space buckles and the island seems to turn on its end.  You dig your fingers into the soapy rock and pray that you're still right side up when the distortion recedes.</blockquote>\nFlip back to act 2a.\n<b>Otherwise:</b>\n<blockquote>The final pillar cracks and dissolves into the fragmented atmosphere with a hollow echo.  Air and water rush in and around from all sides in a complete reversal of the event that brought R'lyeh to the surface.  The sky spins one direction and the ground in the opposite, but through it all you see the figure of Cthulhu reaching towards you in dark fury.</blockquote>\n(<resolution><b>R4</b>)\n\n\n",
+                "text": "<b>If there are 1 or more Impossible Pillars in play:</b>\n::: blockquote\nAs the pillar crumbles and folds out of existence, space buckles and the island seems to turn on its end.  You dig your fingers into the soapy rock and pray that you're still right side up when the distortion recedes.\n:::\nFlip back to act 2a.\n<b>Otherwise:</b>\n::: blockquote\nThe final pillar cracks and dissolves into the fragmented atmosphere with a hollow echo.  Air and water rush in and around from all sides in a complete reversal of the event that brought R'lyeh to the surface.  The sky spins one direction and the ground in the opposite, but through it all you see the figure of Cthulhu reaching towards you in dark fury.\n:::\n(<resolution><b>R4</b>)\n\n\n",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -8026,7 +8027,7 @@
             "back": {
                 "name": "Awoken From Death",
                 "index": "1b",
-                "text": "<blockquote>A grinding sound reverberates throughout the island, the deep but shrill scraping of stone against stone.  Through the inconstant landscape rises a titanic figure, the only thing clearly visible on the island from any angle.  Its arms and wings raise as its booming voice carries terror through the air with it.  The lord of R'lyeh has awoken.</blockquote>\nSpawn the set-aside Cthulhu next to the agenda deck.  Place each of the set-aside copies of Inescapable Reach next to the agenda deck, facedown.\nPlace 1 horror on agenda 2a.",
+                "text": "::: blockquote\nA grinding sound reverberates throughout the island, the deep but shrill scraping of stone against stone.  Through the inconstant landscape rises a titanic figure, the only thing clearly visible on the island from any angle.  Its arms and wings raise as its booming voice carries terror through the air with it.  The lord of R'lyeh has awoken.\n:::\nSpawn the set-aside Cthulhu next to the agenda deck.  Place each of the set-aside copies of Inescapable Reach next to the agenda deck, facedown.\nPlace 1 horror on agenda 2a.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -8051,7 +8052,7 @@
             "back": {
                 "name": "Master of Broken Space",
                 "index": "2b",
-                "text": "<b>If there is fewer than 3 horror on this agenda:</b>\n<blockquote>The pursuit drags on, and each moment brings the creature's thundering stride and lumbering grasp closer.</blockquote>\nPlace 1 horror on this agenda.  Flip back to agenda 2a.\n<b>Otherwise:</b>\n<blockquote>As R'lyeh's angles swallow and shift everything that touch them, the island seems to open up around Cthulhu.  It is lord here, and you are trespassers in its unearthly domain.</blockquote>\nAdvance to agenda 3a.",
+                "text": "<b>If there is fewer than 3 horror on this agenda:</b>\n::: blockquote\nThe pursuit drags on, and each moment brings the creature's thundering stride and lumbering grasp closer.\n:::\nPlace 1 horror on this agenda.  Flip back to agenda 2a.\n<b>Otherwise:</b>\n::: blockquote\nAs R'lyeh's angles swallow and shift everything that touch them, the island seems to open up around Cthulhu.  It is lord here, and you are trespassers in its unearthly domain.\n:::\nAdvance to agenda 3a.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -8076,7 +8077,7 @@
             "back": {
                 "name": "Insurmountable",
                 "index": "3b",
-                "text": "<blockquote>There is no escape now.  Cthulhu's webbed claws sweep down, mauling you savagely and scoring your mind with its unearthly voice.  This accursed island was once its tomb, but now it shall be yours.</blockquote>\n(<resolution><b>R1</b>)",
+                "text": "::: blockquote\nThere is no escape now.  Cthulhu's webbed claws sweep down, mauling you savagely and scoring your mind with its unearthly voice.  This accursed island was once its tomb, but now it shall be yours.\n:::\n(<resolution><b>R1</b>)",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -8092,7 +8093,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>The world around this pillar seems to be completely out of phase.  Only when you strain your mind to its limit does the pillar overlap with the island.</blockquote>\nChoose an investigator at this location to test <willpower> + <intellect> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>You can feel your mind twisting as you attempt to attune yourself to the pillar, triggering intense agony in your brain.</blockquote>\nEach investigator at this location takes 1 horror.\nThe performing investigator takes 1 additional horror.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>You continue to focus your mind for several intense minutes, keeping fixated on the pillar long enough for you to approach it and dislodge an unstable fragment.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nThe world around this pillar seems to be completely out of phase.  Only when you strain your mind to its limit does the pillar overlap with the island.\n:::\nChoose an investigator at this location to test <willpower> + <intellect> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nYou can feel your mind twisting as you attempt to attune yourself to the pillar, triggering intense agony in your brain.\n:::\nEach investigator at this location takes 1 horror.\nThe performing investigator takes 1 additional horror.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou continue to focus your mind for several intense minutes, keeping fixated on the pillar long enough for you to approach it and dislodge an unstable fragment.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -8120,7 +8121,7 @@
                 "collection_icon": " ",
                 "collection_number": " ",
                 "level": "None",
-                "text": "<blockquote>The island has twisted nearly upside down at the site of this pillar.  It will take all of your fortitude to perceive and climb the rock face, both physically and mentally.</blockquote>\nChoose an investigator at this location to test <willpower> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>Thrown completely off-center, you nearly lose your footing and are forced to jettison equipment to keep stable.</blockquote>\nEach investigator at this location discards an asset they control.  The performing investigator returns an additional asset they control to their hand.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>You push through the disorienting climb to the pillar's base, building up your fortitude once more to force a load-bearing stone out of position.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nThe island has twisted nearly upside down at the site of this pillar.  It will take all of your fortitude to perceive and climb the rock face, both physically and mentally.\n:::\nChoose an investigator at this location to test <willpower> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nThrown completely off-center, you nearly lose your footing and are forced to jettison equipment to keep stable.\n:::\nEach investigator at this location discards an asset they control.  The performing investigator returns an additional asset they control to their hand.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou push through the disorienting climb to the pillar's base, building up your fortitude once more to force a load-bearing stone out of position.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -8149,7 +8150,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>This pillar is far more scattered than the others, existing in several overlapping dimensions at once.  You must travel between the same spaces and find where the base truly lies.</blockquote>\nChoose an investigator at this location to test <willpower> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>You can barely hold yourself together as you trudge through the twisted landscape, leaving bits as you go.</blockquote>\nEach investigator at this location loses 2 resources.\nThe performing investigator loses 2 additional resources.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>You finally navigate to a point where each of the dimensions overlaps, and are able to vandalize the section of the pillar warping space around itself.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nThis pillar is far more scattered than the others, existing in several overlapping dimensions at once.  You must travel between the same spaces and find where the base truly lies.\n:::\nChoose an investigator at this location to test <willpower> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nYou can barely hold yourself together as you trudge through the twisted landscape, leaving bits as you go.\n:::\nEach investigator at this location loses 2 resources.\nThe performing investigator loses 2 additional resources.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou finally navigate to a point where each of the dimensions overlaps, and are able to vandalize the section of the pillar warping space around itself.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -8178,7 +8179,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>An additional protective ward surrounds this pillar, wracking the bodies of anyone who approaches.  You will have to withstand this power as you work to unravel the seal around it.</blockquote>\nChoose an investigator at this location to test <intellect> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>Eldritch energy flows through your body as you try to divert it away from the pillar, scoring your brain.</blockquote>\nEach investigator at this location discards a card from their hand at random.  The performing investigator discards an additional card at random.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>You gradually grow familiar with the ebb and flow of the energy and divert it back at the pillar itself, tearing away a considerable chunk of stone in the process.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nAn additional protective ward surrounds this pillar, wracking the bodies of anyone who approaches.  You will have to withstand this power as you work to unravel the seal around it.\n:::\nChoose an investigator at this location to test <intellect> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nEldritch energy flows through your body as you try to divert it away from the pillar, scoring your brain.\n:::\nEach investigator at this location discards a card from their hand at random.  The performing investigator discards an additional card at random.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou gradually grow familiar with the ebb and flow of the energy and divert it back at the pillar itself, tearing away a considerable chunk of stone in the process.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -8207,7 +8208,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>The distortions of reality have hidden this pillar in a labyrinth of bent space.  It will take considerable time and concentration to properly navigate through.</blockquote>\nChoose an investigator at this location to test <intellect> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>The diverging paths lead you through repetitive cycles and dead ends that tax your psyche with each fault.</blockquote>\nEach investigator at this location discards the top three cards of their deck.  The performing investigator discards an additional two cards and draws each weakness discarded.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>The bent realities finally converge at the base of the pillar, giving you the opportunity to find and deface the most crucial carvings.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nThe distortions of reality have hidden this pillar in a labyrinth of bent space.  It will take considerable time and concentration to properly navigate through.\n:::\nChoose an investigator at this location to test <intellect> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nThe diverging paths lead you through repetitive cycles and dead ends that tax your psyche with each fault.\n:::\nEach investigator at this location discards the top three cards of their deck.  The performing investigator discards an additional two cards and draws each weakness discarded.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nThe bent realities finally converge at the base of the pillar, giving you the opportunity to find and deface the most crucial carvings.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
@@ -8236,7 +8237,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "<blockquote>Space around this pillar is strangely normal, but it lies nestled amid jagged rock ledges and treacherous chasms.  This trek will push your body to its limit.</blockquote>\nChoose an investigator at this location to test <combat> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n<blockquote>Several times, your footing slips and the looming terrain crushes down on you, battering your body terribly.</blockquote>\nEach investigator at this location takes 1 damage.\nThe performing investigator takes 1 additional damage.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n<blockquote>You press on through the hazardous landscape, finally making your way to the sturdy pillar.  From there, it is a thankfully simple matter of leverage to dislodge its keystone.</blockquote>\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nSpace around this pillar is strangely normal, but it lies nestled amid jagged rock ledges and treacherous chasms.  This trek will push your body to its limit.\n:::\nChoose an investigator at this location to test <combat> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nSeveral times, your footing slips and the looming terrain crushes down on you, battering your body terribly.\n:::\nEach investigator at this location takes 1 damage.\nThe performing investigator takes 1 additional damage.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou press on through the hazardous landscape, finally making your way to the sturdy pillar.  From there, it is a thankfully simple matter of leverage to dislodge its keystone.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
                 "type": "story",
                 "victory": "Victory 1."
             },
