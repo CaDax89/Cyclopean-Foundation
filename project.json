@@ -1489,7 +1489,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "<dash>",
+                "cost": "---",
                 "flavor_text": "The small man in the corner of the lounge scans the crowd with a predatory gaze.  Like a crocodile at the watering hole, he just needs to wait for someone to get thirsty enough.",
                 "illustration": "./images/Gangster - Poppe Totte.jpg",
                 "illustration_pan_x": 112,
@@ -1518,7 +1518,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "<dash>",
+                "cost": "---",
                 "flavor_text": "The woman's piercing eyes scrutinize you as she considers\nwhether to cooperate or raise further alarm.",
                 "illustration": "./images/Gangster - Ondine Champetier de Ribes.jpg",
                 "illustration_pan_x": 71,

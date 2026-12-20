@@ -3,7 +3,7 @@
     "version": 1,
     "cards": {
         "000ab66c-baf0-4d17-a46a-7bd3e06eb65a": {
-            "name": "Counterbalance",
+            "name": "Gegengewicht",
             "amount": 1,
             "project_number": 279,
             "front": {
@@ -13,8 +13,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> Each Neutral investigator cannot play or activate an ability on a non-Neutral player card more than once per phase.\n<action> Discard a non-Neutral card from your hand or from play: Place 1 resource on <name> from the token bank.  Only Neutral investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Neutral investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Jeder Neutral-Ermittler kann mehr als einmal pro Phase Nicht-Neutrale-Karten spielen oder Fähigkeiten auf Nicht-Neutralen Spielerkarten aktivieren.\n<action> Lege eine Nicht-Neutrale Karte von deiner Hand oder aus dem Spiel ab: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Neutral-Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Neutral-Ermittlern im Spiel entspricht, lege <name> ab.",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -76,7 +76,7 @@
             "encounter_set": "0a678702-d627-4897-acb9-566b01a3c4f4"
         },
         "02d6aa90-2578-4680-a07e-cd61349cb844": {
-            "name": "Display Room",
+            "name": "Ausstellungsraum",
             "amount": 1,
             "project_number": 32,
             "front": {
@@ -86,23 +86,23 @@
                     "star",
                     "circle"
                 ],
-                "flavor_text": "Many of the auction guests fancy themselves as experts in one field or another, and are eager to offer their long-winded advice to anyone who will tolerate it.",
+                "flavor_text": "Viele der Auktionsgäste halten sich für Experten auf dem einen oder anderen Gebiet und sind nur allzu bereit, jedem, der es erträgt, ihre langatmigen Ratschläge zu erteilen.",
                 "illustration": "./images/Auction - Jean-loup Moncanis.jpg",
                 "illustrator": "Illus. Jean-loup Moncanis",
                 "level": "None",
                 "shroud": "6",
-                "text": "<free> During your turn, choose and discard a card from your hand: <name> gets -X shroud until the end of your turn, where X is the cost of the discarded card. (Limit once per turn.)",
-                "traits": "Auction House.",
+                "text": "<free> Wähle während deines Zuges eine Karte von deiner Hand und lege sie ab: <name> bekommt -X Schleierwert bis zum Ende deines Zuges, wobei X die aufgedruckten Kosten der abgelegten Karte sind. (Nur ein Mal pro Zug.)",
+                "traits": "Auktionshaus.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The O'Bannions use this room as a portrait gallery for their cover operation, but for the duration of the auction, much more expensive and exotic items are shown to the bidders.",
+                "flavor_text": "Die O'Bannions nutzen diesen Raum als Porträtgalerie für ihr Tarnunternehmen, doch während der Auktion werden den Bietern weitaus teurere und exotischere Gegenstände präsentiert.",
                 "illustration": "./images/Auction - Jean-loup Moncanis.jpg",
                 "illustrator": "Illus. Jean-loup Moncanis",
-                "traits": "Auction House.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "10",
@@ -446,7 +446,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "0862943e-f5c7-44c2-9392-ed12d546c3cd": {
-            "name": "Corrupting Influence (Compulsion)",
+            "name": "Korrumpierender Einfluss (Zwang)",
             "amount": 1,
             "project_number": 287,
             "front": {
@@ -456,8 +456,8 @@
                 "illustration_scale": 0.8,
                 "illustrator": "Illus. Martina Jahodová",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> When a <cultist> or <elder_thing> token is revealed during a test performed by any investigator (choose one):\n<bullet> That test automatically fails.  Then, discard\n<name>.\n<bullet> Reveal <name> and\ntake 1 damage.",
-                "traits": "Terror.  Omen.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald ein <cultist>- oder <elder_thing>-Marker während einer Fertigkeitsprobe von einem beliebigen Ermittler enthüllt wird (wähle eins):\n<bullet> Die Fertigkeitsprobe misslingt automatisch. Dann, lege <name> ab.\n<bullet> Enthülle <name> und nimm 1 Schaden.",
+                "traits": "Schrecken. Omen.",
                 "type": "treachery"
             },
             "back": {
@@ -485,12 +485,12 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "0b3c969e-400b-48ff-a2f2-73456de0aea5": {
-            "name": "Sold Out (v. I)",
+            "name": "Ausverkauft (v. I)",
             "amount": 1,
             "project_number": 25,
             "front": {
                 "doom": "4",
-                "flavor_text": "With the auction concluded, you have a brief window before your status as a guest is reduced to trespasser.  You don't want to test the O'Bannions' capacity as hosts any more than you have to.",
+                "flavor_text": "Nachdem die Auktion beendet ist, bleibt dir nur ein kurzes Zeitfenster, bevor dein Status als Gast auf den eines Eindringlings herabgestuft wird. Du solltest die Gastfreundschaft der O’Bannions nicht mehr auf die Probe stellen, als unbedingt nötig ist.",
                 "illustration": "./images/Auction - Daniel E Green 1.jpg",
                 "illustration_pan_x": -522,
                 "illustration_pan_y": -109,
@@ -501,9 +501,9 @@
                 "type": "agenda"
             },
             "back": {
-                "name": "Past Due",
+                "name": "Überfällig",
                 "index": "2b",
-                "text": "::: blockquote\nBefore you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"\n:::\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
+                "text": "::: blockquote\nBevor du fliehen kannst, drängen dich ein halbes Dutzend Gangster mit sadistischen Grinsen im Gesicht in die Enge. Einige von ihnen umklammern stumpfe Waffen fester, während der Anführer der Bande das Wort ergreift. „Du weißt, was auf dich zukommt, aber ich bin ein fairer Mann. Ich gebe dir sogar einen Vorsprung. Du hast bis zum Ende dieses Satzes Zeit.“\n:::\nJeder Ermittler, der nicht aufgegeben hat, wird besiegt und erleidet eine körperliches Trauma, während die O’Bannions ihn vom Gelände „begleiten“.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -909,15 +909,15 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "18aa475b-c74f-424d-bfcc-afd2f0c31e9e": {
-            "name": "Driving Rain",
+            "name": "Peitschender Regen",
             "amount": 3,
             "project_number": 296,
             "front": {
                 "illustration": "./images/Sea - Unknown.jpg",
                 "illustrator": "Illus. Unknown",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.\n<for> When an investigator would take a move or investigate action during his or her turn: That investigator loses 1 resource.\n<for> At the end of the round, discard a copy of <name>.  (Max once per round)",
-                "traits": "Hazard.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Sobald ein Ermittler eine Bewegen- oder Ermitteln-Aktion während seines Zuges nimmt: Der Ermittler verliert 1 Ressource.\n<for> Am Ende der Runde, lege eine Kopie von <name> ab. (Max. 1 Mal pro Runde.)",
+                "traits": "Gefahr.",
                 "type": "treachery"
             },
             "back": {
@@ -989,7 +989,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "1d628ed1-a420-47f9-a056-4b6d9936d0a7": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 50,
             "front": {
@@ -1003,9 +1003,9 @@
                 "illustration_scale": 0.8283,
                 "illustrator": "Illus. Peter Paul Rubens",
                 "level": "None",
-                "subtitle": "Baroque Painting",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 3<investigator> resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 3<investigator> or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Barockmalerei",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 3<investigator> Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 3<investigator> oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -1036,7 +1036,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "1f6ad292-01d6-40db-abb0-80095639bcf6": {
-            "name": "Countereffort",
+            "name": "Gegenvorhaben",
             "amount": 1,
             "project_number": 280,
             "front": {
@@ -1046,8 +1046,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> After a Survivor ( <survivor> ) investigator fails a test: That investigator loses an action.\n<action> Place 2 cards from your discard pile on the bottom of your deck: Place 1 resource on <name> from the token bank.  Only Survivor ( <survivor> ) investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Survivor ( <survivor> ) investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Nachdem ein Überlebender-( <survivor> )Ermittler eine Fertigkeitsprobe misslingt: Der Ermittler verliert 1 Aktion.\n<action> Platziere 2 Karten aus deinem Ablagestapel unter deinem Deck: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Überlebender-( <survivor> )Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Überlebender-( <survivor> )Ermittler im Spiel entspricht, lege <name> ab.",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -1319,7 +1319,7 @@
             "encounter_set": "75183fb5-28d7-4522-8a0c-15727a5ee811"
         },
         "25201713-4020-4135-9f25-ef694d1302b0": {
-            "name": "Counterplay",
+            "name": "Gegenspiel",
             "amount": 1,
             "project_number": 283,
             "front": {
@@ -1329,8 +1329,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> When a Rogue ( <rogue> ) investigator would gain any amount of resources outside the upkeep phase: That investigator gains 1 fewer resource.\n<action> Spend 3 resources: Place 1 resource on <name> from the token bank.  Only Rogue ( <rogue> ) investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Rogue   ( <rogue> ) investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Sobald ein Schurke-( <rogue> )-Ermittler eine beliebige Anzahl Ressourcen außerhalb der Unterhaltsphase erhält: Der Ermittler erhält 1 Ressource weniger.\n<action> Gib 3 Ressourcen aus: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Schurke-( <rogue> )Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Schurke-( <rogue> )Ermittlern im Spiel entspricht, lege <name> ab.",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -1740,7 +1740,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "355f42a5-f50f-41c4-9b0b-f0c1bdc40cdd": {
-            "name": "Counterforce",
+            "name": "Gegenkraft",
             "amount": 1,
             "project_number": 281,
             "front": {
@@ -1750,8 +1750,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> After a Mystic ( <mystic> ) investigator resolves a <willpower> test during his or her turn: That investigator takes 1 horror.\n<action> Take 1 direct horror: Place 1 resource on <name> from the token bank.  Only Mystic ( <mystic> ) investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Mystic ( <mystic> ) investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Nachdem ein Mystiker-( <mystic> )Ermittler eine <willpower>-Probe während seines Zuges abhandelt: Der Ermittler nimmt 1 Horror.\n<action> Nimm 1 direkten Horror: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Mystiker-( <mystic> )Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Mystiker-( <mystic> )Ermittlern im Spiel entspricht, lege <name> ab.",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -1850,14 +1850,14 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "37650fb3-6000-4f7a-b250-d2d18a284b04": {
-            "name": "Spook",
+            "name": "Geist",
             "amount": 2,
             "project_number": 290,
             "front": {
                 "attack": "3",
                 "damage": 1,
                 "evade": "2",
-                "flavor_text": "Nothing to see here.",
+                "flavor_text": "Hier gibt es nichts zu sehen.",
                 "health": "2",
                 "horror": 0,
                 "illustration": "./images/Agent - Mahmoud Nagaty.jpg",
@@ -1866,8 +1866,8 @@
                 "illustration_scale": 2.572,
                 "illustrator": "Illus. Mahmoud Nagaty",
                 "level": "None",
-                "text": "<spawn> Location with the most clues without another Spook (with Victory X if possible).\nAloof.\nClues cannot be discovered from <name>'s location.\nIf there are no clues on <name>'s location, it loses aloof, gains hunter and gets +1 fight.",
-                "traits": "Humanoid.  Conspirator.",
+                "text": "<spawn> Ort mit den meisten Hinweisen ohne einen anderen <name> (mit Sieg X, falls möglich).\nZurückhaltend.\nHinweise auf Orten mit <name>  können nicht entdeckt werden.\nFalls sich keine Hinweise auf dem Ort von <name> befinden, verliert <name>  Zurückhaltend und erhält Jäger und bekommt +1 Kampf.",
+                "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
             "back": {
@@ -1949,12 +1949,12 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "37fa28f5-4426-4e60-92f7-58ccce80e0d6": {
-            "name": "Pursuit of Reason",
+            "name": "Das Streben nach Vernunft",
             "amount": 1,
             "project_number": 29,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "The bizarre idol is proof enough of the O'Bannions' theft of the cargo, but the rest of the artifacts have vanished, and you still don't know why the gangsters hijacked the shipment in the first place.  You may be able to find answers with the auction broker who handles all the transactions, but you must also consider your safe retreat with the idol in hand.",
+                "flavor_text": "Die bizarre Statue ist Beweis genug dafür, dass die O’Bannions die Ladung gestohlen haben, doch die übrigen Artefakte sind verschwunden, und du weißt immer noch nicht, warum die Gangster die Lieferung überhaupt entführt haben. Vielleicht findest du Antworten bei dem Auktionsmakler, der alle Transaktionen abwickelt, doch du musst auch daran denken, dich mit der Statue in der Hand in Sicherheit zu bringen.",
                 "illustration": "./images/Stone - Copper Centipede.jpg",
                 "illustration_pan_x": -1367.0,
                 "illustration_pan_y": -37.0,
@@ -1962,13 +1962,13 @@
                 "illustrator": "Illus. CopperCentipede",
                 "index": "3a",
                 "level": "None",
-                "text": "<obj> If each undefeated investigator has resigned, advance.",
+                "text": "<obj> Falls alle unbesiegten Ermittler aufgegeben haben, rücke vor.",
                 "type": "act"
             },
             "back": {
-                "name": "Close the Deal",
+                "name": "Das Geschäft unter Dach und Fach bringen",
                 "index": "3b",
-                "text": "<b>If there are at least 1<investigator> clues on Nora Shanley:</b>\n::: blockquote\nAfter minutes of pleading and badgering, the woman lets out an exasperated exhale of smoke.  \"Alright, alright, fine.  I've seen a lot of stupid people mess with the O'Bannions before, but this has got to take the cake.  I want to hear your reason for all this, and it had better be a good one.\"\n:::\n(<resolution><b>R2</b>)\n<b>Otherwise:</b>\n::: blockquote\nYou make for the exits as discreetly as possible, but the O'Bannions catch sight of you leaving the backroom on your way out.  The gangsters look far angrier than you expected, and a bit worn out, giving you a small advantage in the race for the front door.\n:::\n(<resolution><b>R1</b>)",
+                "text": "<b>Falls sich mindestens 1<investigator> Hinweise auf Nora Shanley befinden:</b>\n::: blockquote\nNach minutenlangem Betteln und Nörgeln stößt die Frau einen genervten Seufzer aus, während sie Rauch ausatmet. „Na gut, na gut, wie du willst. Ich habe schon viele dumme Leute gesehen, die sich mit den O’Bannions angelegt haben, aber das hier schlägt wirklich alles. Ich will wissen, warum du das alles machst, und es sollte besser ein guter Grund sein.“\n:::\n(<resolution><b>A2</b>)\n<b>Ansonsten:</b>\n::: blockquote\nDu machst dich so unauffällig wie möglich auf den Weg zu den Ausgängen, doch die O’Bannions entdecken dich, als du auf dem Weg nach draußen das Hinterzimmer verlässt. Die Gangster sehen weitaus wütender aus, als du erwartet hast, und wirken etwas erschöpft, was dir im Wettlauf zur Eingangstür einen kleinen Vorteil verschafft.\n:::\n(<resolution><b>A1</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -2150,7 +2150,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "3e8afc7a-8418-4946-b4ae-bd7a2d1d7116": {
-            "name": "Counterassault",
+            "name": "Gegenangriff",
             "amount": 1,
             "project_number": 278,
             "front": {
@@ -2160,8 +2160,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> When a Guardian ( <guardian> ) investigator would play a card: Increase that card's cost by 1.\n<action> Take 1 direct damage: Place 1 resource on <name> from the token bank.  Only Guardian ( <guardian> ) investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Guardian ( <guardian> ) investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Sobald ein Wächter-( <guardian> )Ermittler eine Karte ausspielt: Erhöhe die Kosten der Karte um 1.\n<action> Nimm 1 direkten Schaden: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Wächter-( <guardian> )Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Wächter-( <guardian> )Ermittlern im Spiel entspricht, lege <name> ab.",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -2327,7 +2327,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "4405e8f4-644b-480e-9f6d-d017cd2ff71f": {
-            "name": "Grotesque Hallucinations",
+            "name": "Groteske Halluzinationen",
             "amount": 2,
             "project_number": 277,
             "front": {
@@ -2337,8 +2337,8 @@
                 "illustration_scale": 1.5289,
                 "illustrator": "Illus. Yoann Lossel",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> If you end your turn at a location with a shroud value of 3 or higher: Reveal <name> and discard a card from your hand at random.\n<action> Choose a non-weakness card in your discard pile and remove it from the game: Discard <name>.",
-                "traits": "Madness.  Omen.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Falls du deinen Zug an einem Ort mit einem Schleierwert von 3 oder höher beendest: Enthülle <name> und lege eine zufällige Karte von deiner Hand ab.\n<action> Wähle 1 Nicht-Schwäche-Karteaus deinem Ablagestabel und entferne sie aus dem Spiel: Lege <name> ab.",
+                "traits": "Wahnsinn.  Omen.",
                 "type": "treachery"
             },
             "back": {
@@ -2614,19 +2614,19 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "4e08b631-fdd3-4a1d-b925-fc33014ca3dc": {
-            "name": "Bidding War",
+            "name": "Bietergefecht",
             "amount": 3,
             "project_number": 40,
             "front": {
-                "flavor_text": "In the heat of the moment, you might have overbid\nwhile trying to keep up appearances.",
+                "flavor_text": "In der Hitze des Gefechts hast du vielleicht zu viel geboten, um den Schein zu wahren.",
                 "illustration": "./images/Auction - Daniel E Green 2.jpg",
                 "illustration_pan_x": 148,
                 "illustration_pan_y": -485,
                 "illustration_scale": 2.4,
                 "illustrator": "Illus. Daniel E. Green",
                 "level": "None",
-                "text": "<rev> If it is agenda 2, <name> gains surge.  Otherwise, put <name> into play next to the agenda deck.\n<for> When you activate the <free> ability on Auction Hall: Test <willpower> (3).  If you fail, place 2 additional resources on the current Auction Lot.  If you fail by 2 or more, take 1 horror.  Whether you succeed or fail, discard <name>.",
-                "traits": "Blunder.",
+                "text": "<rev>  Falls Agenda 2 aktuell ist, erhält <name> Nachrüsten. Ansonsten bringe <name> neben dem Agendadeck ins Spiel.\n<for> Sobald du die <free>-Fähigkeit des Auktionssaals aktivierst: Führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, platziere 2 zusätzliche Ressourcen auf das aktuelle Auktionslos. Falls die Probe um 2 oder mehr misslingt, nimm 1 horror. Unabhängig davon, ob die Probe gelingt oder misslingt, lege <name> ab.",
+                "traits": "Patzer.",
                 "type": "treachery"
             },
             "back": {
@@ -2712,7 +2712,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "502751bd-26f4-4cd8-90c1-3e96a93206db": {
-            "name": "Counterintelligence",
+            "name": "Gegenspionage",
             "amount": 1,
             "project_number": 282,
             "front": {
@@ -2722,8 +2722,8 @@
                 "illustration_scale": 2.0661,
                 "illustrator": "Illus. AlignWebdesign",
                 "level": "None",
-                "text": "Surge.\n<rev> Put <name> into play next to the agenda deck.\n<for> After a Seeker ( <seeker> ) investigator discovers any amount of clues: That investigator discards a card from his or her hand at random.\n<action> Place 1 of your clues on your location: Place 1 resource on <name> from the token bank.  Only Seeker ( <seeker> ) investigators may take this action.  Then, if there are a number of resources on <name> equal to the number of Seeker ( <seeker> ) investigators in the game, discard <name>.",
-                "traits": "Scheme.  Countermeasure.",
+                "text": "Nachrüsten.\n<rev> Bringe <name> neben dem Agendadeck ins Spiel.\n<for> Nachdem ein Sucher-( <seeker> ) Ermittler eine beliebige Anzahl an Hinweisen entdeckt: Der Ermittler legt eine zufällige Karte von seiner Hand ab.\n<action> Platziere 1 deiner Hinweise auf deinem Ort: Platziere 1 Ressource aus dem Markervorrat auf <name>. Nur Sucher-( <seeker> )Ermittler können diese Aktion durchführen. Falls dann die Anzahl der Ressourcen auf <name> der Anzahl an Sucher-( <seeker> )Ermittlern im Spiel entspricht, lege <name> ab.  ",
+                "traits": "Komplott. Gegenmaßnahme.",
                 "type": "treachery"
             },
             "back": {
@@ -2807,7 +2807,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "534564da-3f70-4426-aa66-239e4ea1f781": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 51,
             "front": {
@@ -2821,9 +2821,9 @@
                 "illustration_scale": 1.0229,
                 "illustrator": "Illus. Stino San",
                 "level": "None",
-                "subtitle": "Ming Dynasty Vase",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 4<investigator> resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 4<investigator> or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Vase aus der Ming-Dynastie",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 4<investigator> Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 4<investigator> oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -2940,7 +2940,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "55895b14-c56f-4c8a-9bb3-6ee37477cc4e": {
-            "name": "Smoking Lounge",
+            "name": "Raucherlounge",
             "amount": 1,
             "project_number": 31,
             "front": {
@@ -2950,22 +2950,22 @@
                     "star",
                     "circle"
                 ],
-                "flavor_text": "The vain and shallow gather in the smoking lounge to rub shoulders with those richer than themselves.  Perhaps showing off a bit of wealth will encourage them to warm up to you.",
+                "flavor_text": "Die Eitlen und Oberflächlichen versammeln sich in der Raucherlounge, um mit Menschen auf Tuchfühlung zu gehen, die reicher sind als sie selbst. Vielleicht bringt ein wenig zur Schau gestellter Reichtum sie dazu, dir gegenüber aufgeschlossener zu sein.",
                 "illustration": "./images/Lounge.jpg",
                 "illustration_pan_x": -195.0,
                 "illustration_pan_y": 209.0,
                 "level": "None",
                 "shroud": "3",
-                "text": "<action>: <b>Parley</b>.  Test <willpower> or <intellect> (7).  You get +X skill value for this test, where X is the cost of the <t>Item</t>asset you control with the highest cost.  If you succeed, gain a clue (from the token bank).",
-                "traits": "Auction House.",
+                "text": "<action>: <b>Verhandlung</b>. Führe eine <willpower>- oder <intellect>-Probe (7) durch. Du bekommst für diese Probe +X auf deinen Fertigkeitswert, wobei X die aufgedruckten Kosten der <t>Gegenstand</t>-Vorteilskarte mit den höchsten Kosten sind. Falls die Probe gelingt, erhältst du 1 Hinweis (aus dem Markervorrat).",
+                "traits": "Auktionshaus.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "A dense haze emitted from dozens of cigarettes and cigars blankets the populated room.  Here, bidders wait idly for auction lots more to their liking.",
+                "flavor_text": "Ein dichter Rauch, der von Dutzenden Zigaretten und Zigarren ausgeht, hüllt den gut besuchten Raum ein. Hier warten die Bieter untätig auf Auktionslose, die ihnen besser gefallen.",
                 "illustration": "./images/Lounge.jpg",
-                "traits": "Auction House.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "9",
@@ -3067,7 +3067,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "590854ad-850e-4cc8-ae16-d1fd6acf1709": {
-            "name": "Out of Murky Darkness",
+            "name": "Aus der tiefsten Dunkelheit",
             "amount": 2,
             "project_number": 294,
             "front": {
@@ -3077,8 +3077,8 @@
                 "illustration_scale": 1.3438,
                 "illustrator": "Illus. Unknown",
                 "level": "None",
-                "text": "<rev> Put <name> into play in your threat area.\n<for> After you enter a location: Each <t>Deep One</t>or <t>Hybrid</t>enemy already at that location makes an immediate attack against you.  (Limit once per phase).\n<action>: Test <agility> (3).  If you succeed, discard <name>.",
-                "traits": "Tactic.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\n<for> Nachdem du einen Ort betreten hast: Jeder <t>Tiefes Wesen</t>- oder <t>Hybrid</t>-Gegner, der bereits an diesem Ort ist, führt sofort einen Angriff durch.(Nur ein Mal pro Phase.)\n<action>: Führe eine <agility>-Probe (3) durch. Falls die Probe gelingt, lege <name> ab.",
+                "traits": "Taktik.",
                 "type": "treachery"
             },
             "back": {
@@ -3088,7 +3088,7 @@
             "encounter_set": "fdb10e74-bc33-4a5b-8adf-867dd6079384"
         },
         "5bd555b6-8735-4fc7-ba91-01e3bc9bfd46": {
-            "name": "Broker's Office",
+            "name": "Maklerbüro",
             "amount": 1,
             "project_number": 35,
             "front": {
@@ -3097,26 +3097,26 @@
                 "connections": [
                     "t"
                 ],
-                "flavor_text": "Your sudden entrance startles the woman at the desk, who looks to you with indignation and confusion.",
+                "flavor_text": "Dein plötzliches Auftauchen erschreckt die Frau am Schreibtisch, die dich empört und verwirrt ansieht.",
                 "illustration": "./images/Auction - Brad Robinson.jpg",
                 "illustration_pan_x": -269.0,
                 "illustration_pan_y": 206.0,
                 "illustrator": "Illus. Brad Robinson",
                 "level": "None",
                 "shroud": "4",
-                "text": "<for> After you reveal <name>, put the set-aside Nora Shanley into play at <name>.\n<for> At the end of the enemy phase, if there is at least 1 investigator at <name>: Move each unengaged enemy 1 location toward <name>.",
-                "traits": "Auction House.",
+                "text": "<for> Nachdem du das  <name> enthüllt hast, bringe die beiseite gelegte Nora Shanley im <name> ins Spiel.\n<for> Am Ende der Gegnerphase, falls mindestens 1 Ermittler sich im <name> befindet: Bewege jeden Gegner, der nicht in einen Kampf verwickelt ist, 1 Ort Richtung <name>.",
+                "traits": "Auktionshaus.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Further down the service corridor and around one corner stands a door with the word \"Broker\" in gold lettering over frosted glass.  Another criminal thug, bigger than any two others put together, stands in front of it coolly.",
+                "flavor_text": "Weiter den Dienstgang hinunter und hinter einer Ecke befindet sich eine Tür, über deren Milchglas das Wort Makler in goldenen Buchstaben prangt. Davor steht gelassen ein weiterer krimineller Schläger, der größer ist als zwei andere zusammen.",
                 "illustration": "./images/Auction - Brad Robinson.jpg",
                 "illustrator": "Illus. Brad Robinson",
-                "text": "Investigators cannot enter <name>.",
-                "traits": "Auction House.",
+                "text": "Ermittler können das <name> nicht betreten.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "13",
@@ -3134,24 +3134,24 @@
                     "quote",
                     "heart"
                 ],
-                "flavor_text": "The lobby bustles with hopeful bidders that make it a chore to navigate,\nbut also provide a constant stream of distractions for the O'Bannion guards.",
+                "flavor_text": "In der Lobby wimmelt es von hoffnungsvollen Bietern, was das Vorankommen erschwert, den O'Bannion-Wachen aber auch für ständige Ablenkung sorgt.",
                 "illustration": "./images/Foyer - Karl Beiler.jpg",
                 "illustration_pan_x": -190.0,
                 "illustration_pan_y": 175.0,
                 "illustrator": "Illus. Karl Beiler",
                 "level": "None",
                 "shroud": "2",
-                "text": "<action>: <b>Resign</b>.  You depart while you still can.\nIf the investigators \"cooperated with the O'Bannions,\" <name> gains:  \"<action>: Test <intellect> or <agility> (2).  This test gets +1 difficulty for each clue on <name>.  If you succeed, choose a <t>Weapon</t> asset beneath <name> and place that card into its owner's hand.  If you succeed by 2 or more, you may choose an additional card and place that card into its owner's hand.\"",
-                "traits": "Auction House.",
+                "text": "<action>: <b>Aufgeben</b>. Du gehtst, solange du noch kannst.\nFalls die Ermittler \"mit den O'Bannions kooperiert haben\", erhält <name>:  \"<action>: Führe eine <intellect>- oder <agility>-Probe (2) durch. Erhöhe die Schwierigkeit dieser Fertigkeitsprobe um 1 für jeden Hinweis auf  <name>. Falls die Probe gelingt, wähle eine <t>Waffe</t>-Vorteilskarte unter <name> und füge die Karte der Hand des Besitzers hinzu. Falls die Probe um 2 oder mehr gelungen ist, darfst du eine zusätzliche Karte wählen und der Hand ihres Besitzers hinzufügen.\"",
+                "traits": "Auktionshaus.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Despite the supposed secrecy of the event, socialites cluster in the lobby by the dozen, drawn in by the allure of opulence.",
+                "flavor_text": "Trotz der vermeintlichen Geheimhaltung der Veranstaltung drängen sich Dutzende von Prominenten in der Lobby, angezogen vom Glanz des Luxus.",
                 "illustration": "./images/Foyer - Karl Beiler.jpg",
                 "illustrator": "Illus. Karl Beiler",
-                "traits": "Auction House.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "8",
@@ -3176,7 +3176,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "6043a661-661b-4665-a44c-85209cd8ce50": {
-            "name": "O'Bannion Sentry",
+            "name": "O'Bannion-Wache",
             "amount": 1,
             "project_number": 37,
             "front": {
@@ -3191,10 +3191,10 @@
                 "illustration_scale": 2.4,
                 "illustrator": "Illus. Anton Valiukonis",
                 "level": "None",
-                "text": "Alert.\n<name> gets +1<investigator> health.\n<for> After you defeat <name>: Reveal Broker's Office.\n<for> After you evade <name> by 2 or more: Reveal Broker's Office.  For the remainder of the scenario, <name> gains hunter.",
-                "traits": "Humanoid.  Criminal.  Elite.",
+                "text": "Alarmiert.\n<name> bekommt +1<investigator> Ausdauer.\n<for> Nachdem du die <name> besiegst: Enthülle das Maklerbüro.\n<for> Nachdem du der <name> erfolgreich um 2 oder mehr entkommen bist: Enthülle das Maklerbüro. Für den Rest des Szenarios erhält die <name> Jäger.\n",
+                "traits": "Humanoid. Krimineller. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -3203,7 +3203,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "608242ce-533c-42c9-ae22-aead653f6f1d": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 49,
             "front": {
@@ -3217,9 +3217,9 @@
                 "illustration_scale": 0.6,
                 "illustrator": "Illus. Oskar Matuła",
                 "level": "None",
-                "subtitle": "Antique Clock",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 2<investigator> + 2 resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 2<investigator> + 2 or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Antike Standuhr",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 2<investigator> +2 Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 2<investigator> +2 oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -3320,7 +3320,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "64fc7cd3-0d31-4a44-bc98-91ffeeea763b": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 47,
             "front": {
@@ -3334,9 +3334,9 @@
                 "illustration_scale": 1,
                 "illustrator": "Illus. Jorge Andrés Pineda Camacho",
                 "level": "None",
-                "subtitle": "Spanish Doubloons",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 2<investigator> resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 2<investigator> or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Spanische Dublonen",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 2<investigator> Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 2<investigator> oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -3396,14 +3396,14 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "66b109c6-cb88-4ba9-9285-d8f02b654dea": {
-            "name": "Delusional Dreamer",
+            "name": "Verblendeter Träumer",
             "amount": 2,
             "project_number": 276,
             "front": {
                 "attack": "3",
                 "damage": 0,
                 "evade": "3",
-                "flavor_text": "\"...the dreams of sensitive men assumed a heightened vividness and darkened with dread of a giant monster’s malign pursuit...\"\n-- H. P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "\"... die Träume sensibler Männer gewannen an Lebendigkeit und wurden von der Angst vor der bösartigen Verfolgung durch ein riesiges Monster überschattet ...\"\n-- H. P. Lovecraft, Cthulhus Ruf",
                 "health": "2",
                 "horror": 1,
                 "illustration": "./images/Dreamer - Frederick Cooper.jpg",
@@ -3412,8 +3412,8 @@
                 "illustration_scale": 1.915,
                 "illustrator": "Illus. Frederick Cooper",
                 "level": "None",
-                "text": "Hunter.  <spawn> Engaged with prey.\n<pre> Investigator with the most encounter cards in his or her hand.\n<for> After <name> engages you: Take 1 damage or 1 horror for each encounter card in your hand.",
-                "traits": "Humanoid.  Lunatic.",
+                "text": "Jäger.  <spawn> Mit seiner Beute in einen Kampf verwickelt.\n<prey> Ermittler mit den meisten Begegnungskarten auf der Hand.\n<for> Nachdem <name> dich in einen Kampf verwickelt: Nimm 1 Schaden oder 1 Horror für jede Begegnungskarte auf deiner Hand.",
+                "traits": "Humanoid. Verrückter.",
                 "type": "enemy"
             },
             "back": {
@@ -3537,7 +3537,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "6ab78f00-b303-4dc0-ae91-f69bd202d921": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 45,
             "front": {
@@ -3551,9 +3551,9 @@
                 "illustration_scale": 3.58,
                 "illustrator": "Illus. Tom Quartermaine",
                 "level": "None",
-                "subtitle": "Pearl Jewelry Set",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 1<investigator> + 1 resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 1<investigator> + 1 or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Perlenschmuck-Set",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 1<investigator> +1 Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 1<investigator> +1 oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -3818,7 +3818,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "6f24be8e-516c-40d5-ba4a-6b1ddcd22f4d": {
-            "name": "Abyssal Visions",
+            "name": "Visionen der Tiefsee",
             "amount": 2,
             "project_number": 286,
             "front": {
@@ -3827,7 +3827,7 @@
                 "illustration_pan_y": -4.0,
                 "illustrator": "Illus. Walter Brocca",
                 "level": "None",
-                "text": "<rev> Put <name> into play in your threat area.\n<for> When you would reveal chaos tokens for a test you are performing: Reveal an additional token and cancel the token with the highest modifier.  The <auto_fail> token is considered to be lower than each other token.\n(Limit once per test.)\n<for> At the end of the round, discard <name>.\n\n",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\n<for> Sobald du eine beliebige Anzahl Chaosmarker für eine Fertigkeitsprobe enthüllen würdest, die du durchführst: Enthülle einen zusätzlichen Marker und hebe den Marker mit dem höchsten Modifikator auf. Der <auto_fail>-Marker  gilt als niedriger als alle anderen Marker. (Nur ein Mal pro Probe.)\n<for> Am Ende der Runde, lege <name> ab.\n",
                 "traits": "Omen.",
                 "type": "treachery"
             },
@@ -3838,7 +3838,7 @@
             "encounter_set": "618863e3-4779-4216-9c0a-3700e74bf5d6"
         },
         "6fd9cbf4-f2ac-4c34-add8-5013deb60b5c": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 46,
             "front": {
@@ -3852,9 +3852,9 @@
                 "illustration_scale": 1.689,
                 "illustrator": "Illus. Andre Cheong",
                 "level": "None",
-                "subtitle": "Ceremonial Weapon",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 1<investigator> + 2 resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 1<investigator> + 2 or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Zeremonieller Dolch",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 1<investigator> +2 Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 1<investigator> +2 oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -3864,12 +3864,12 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "700a0e02-4e46-4b50-8028-b8b15b828bd6": {
-            "name": "Private Access",
+            "name": "Privater Zugang",
             "amount": 1,
             "project_number": 27,
             "front": {
                 "clues": "4<per>",
-                "flavor_text": "The storage for the gang's stolen goods must be further inside, but security is tight, as expected.  There's got to be some way to discreetly clear the door of the gangsters standing guard.",
+                "flavor_text": "Das Lager für die Beute der Bande muss weiter im Inneren liegen, aber die Sicherheitsvorkehrungen sind, wie zu erwarten, streng. Es muss doch einen Weg geben, die vor der Tür Wache stehenden Gangster unauffällig aus dem Weg zu räumen.",
                 "illustration": "./images/Stone - Copper Centipede.jpg",
                 "illustration_pan_x": -1367.0,
                 "illustration_pan_y": -37.0,
@@ -3877,13 +3877,13 @@
                 "illustrator": "Illus. CopperCentipede",
                 "index": "1a",
                 "level": "None",
-                "text": "<obj> Only investigators at Auction Hall can spend the requisite number of clues to advance.",
+                "text": "<obj> Nur Ermittler im Auktionssaal können als Gruppe die benötigten Hinweise ausgeben, um vorzurücken.",
                 "type": "act"
             },
             "back": {
-                "name": "Someone Else's Problem",
+                "name": "Problem von jemand anderem",
                 "index": "1b",
-                "text": "::: blockquote\nAs you mingle with the other socialites and criminals, it quickly becomes apparent that the auction has a lot going on beneath the surface.  Mixed into the crowds are several dark figures that keep trying to corner and eliminate you, and you're not even sure if they're with the O'Bannions or not.  However, between the action, you are able to observe yet another out-of-place figure.  Tips from other patrons help you to identify a member of the Sheldon Gang – one of the O'Bannions' rivals – casing the auction house.  You pass this tip to the O'Bannion sentries, who advance into the crowd, leaving you free access to the back rooms.  Duty is one thing, but bad blood is another.\n:::\nReveal Service Corridor and put the set-aside Storage Vault location into play.",
+                "text": "::: blockquote\nWährend du dich unter die anderen Prominenten und Kriminellen mischst, wird schnell klar, dass hinter der Auktion viel mehr steckt, als man auf den ersten Blick sieht. In der Menge mischen sich mehrere zwielichtige Gestalten, die immer wieder versuchen, dich in die Enge zu treiben und auszuschalten, und du bist dir nicht einmal sicher, ob sie zu den O’Bannions gehören oder nicht. Zwischen all dem Trubel fällt dir jedoch eine weitere Gestalt auf, die hier fehl am Platz wirkt. Hinweise von anderen Besuchern helfen dir dabei, ein Mitglied der Sheldon-Bande – einer der Rivalen der O’Bannions – zu identifizieren, das das Auktionshaus auskundschaftet. Du gibst diesen Hinweis an die Wachen der O’Bannions weiter, die in die Menge vordringen und dir so freien Zugang zu den Hinterzimmern verschaffen. Pflicht ist eine Sache, aber alte Feindschaften sind eine andere.\n:::\nEnthülle den  Dienstkorridor und bringe den beiseite gelegten Lagerraum ins Spiel.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -4081,7 +4081,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "74b2a099-4c86-4766-a4e4-c768c7ade3d2": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 48,
             "front": {
@@ -4095,9 +4095,9 @@
                 "illustration_scale": 1.84,
                 "illustrator": "Illus. Pieter Coecke van Aelst",
                 "level": "None",
-                "subtitle": "Medieval Tapestry",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 2<investigator> + 1 resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 2<investigator> + 1 or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Mittelalterlicher Wandteppich",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 2<investigator> +1 Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 2<investigator> +1 oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -4203,7 +4203,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "77b22079-83e3-4e95-948a-34a93fa669bc": {
-            "name": "Auction Lot",
+            "name": "Auktionslos",
             "amount": 1,
             "project_number": 44,
             "front": {
@@ -4217,9 +4217,9 @@
                 "illustration_scale": 3.0403,
                 "illustrator": "Illus. Victoria Zavyalova",
                 "level": "None",
-                "subtitle": "Vintage Wine",
-                "text": "<for> When the current agenda would advance and this card is next to the agenda deck, remove all doom from play and resolve whichever of the following is true:\n<bullet> If there are fewer than 1<investigator> resources on this card, the investigators do not\nwin the auction.  Remove this card from the game.\n<bullet> If there are 1<investigator> or more resources on this card, the investigators win the\nauction.  Investigators as a group must pay resources equal to the amount of\nresources on this card.  If you cannot, remove this card from the game and\neach investigator takes 2 damage.  Otherwise, remove all resources from this\ncard and choose an investigator to take control of it.",
-                "traits": "Item.",
+                "subtitle": "Jahrgangswein",
+                "text": "<for> Sobald die aktuelle Agenda vorrückt und diese Karte neben dem Agendadeck liegt, entferne sämtliches Verderben aus dem Spiel und handle das Zutreffende hierunter ab:\n<bullet> Falls sich weniger als 1<investigator> Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion nicht. Entferne diese Karte aus dem Spiel.\n<bullet> Falls sich 1<investigator> oder mehr Ressourcen auf dieser Karte befinden, gewinnen diese Ermittler diese Auktion.  Die Ermittler  müssen als Gruppe Ressourcen entsprechend der Ressourcen auf dieser Karte bezahlen. Falls du das nicht kannst,  entferne diese Karte aus dem Spiel und jeder Ermittler nimmt 2 Schaden. Ansonsten entferne alle Ressourcen von dieser Karte und wähle einen Ermittler, der die Kontrolle über diese Karte übernimmt.",
+                "traits": "Gegenstand.",
                 "type": "asset"
             },
             "back": {
@@ -4353,7 +4353,7 @@
                 "attack": "3",
                 "damage": 2,
                 "evade": "2",
-                "flavor_text": "You know too much.",
+                "flavor_text": "Du weißt zu viel.",
                 "health": "3",
                 "horror": 0,
                 "illustration": "./images/Agent - Liam Axelrod.jpg",
@@ -4362,8 +4362,8 @@
                 "illustration_scale": 4,
                 "illustrator": "Illus. Liam Axelrod",
                 "level": "None",
-                "text": "Hunter.  Retaliate.\nIf there is a <t>Countermeasure</t>treachery in play that matches the class of an investigator at <name>'s location, <name> gets +1 fight and alert.",
-                "traits": "Humanoid.  Conspirator.",
+                "text": "Jäger. Zurückschlagen.\nFalls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit einer Klasse eines Ermittlers am Ort von <name> übereinstimmt, erhält <name> +1 Kampf und Alarmiert.",
+                "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
             "back": {
@@ -4459,7 +4459,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "85080674-7ae9-40aa-b6dc-4c470fc1b3be": {
-            "name": "Pickpocket",
+            "name": "Taschendieb",
             "amount": 2,
             "project_number": 39,
             "front": {
@@ -4473,8 +4473,8 @@
                 "illustration_pan_y": 748.0,
                 "illustrator": "Illus. Laura Harper Lake",
                 "level": "None",
-                "text": "Aloof.  Hunter.  <pre> Most resources.\n<for> At the end of the enemy phase, if <name> is ready and unengaged: Move 2 resources from each investigator at <name>'s location to <name>.\n<for> When you defeat or discard <name>: Move all resources on <name> to the resource pools of investigators at <name>'s location (distributed as you wish).",
-                "traits": "Humanoid.  Criminal.",
+                "text": "Zurückhaltend. Jäger. <prey> Meiste Ressourcen.\n<for> Am Ende der Gegnerphase, falls <name> spielbereit und nicht in einen Kampf verwickelt ist: Bewege 2 Ressourcen von jedem Ermittler am Ort von <name> auf <name>.\n<for> Sobald du <name> besiegst oder ablegst: Bewege alle Ressourcen auf <name> in den Ressourcen-<br>vorrat der Ermittler am Ort von <name> (du entscheidest, wie viele Ressourcen jeder Ermittler erhält).",
+                "traits": "Humanoid. Krimineller.",
                 "type": "enemy"
             },
             "back": {
@@ -4484,7 +4484,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "8508f36b-b628-4d3b-a5f2-f0b47532f605": {
-            "name": "Archaic Evils",
+            "name": "Uraltes Unheil",
             "amount": 3,
             "project_number": 272,
             "front": {
@@ -4494,7 +4494,7 @@
                 "illustration_scale": 1.5289,
                 "illustrator": "Illus. Björn Lensig",
                 "level": "None",
-                "text": "Peril.\n<rev> Reveal the top 3 cards of your deck.  You must either (choose one):\n<bullet> Draw each weakness revealed and remove each\nother revealed card from the game.\n<bullet> Shuffle each revealed card back into your deck.\nPlace 1 doom on the current agenda.  This effect\ncan cause the current agenda to advance.",
+                "text": "Wagnis.\n<rev> Enthülle die obersten 3 Karten deines Decks. Du musst entweder (wähle eins):\n<bullet> Ziehe jede Schwäche und entferne jede andere Karte aus dem Spiel.\n<bullet> Mische jede enthüllte Karte wieder in dein Deck zurück. Platziere 1 Verderbensmarker auf die aktuelle Agenda. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
                 "traits": "Omen.",
                 "type": "treachery"
             },
@@ -4582,7 +4582,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "8712427c-4189-454a-ae8f-b689f514271b": {
-            "name": "Corrupting Influence (Strain)",
+            "name": "Korrumpierender Einfluss (Belastung)",
             "amount": 1,
             "project_number": 288,
             "front": {
@@ -4592,8 +4592,8 @@
                 "illustration_scale": 0.8,
                 "illustrator": "Illus. Martina Jahodová",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> When a <cultist> or <elder_thing> token is revealed during a test performed by any investigator (choose one):\n<bullet> That test automatically fails.  Then, discard\n<name>.\n<bullet> Reveal <name> and\ntake 1 horror.",
-                "traits": "Terror.  Omen.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald ein <cultist>- oder <elder_thing>-Marker während einer Fertigkeitsprobe von einem beliebigen Ermittler enthüllt wird (wähle eins):\n<bullet> Die Fertigkeitsprobe misslingt automatisch. Dann, lege <name> ab.\n<bullet> Enthülle <name> und nimm 1 Horror.",
+                "traits": "Schrecken. Omen.",
                 "type": "treachery"
             },
             "back": {
@@ -4827,7 +4827,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "91304a5d-c7a0-4d28-8c83-26d2960ebae1": {
-            "name": "Keeping Tabs",
+            "name": "Im Blick behalten",
             "amount": 3,
             "project_number": 42,
             "front": {
@@ -4837,8 +4837,8 @@
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Joseph Gronow",
                 "level": "None",
-                "text": "<rev> If it is agenda 2, <name> gains surge.  Otherwise, put it into play next to the agenda deck.\n<reaction> After an investigator activates the <free> ability on Auction Hall: Discard one copy of <name>. (Max once per effect.)\n<for> At the end of the round, if the investigators did not activate the <free> ability on Auction Hall: Each investigator takes 1 damage and places 1 of their clues on their location.",
-                "traits": "Scheme.",
+                "text": "<rev> Falls Agenda 2 aktuell ist, erhält <name> Nachrüsten. Ansonsten bringe <name> neben dem Agendadeck ins Spiel.\n<reaction> Nachdem du die <free>-Fähigkeit des Auktionssaals aktivierst: Lege eine Kopie von <name> ab. (Max. 1 Mal pro Effekt.)\n<for> Am Ende der Runde, falls die Ermittler die <free>-Fähigkeit des Auktionssaals nicht aktiviert haben: Jeder Ermittler nimmt 1 Schaden und platziert 1 Hinweis auf seinem Ort.",
+                "traits": "Komplott.",
                 "type": "treachery"
             },
             "back": {
@@ -5081,12 +5081,12 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "958a60d2-375c-4504-b43a-3741dfa60c48": {
-            "name": "Sold Out (v. II)",
+            "name": "Ausverkauft (v. II)",
             "amount": 1,
             "project_number": 26,
             "front": {
                 "doom": "2",
-                "flavor_text": "With the auction concluded, you have a brief window before your status as a guest is reduced to trespasser.  The O'Bannions are particularly eager to evict the auction patrons thanks to the commotion you raised earlier to slip inside, so you'll have to work quickly.",
+                "flavor_text": "Nachdem die Auktion beendet ist, bleibt dir nur ein kurzes Zeitfenster, bevor dein Status als Gast auf den eines Eindringlings herabgestuft wird. Die O'Bannions sind besonders darauf aus, die Auktionsbesucher hinauszuwerfen – wegen des Tumults, den du vorhin verursacht hast, um dich hineinzuschleichen –, daher musst du schnell handeln.",
                 "illustration": "./images/Auction - Daniel E Green.jpg",
                 "illustration_pan_x": -522,
                 "illustration_pan_y": -109,
@@ -5097,9 +5097,9 @@
                 "type": "agenda"
             },
             "back": {
-                "name": "Past Due",
+                "name": "Überfällig",
                 "index": "2b",
-                "text": "::: blockquote\nBefore you can make your exit, a half dozen gangsters corner you with sadistic smirks on their faces.  Several of them tighten their grip around blunt instruments as the leader of the pack speaks.  \"You know what's coming, but I'm a fair man.  I'll even give you a head start.  You have until the end of this sentence.\"\n:::\nEach investigator who has not resigned is defeated and takes a physical trauma as the O'Bannions \"escort\" them from the premises.",
+                "text": "::: blockquote\nBevor du fliehen kannst, drängen dich ein halbes Dutzend Gangster mit sadistischen Grinsen im Gesicht in die Enge. Einige von ihnen umklammern stumpfe Waffen fester, während der Anführer der Bande das Wort ergreift. „Du weißt, was auf dich zukommt, aber ich bin ein fairer Mann. Ich gebe dir sogar einen Vorsprung. Du hast bis zum Ende dieses Satzes Zeit.“\n:::\nJeder Ermittler, der nicht aufgegeben hat, wird besiegt und erleidet eine körperliches Trauma, während die O’Bannions ihn vom Gelände „begleiten“.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -5170,7 +5170,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "98cdf53a-f249-4254-9fa2-05ccdac02bfe": {
-            "name": "Auction Security",
+            "name": "Auktions-Security",
             "amount": 2,
             "project_number": 38,
             "front": {
@@ -5184,8 +5184,8 @@
                 "illustration_pan_y": 762.0,
                 "illustrator": "Illus. vetalll",
                 "level": "None",
-                "text": "<pre> Most resources.\nHunter.  Aloof.\n<for> After the 'hunter enemies move' step of the enemy phase, if there are no resources on an Auction Lot asset and <name> is unengaged: <name> engages an investigator at its location (according to prey).",
-                "traits": "Humanoid.  Criminal.",
+                "text": "<prey> Meiste Ressourcen.\nJäger. Zurückhaltend.\n<for> Nach dem Schritt 'Bewegung der Gegner' der Gegnerphase, falls sich keine Ressourcen auf einem Auktionslos befinden und <name> nicht in einen Kampf verwickelt ist: <name> verwickelt einen Ermittler an seinem Ort in einen Kampf (entsprechend der Beute-Anweisung).",
+                "traits": "Humanoid.  Krimineller.",
                 "type": "enemy"
             },
             "back": {
@@ -5289,7 +5289,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "9bc336ee-fbe0-4502-990c-e68683b6ccef": {
-            "name": "Storage Vault",
+            "name": "Lagerraum",
             "amount": 1,
             "project_number": 36,
             "front": {
@@ -5298,7 +5298,7 @@
                 "connections": [
                     "t"
                 ],
-                "flavor_text": "Despite the stillness of the storage room, your eyes tell you that something is moving.  Or is it you that's moving?",
+                "flavor_text": "Trotz der Stille im Lagerraum sagt dir dein Blick, dass sich etwas bewegt. Oder bist du es, der sich bewegt?",
                 "illustration": "./images/Auction - Long Wang.jpg",
                 "illustration_pan_x": -374.0,
                 "illustration_pan_y": -235.0,
@@ -5306,18 +5306,18 @@
                 "illustrator": "Illus. Long Wang",
                 "level": "None",
                 "shroud": "3",
-                "text": "<b>Non-Euclidean</b> – Lose 1 resource or discard a card from your hand at random (you must choose one).\n<for> After you discover any amount of clues from <name> and you did not succeed at investigating by 1 or more (including discovering clues without investigating): Move to a connecting location.",
-                "traits": "Auction House.",
+                "text": "<b>Nicht-Euklidisch</b> – Verliere 1 Ressource oder lege eine zufällige Karte von deiner Hand ab (wähle eins).\n<for> Nachdem du eine beliebige Anzahl Hinweise im <name> entdeckt hast und die Probe nicht um 1 oder mehr gelungen ist (einschließlich des Entedeckens von Hinweisen ohne Ermitteln): Bewege dich an einen benachbarten Ort.",
+                "traits": "Auktionshaus.",
                 "type": "location",
-                "victory": "Victory 2."
+                "victory": "Sieg 2."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "A ramp leads down to an enormous cellar, which once was used for storage of gallery paintings.  Some paintings remain, but knowing the O'Bannions, only stolen or forged ones.",
+                "flavor_text": "Eine Rampe führt hinunter zu einem riesigen Keller, der einst zur Lagerung von Gemälden der Galerie diente. Einige Gemälde sind noch vorhanden, aber wie man die O’Bannions kennt, handelt es sich dabei nur um gestohlene oder gefälschte Werke.",
                 "illustration": "./images/Auction - Long Wang.jpg",
                 "illustrator": "Illus. Long Wang",
-                "traits": "Auction House.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "14",
@@ -5454,12 +5454,12 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "a1914a74-7ca4-43a7-90d7-c9821bb489f7": {
-            "name": "Ill-Gotten Gains",
+            "name": "Ehrlos erworbene Einnahmen",
             "amount": 1,
             "project_number": 28,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "You've got to make the most of your time before the O'Bannions tighten their security once more.  If the stolen artifacts are anywhere on the premises, then there's only one place to look.",
+                "flavor_text": "Du musst deine Zeit optimal nutzen, bevor die O'Bannions ihre Sicherheits-<br>vorkehrungen erneut verschärfen. Wenn sich die gestohlenen Artefakte irgendwo auf dem Gelände befinden, gibt es nur einen Ort, an dem man suchen muss.",
                 "illustration": "./images/Stone - Copper Centipede.jpg",
                 "illustration_pan_x": -1367.0,
                 "illustration_pan_y": -37.0,
@@ -5467,13 +5467,13 @@
                 "illustrator": "Illus. CopperCentipede",
                 "index": "2a",
                 "level": "None",
-                "text": "<obj> If Storage Vault is revealed and there are no clues on it, advance.",
+                "text": "<obj> Falls der Lagerraum enthüllt ist und sich keine Hinweise darauf befinden, rücke vor.",
                 "type": "act"
             },
             "back": {
-                "name": "The Warped Idol",
+                "name": "Das verzerrte Idol",
                 "index": "2b",
-                "text": "::: blockquote\nYour search through the auction storage grows steadily more frustrating.  Actual tons of artifacts are nowhere to be found, and you keep grappling with some strange force that threatens to eject you from the storage room entirely.  As you move to lift another crate, a small bundle slides off and drops to the ground.  Your eye catches the word \"Mycenae\" stamped across the paper, and you immediately seize and unwrap it.  Beneath the waxed paper is a curious stone object, about the size of a bottle, carved into an unrecognizable shape.  The figurine proves difficult to hold, as its contours do not match up to what you see before you.  You don't have much time to examine the object before the sound of echoing footsteps brings you back to the present.  There will be time for study later, and there are more unanswered questions to consider.\n:::\nChoose an investigator to take control of the set-aside Warped Idol.  For the remainder of the scenario, this asset does not take up any slots.\nAdd a <tablet> token to the chaos bag for the remainder of the campaign.\nSpawn the set-aside O'Bannion Sentry at Service Corridor.  Put the set-aside Broker's Office into play.",
+                "text": "::: blockquote\nDeine Suche im Auktionslager wird immer frustrierender. Unmengen von Artefakten sind nirgends zu finden, und du kämpfst ständig mit einer seltsamen Kraft, die dich aus dem Lagerraum hinauszuwerfen droht. Als du eine weitere Kiste anheben willst, rutscht ein kleines Bündel herunter und fällt zu Boden. Dein Blick fällt auf das Wort Mykene, das auf das Papier gestempelt ist, und du schnappst es dir sofort und wickelst es aus.  Unter dem Wachspapier befindet sich ein merkwürdiger Steingegenstand, etwa so groß wie eine Flasche, der zu einer unerkennbaren Form geschnitzt ist. Die Figur lässt sich nur schwer festhalten, da ihre Konturen nicht mit dem übereinstimmen, was du vor dir siehst. Du hast nicht viel Zeit, den Gegenstand zu untersuchen, bevor dich das Geräusch hallender Schritte in die Gegenwart zurückholt. Später wird Zeit zum Untersuchen sein, und es gibt noch mehr unbeantwortete Fragen zu klären.\n:::\nWähle einen Ermittler, der die Kontrolle über das beiseite gelegte Verzerrte Götzenbild übernimmt. Für den Rest des Szenarios benötigt diese Vorteilskarte keinen Slot.\nFüge dem Chaosbeutel für den Rest der Kampagne einen <tablet>-Marker hinzu.\nBringe die beiseite gelegte O'Bannion-Wache im Dienstkorridor ins Spiel. Bringe das beiseite gelegte Maklerbüro ins Spiel.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -5538,7 +5538,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "a2b90316-d5dd-4d48-abce-85bbb3b0e888": {
-            "name": "Warped Idol",
+            "name": "Verzerrtes Götzenbild",
             "amount": 1,
             "project_number": 53,
             "front": {
@@ -5546,7 +5546,7 @@
                     "neutral"
                 ],
                 "cost": "2",
-                "flavor_text": "The strange statuette isn't as easy to hold as it looks.  Your fingers appear to bend around the idol, gripping it from impossible positions.",
+                "flavor_text": "Die seltsame Statuette lässt sich nicht so leicht halten, wie es aussieht. Deine Finger scheinen sich um die Figur zu krümmen und sie aus unmöglichen Positionen festzuhalten.",
                 "icons": "WAQ",
                 "illustration": "./images/Idol - Deepraj Basu.jpg",
                 "illustration_pan_x": 112,
@@ -5555,10 +5555,10 @@
                 "illustrator": "Illus. Deepraj Basu",
                 "level": "None",
                 "slot": "Accessory",
-                "subtitle": "Hyperbolic Carving",
-                "text": "Increase the modifier of each <tablet> token revealed at your location by 1.  <i>(Example: -3 becomes -2)</i>\n<reaction> When you would move from a location, exhaust <name>: This movement ignores all attacks of opportunity and effects on scenario cards that would trigger from that movement.",
+                "subtitle": "Hyperbolische Schnitzerei",
+                "text": "Erhöhe den Modifikator jedes <tablet>-Markers, der an deinem Ort enthüllt wird um 1.  <i>(Beispiel: -3 wird zu -2)</i>\n<reaction>  Sobald du dich von einem Ort wegbewegen würdest, erschöpfe <name>: Diese Bewegung ignoriert alle Gelegenheitsangriffe und Effekte von Szenariokarten. die durch diese Bewegung ausgelöst werden würden.",
                 "title": "<unique><name>",
-                "traits": "Item.  Relic.  Occult.",
+                "traits": "Gegenstand. Relikt. Okkult.",
                 "type": "asset"
             },
             "back": {
@@ -5655,7 +5655,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "a5b732ca-fc89-496b-912e-5261622000f6": {
-            "name": "Covetous Competitor",
+            "name": "Gieriger Konkurrent",
             "amount": 3,
             "project_number": 41,
             "front": {
@@ -5665,8 +5665,8 @@
                 "illustration_scale": 2.2,
                 "illustrator": "Illus. Jane Ianniello",
                 "level": "None",
-                "text": "<rev> If it is agenda 2, <name> gains surge.  Otherwise, put it into play next to the agenda deck.\n<for> After you activate the <free> ability on Auction Hall: Take 1 damage.\n<action>: <b>Parley</b>.  Test <willpower> or <combat> (4).  You may spend any amount of resources to get +1 skill value for each resource spent.  If you succeed, discard <name>.  If you control an Auction Lot asset, you may remove it from the game to automatically succeed.",
-                "traits": "Scheme.",
+                "text": "<rev> Falls Agenda 2 aktuell ist, erhält <name> Nachrüsten. Ansonsten bringe <name> neben dem Agendadeck ins Spiel.\n<for> Nachdem du die <free>-Fähigkeit des Auktionssaals aktivierst: Nimm 1 Schaden.\n<action>: <b>Verhandlung</b>. Führe eine <willpower>- oder <combat>-Probe (4) durch. Du darfst eine beliebige Anzahl an Ressourcen ausgeben, um +1 Fertigkeitswert für jede ausgegebene Ressource zu erhalten. Falls die Probe gelingt, lege <name> ab. Falls du ein Auktionslos kontrollierst, darfst du es aus dem Spiel entfernen, damit die Probe automatisch gelingt.",
+                "traits": "Komplott.",
                 "type": "treachery"
             },
             "back": {
@@ -5839,18 +5839,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "<dash>",
-                "flavor_text": "The woman's piercing eyes scrutinize you as she considers\nwhether to cooperate or raise further alarm.",
+                "cost": "---",
+                "flavor_text": "Der durchdringende Blick der Frau mustert dich, während sie überlegt, ob sie kooperieren oder weiteren Alarm auslösen soll.",
                 "illustration": "./images/Gangster - Ondine Champetier de Ribes.jpg",
                 "illustration_pan_x": 71,
                 "illustration_pan_y": 41,
                 "illustration_scale": 1.32,
                 "illustrator": "Illus. Ondine Champetier de Ribes",
                 "level": "None",
-                "subtitle": "O'Bannion Broker",
-                "text": "<action>: <b>Parley</b>.  You try to convince the broker to give you the information you need.  Test <willpower> or <intellect> (4).  If you succeed, place 1 clue on <name> (from the token bank).\n<obj> If there are at least 1<investigator> clues on <name>, advance the current act.",
+                "subtitle": "Maklerin der O'Bannions",
+                "text": "<action>: <b>Verhandlung</b>. Du versuchst die Maklerin zu überzeugen dir die Informationen zu geben, die du benötigst. Führe eine <willpower>- oder <intellect>-Probe (4) durch. Falls die Probe gelingt, platziere 1 Hinweis auf <name> (aus dem Markervorrat).\n<obj> Falls sich mindestens 1<investigator> Hinweise auf <name> befinden, rücke die aktuelle Szene vor.",
                 "title": "<unique><name>",
-                "traits": "Criminal.",
+                "traits": "Krimineller.",
                 "type": "asset"
             },
             "back": {
@@ -5924,18 +5924,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "<dash>",
-                "flavor_text": "The small man in the corner of the lounge scans the crowd with a predatory gaze.  Like a crocodile at the watering hole, he just needs to wait for someone to get thirsty enough.",
+                "cost": "---",
+                "flavor_text": "Der kleine Mann in der Ecke der Lounge lässt seinen Blick wie ein Raubtier über die Menge schweifen. Wie ein Krokodil am Wasserloch muss er nur darauf warten, dass jemand durstig genug wird.",
                 "illustration": "./images/Gangster - Poppe Totte.jpg",
                 "illustration_pan_x": 112,
                 "illustration_pan_y": -146,
                 "illustration_scale": 0.8244,
                 "illustrator": "Illus. Poppe Totte",
                 "level": "None",
-                "subtitle": "Loan Shark",
-                "text": "<action>: <b>Parley</b>.  Gain 5 resources and record in your Campaign Log that your investigator \"took out a loan.\"  (Limit once per game).",
+                "subtitle": "Kredithai",
+                "text": "<action>: <b>Verhandlung</b>. Erhalte 5 Ressourcen und notiere im Kampagnenlogbuch, dass \"die Ermittler einen Kredit genommen haben.\" (Nur ein Mal pro Spiel.)",
                 "title": "<unique><name>",
-                "traits": "Criminal.  Patron.",
+                "traits": "Krimineller. Patron.",
                 "type": "asset"
             },
             "back": {
@@ -6140,7 +6140,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "b760009d-9d11-4f88-a6a4-23edc12e6963": {
-            "name": "Hybrid Infiltrator",
+            "name": "Hybrider Infiltrator",
             "amount": 2,
             "project_number": 293,
             "front": {
@@ -6155,7 +6155,7 @@
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Guillem H. Pongiluppi",
                 "level": "None",
-                "text": "<spawn> Location with the lowest shroud.\nAloof.  Patrol (location with the highest shroud).\n<for> At the end of the mythos phase, if <name> is at a location with 3 or higher shroud value: Place 1 doom on <name>.",
+                "text": "<spawn> Ort mit dem niedrigsten Schleierwert.\nZurückhaltend. Patrouille (Ort mit dem höchsten Schleierwert).\n<for> Am Ende der Mythosphase, falls <name> an einem Ort mit Schleierwert 3 oder höher ist: Platziere 1 Verderben auf <name>.",
                 "traits": "Humanoid.  Hybrid.",
                 "type": "enemy"
             },
@@ -6417,6 +6417,7 @@
             "amount": 1,
             "project_number": 1,
             "front": {
+                "difficulty": "EINFACH/NORMAL",
                 "entries": [
                     {
                         "text": "-X. X ist die Nummer der aktuellen Szene.",
@@ -6470,7 +6471,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "c2847d99-c43d-4bef-b272-21a2362d25e2": {
-            "name": "Around Every Corner",
+            "name": "Hinter jeder Ecke",
             "amount": 2,
             "project_number": 291,
             "front": {
@@ -6480,8 +6481,8 @@
                 "illustration_scale": 0.8,
                 "illustrator": "Illus. Stefano Icardo",
                 "level": "None",
-                "text": "<rev> Test <agility> (3).  If you fail, the nearest <t>Conspirator</t>enemy moves directly to your location and makes an immediate attack against you.  If there are no <t>Conspirator</t>enemies in play, search the encounter deck and discard pile for one and spawn it engaged with you.  If there is a <t>Countermeasure</t>treachery in play that matches your class, you cannot commit cards to this test.",
-                "traits": "Scheme.",
+                "text": "<rev> Führe eine <agility>-Probe (3) durch. Falls die Probe misslingt, bewegt sich der nächstgelegene <t>Verschwörer</t>-Gegner sofort zu deinem Ort und führt einen Angriff aus. Falls sich kein <t>Verschwörer</t>-Gegner im Spiel befindet, durchsuche das Begegnungsdeck und den Ablagestapel nach einem <t>Verschwörer</t>-Gegner und bringe ihn mit dir in einen Kampf verwickelt ins Spiel. Falls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit deiner Klasse übereinstimmt,  kannst du keine Karten zu dieser Fertigkeitsprobe beitragen.",
+                "traits": "Komplott.",
                 "type": "treachery"
             },
             "back": {
@@ -6632,7 +6633,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "c5d7566a-c8bf-4b29-b286-d537a5ef1426": {
-            "name": "Auction Hall",
+            "name": "Auktionssaal",
             "amount": 1,
             "project_number": 33,
             "front": {
@@ -6644,25 +6645,25 @@
                     "heart",
                     "t"
                 ],
-                "flavor_text": "The auctions proceed quickly and without much ceremony.  Each bidder knows the legality is questionable to begin with, and the O'Bannions collect the asking price immediately with armed guards standing by in case of complications.",
+                "flavor_text": "Die Auktionen verlaufen zügig und ohne großes Aufsehen. Jeder Bieter weiß von vornherein, dass die Rechtmäßigkeit fragwürdig ist, und die O’Bannions kassieren den geforderten Preis sofort, während bewaffnete Wachleute bereitstehen, falls es zu Komplikationen kommen sollte.",
                 "illustration": "./images/Auction - ExitMothership.jpg",
                 "illustration_pan_x": -250.0,
                 "illustration_pan_y": 220.0,
                 "illustrator": "Illus. ExitMothership",
                 "level": "None",
                 "shroud": "3",
-                "text": "<free> If there is an Auction Lot asset next to the agenda deck: You bid on the current auction lot.  Place 1 or more resources on the Auction Lot asset next to the agenda deck (from the token bank).",
-                "traits": "Auction House.",
+                "text": "<free> Falls ein Auktionslos neben dem Agendadeck liegt: Du bietest auf das aktuelle Auktionslos. Platziere 1 oder mehr Ressourcen auf die Auktionslos-Vorteilskarte neben dem Agendadeck (aus dem Markervorrat).",
+                "traits": "Auktionshaus.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "In opposition to the constant chatter and relaxed air of the other rooms, the site of the actual auction is quiet and tense.",
+                "flavor_text": "Im Gegensatz zum ständigen Geplapper und der entspannten Atmosphäre in den anderen Räumen herrscht am Ort der tatsächlichen Auktion Stille und Anspannung.",
                 "illustration": "./images/Auction - ExitMothership.jpg",
                 "illustrator": "Illus. ExitMothership",
-                "traits": "Auction House.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "11",
@@ -6736,7 +6737,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "c7add86e-cbea-41c6-8670-6d7f0b6cc551": {
-            "name": "Deep One Raider",
+            "name": "Räuber der Tiefen Wesen",
             "amount": 2,
             "project_number": 292,
             "front": {
@@ -6751,8 +6752,8 @@
                 "illustration_scale": 2.4,
                 "illustrator": "Illus. Ares Dragonis",
                 "level": "None",
-                "text": "Hunter.  <pre> Lowest <agility>.\n<for> After <name> is successfully evaded: Move <name> to a connecting location (empty if possible).",
-                "traits": "Humanoid.  Monster.  Deep One.",
+                "text": "Jäger.  <prey> Niedrigster <agility>-Wert.\n<for> Nachdem du <name> erfolgreich entkommen bist: Bewege <name> an einen benachbarten Ort (falls möglich an einen leeren Ort).",
+                "traits": "Humanoid. Monster. Tiefes Wesen.",
                 "type": "enemy"
             },
             "back": {
@@ -6912,7 +6913,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "ccd91d54-8817-4e6e-b693-2188fadc9996": {
-            "name": "Service Corridor",
+            "name": "Dienstkorridor",
             "amount": 1,
             "project_number": 34,
             "front": {
@@ -6923,25 +6924,25 @@
                     "diamond",
                     "clover"
                 ],
-                "flavor_text": "A long, wide corridor stretches ahead of you with doors lining each side regularly.  The stark quietness of the corridor compared to the auction unnerves you to say the least.",
+                "flavor_text": "Vor dir erstreckt sich ein langer, breiter Korridor, an dessen Seiten in regelmäßigen Abständen Türen angeordnet sind. Die absolute Stille im Korridor im Vergleich zur Auktion macht dir, gelinde gesagt, zu schaffen.",
                 "illustration": "./images/Auction - Dixon Dubow.jpg",
                 "illustration_pan_x": -250.0,
                 "illustration_pan_y": 170.0,
                 "illustrator": "Illus. Dixon Dubow",
                 "level": "None",
                 "shroud": "4",
-                "text": "<for> At the end of the round, each investigator at <name> with an encounter card in his or her hand takes 1 horror.",
-                "traits": "Auction House.",
+                "text": "<for> Am Ende der Runde nimmt jeder Ermittler im <name>, der eine Begnungskarte auf der Hand hat, 1 Horror.",
+                "traits": "Auktionshaus.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "There is only a single door leading to the auction house backrooms.  A pair of brutes even bigger than the outside watchmen stand stoically on either side, deterring any but other O'Bannions.",
+                "flavor_text": "Es gibt nur eine einzige Tür, die zu den Hinterräumen des Auktionshauses führt. Zu beiden Seiten stehen zwei Schläger, die noch größer sind als die Wachen draußen, und halten jeden außer anderen O’Bannions davon ab, hineinzugehen.",
                 "illustration": "./images/Auction - Dixon Dubow.jpg",
                 "illustrator": "Illus. Dixon Dubow",
-                "text": "Investigators cannot enter <name>.",
-                "traits": "Auction House.",
+                "text": "Ermittler können den <name> nicht betreten.",
+                "traits": "Auktionshaus.",
                 "type": "location_back"
             },
             "encounter_number": "12",
@@ -7338,15 +7339,15 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "da149f7e-83dc-4512-a162-b346f770fd33": {
-            "name": "Battering Waves",
+            "name": "Tosende Wellen",
             "amount": 3,
             "project_number": 295,
             "front": {
                 "illustration": "./images/Sea - Yaroslav Gerzhedovich.jpg",
                 "illustrator": "Illus. Yaroslav Gerzhedovich",
                 "level": "None",
-                "text": "<rev> Test <agility> (3).  If you fail, take 1 damage and move to the connecting location with the lowest shroud value.  If there is a difference of 2 or more between the shroud values of the two locations, also lose 1 action.",
-                "traits": "Hazard.",
+                "text": "<rev> Führe eine <agility>-Probe (3) durch. Falls die Probe misslingt, nimm 1 Schaden und bewege dich zu dem benachbarten Ort mit dem niedrigsten Schleierwert. Falls sich der Schleierwert der beiden Orte um 2 oder mehr unterscheidet, verliere zusätzliche 1 Aktion.",
+                "traits": "Gefahr.",
                 "type": "treachery"
             },
             "back": {
@@ -7627,12 +7628,12 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "dffcc6d6-1469-4792-ba36-09f1cf7e2f0c": {
-            "name": "Cover Charge",
+            "name": "Eintrittsgebühr",
             "amount": 1,
             "project_number": 24,
             "front": {
                 "doom": "3",
-                "flavor_text": "Now inside the auction house, your task truly begins.  The O'Bannions are watching the crowds carefully, so you'll have to maintain an alibi.  Bidding on some of the items up for auction should convince them.",
+                "flavor_text": "Jetzt, da du im Auktionshaus bist, beginnt deine Aufgabe erst richtig. Die O’Bannions beobachten die Menschenmenge genau, daher musst du dir ein Alibi sichern. Wenn du auf einige der zur Versteigerung stehenden Gegenstände bietest, sollte das ausreichen, um sie zu überzeugen.",
                 "illustration": "./images/Auction - Daniel E Green 1.jpg",
                 "illustration_pan_x": -522,
                 "illustration_pan_y": -109,
@@ -7640,13 +7641,13 @@
                 "illustrator": "Illus. Daniel E. Green",
                 "index": "1a",
                 "level": "None",
-                "text": "<for> If there is no Auction Lot next to the agenda deck: Draw the top card of the Auction Deck and put it into play next to the agenda deck.  If you cannot because the Auction Deck is empty, advance this agenda immediately.",
+                "text": "<for> Falls sich kein Auktionslos neben dem Agendadeck befindet: Ziehe die oberste Karte des Auktionsdecks und bringe es neben dem Agendadeck ins Spiel. Falls dies nicht möglich ist, weil das Auktionsdeck leer ist, rücke die Agenda sofort vor.",
                 "type": "agenda"
             },
             "back": {
-                "name": "One Final Bid",
+                "name": "Ein letztes Gebot",
                 "index": "1b",
-                "text": "::: blockquote\n\"Ladies and gentlemen, this concludes tonight's auction.\"  The auctioneer bangs his gavel a final time before stepping down from the lectern, the abruptness leaving the bidders in a slight uproar.  The O'Bannions rush through the final transactions and herd the rest toward the exits.  With no further business, your presence here will only be tolerated a short while longer.\n:::",
+                "text": "::: blockquote\n„Meine Damen und Herren, damit ist die heutige Auktion beendet.“ Der Auktionator schlägt ein letztes Mal mit dem Hammer zu, bevor er vom Rednerpult herabsteigt; diese Plötzlichkeit sorgt bei den Bietern für leichte Unruhe. Die O’Bannions wickeln die letzten Transaktionen zügig ab und treiben die übrigen Anwesenden zu den Ausgängen. Da keine weiteren Geschäfte mehr anstehen, wird Ihre Anwesenheit hier nur noch für kurze Zeit geduldet.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -8398,21 +8399,22 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "f9430f7e-f0a1-4b2b-b3cf-b63ae2bf4cd9": {
-            "name": "Going Twice",
+            "name": "Zum Zweiten",
             "amount": 1,
             "project_number": 23,
             "front": {
+                "difficulty": "EINFACH/NORMAL",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 4 - the number of cards in the Auction Deck.",
+                        "text": "-X.  X ist gleich 4 - der Anzahl an Karten im Auktionsdeck.",
                         "token": "skull"
                     },
                     {
-                        "text": "-1.  If you fail, lose a resource for each point you failed by.",
+                        "text": "-1.  Falls die Probe misslingt, verliere eine Ressource für jeden Punkt um den die Probe misslungen ist.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-2.  -4 instead if there are no resources on an Auction Lot card in play.",
+                        "text": "-2.  -4, falls sich keine Ressourcen auf Auktionslosen im Spiel befinden.",
                         "token": "tablet"
                     }
                 ],
@@ -8420,18 +8422,18 @@
                 "type": "chaos"
             },
             "back": {
-                "difficulty": "Hard/Expert",
+                "difficulty": "SCHWER/EXPERTE",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 5 - the number of cards in the Auction Deck.",
+                        "text": "-X.  X ist gleich 5 - der Anzahl an Karten im Auktionsdeck.",
                         "token": "skull"
                     },
                     {
-                        "text": "-2.  If you fail, lose a resource for each point you failed by.",
+                        "text": "-2.  Falls die Probe misslingt, verliere eine Ressource für jeden Punkt um den die Probe misslungen ist.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-3.  -5 instead if there are no resources on an Auction Lot card in play.",
+                        "text": "-3.  -5, falls sich keine Ressourcen auf Auktionslosen im Spiel befinden.",
                         "token": "tablet"
                     }
                 ],
@@ -8731,19 +8733,19 @@
             "order": 13
         },
         "410afd34-0436-4c14-86b7-da5da6eed15b": {
-            "name": "Countermeasures",
+            "name": "Gegenmaßnahmen",
             "icon": "./images/Countermeasures.png",
             "card_amount": 6,
             "order": 12
         },
         "45b519ea-2c67-499e-9ba0-dd3cbadacc1d": {
-            "name": "Awakened Madness",
+            "name": "Erwachter Wahnsinn",
             "icon": "./images/Awakened Madness.png",
             "card_amount": 2,
             "order": 11
         },
         "5143ba57-7dbb-41ea-9c36-269313ee99aa": {
-            "name": "Storm and Sea",
+            "name": "Der Sturm und die See",
             "icon": "./images/Storm and Sea.png",
             "card_amount": 2,
             "order": 17
@@ -8755,13 +8757,13 @@
             "order": 1
         },
         "618863e3-4779-4216-9c0a-3700e74bf5d6": {
-            "name": "Deep Dreams",
+            "name": "Tiefe Träume",
             "icon": "./images/Deep Dreams.png",
             "card_amount": 3,
             "order": 14
         },
         "75183fb5-28d7-4522-8a0c-15727a5ee811": {
-            "name": "Unfriendly Ports",
+            "name": "Unfreundliche Häfen",
             "icon": "./images/Unfriendly Ports.png",
             "card_amount": 3,
             "order": 18
@@ -8785,7 +8787,7 @@
             "order": 2
         },
         "a455e211-9a7e-4b3c-ba6a-b8aa94eb86d8": {
-            "name": "Shadowy Agents",
+            "name": "Agenten im Schatten",
             "icon": "./images/Shadowy Agents.png",
             "card_amount": 3,
             "order": 15
@@ -8808,7 +8810,7 @@
             "card_amount": 1
         },
         "d592c9e5-11ad-4c9a-894f-863d601813b7": {
-            "name": "Archaic Evils",
+            "name": "Uraltes Unheil",
             "icon": "./images/Archaic Evils.png",
             "card_amount": 1,
             "order": 9
@@ -8837,7 +8839,7 @@
             "order": 5
         },
         "fdb10e74-bc33-4a5b-8adf-867dd6079384": {
-            "name": "Spawn of R'lyeh",
+            "name": "Brut von R'lyeh",
             "icon": "./images/Spawn of R'lyeh.png",
             "card_amount": 3,
             "order": 16
