@@ -57,16 +57,16 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "0215277b-8ad7-4211-9b43-b4d4ec6cf58e": {
-            "name": "Dimensional Fold",
+            "name": "Dimensionsfaltung",
             "amount": 2,
             "project_number": 300,
             "front": {
-                "flavor_text": "\"...Johansen swears he was swallowed up by an angle of masonry which shouldn’t have been there; an angle which was acute, but behaved as if it were obtuse.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "\"...Johansen schwört, er sei von einem Mauerwerkswinkel verschluckt worden, der eigentlich gar nicht hätte da sein dürfen; ein Winkel, der zwar spitz war, sich aber so verhielt, als wäre er stumpf.\"\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/Stone - Ananda C Arán (edited).jpg",
                 "illustrator": "Illus. Ananda C. Arán",
                 "level": "None",
-                "text": "<rev> Test <agility> (X), where X is the shroud value of your location.  If you fail, take 1 damage and discard the top 3 cards of your deck.  If you fail by 2 or more, draw each weakness discarded.",
-                "traits": "Hazard.  Paradox.",
+                "text": "<rev> Führe eine <agility>-Probe (X) durch, wobei X der Schleierwert deines Ortes ist. Falls die Probe misslingt, nimm 1 Schaden und lege die obersten 3 Karten deines Decks ab. Falls die Probe um 2 oder mehr misslingt, ziehe jede durch diesen Effekt abgelegte Schwäche.",
+                "traits": "Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -232,7 +232,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "049a9a5c-8407-449b-bc48-d5e6cc68219b": {
-            "name": "Wycliffe's Ring",
+            "name": "Wycliffes Ring",
             "amount": 1,
             "project_number": 73,
             "front": {
@@ -240,7 +240,7 @@
                     "neutral"
                 ],
                 "cost": "2",
-                "flavor_text": "Wycliffe's silver ring is engraved with a Latin inscription\ncircling the outside: \"Virtute Silentio Amore.\"",
+                "flavor_text": "Auf Wycliffes Silberring ist außen eine lateinische Inschrift eingraviert: „Virtute Silentio Amore“.",
                 "icons": "ICQ",
                 "illustration": "./images/Ring - Karin Wittig.jpg",
                 "illustration_pan_x": 96,
@@ -249,10 +249,10 @@
                 "illustrator": "Illus. Karin Wittig",
                 "level": "None",
                 "slot": "Accessory",
-                "subtitle": "Etched with Mysteries",
-                "text": "You get +2 maximum hand size.\nEncounter cards do not count toward your maximum hand size.\n<reaction> When an encounter card is added to the hand of an investigator at your location, exhaust <name>: Draw a card.",
+                "subtitle": "Von Geheimnissen geprägt",
+                "text": "Dein Handkartenlimit wird um 2 erhöht.\nBegegnungskarten zählen nicht gegen dein Handkartenlimit.\n<reaction> Sobald eine Begegnungskarte der Hand eines Ermittlers an deinem Ort hinzugefügt wird, erschöpfe <name>: Ziehe 1 Karte.",
                 "title": "<unique><name>",
-                "traits": "Item.  Charm.",
+                "traits": "Gegenstand. Glücksbringer.",
                 "type": "asset"
             },
             "back": {
@@ -510,19 +510,19 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "0b451642-b7e2-470a-9bcc-a2f958b41c1c": {
-            "name": "Missing Pieces",
+            "name": "Fehlende Teile",
             "amount": 2,
             "project_number": 71,
             "front": {
-                "flavor_text": "Something isn't adding up in the information you've found.",
+                "flavor_text": "Bei den Informationen, die du gefunden hast, stimmt etwas nicht.",
                 "illustration": "./images/Desk - Schrödinger’s Cube.jpg",
                 "illustration_pan_x": -441,
                 "illustration_pan_y": -103,
                 "illustration_scale": 1.28,
                 "illustrator": "Illus. Schrödinger’s Cube",
                 "level": "None",
-                "text": "<rev> If you do not control any clues, <name> gains surge.  Otherwise, test <willpower> (3).  This test gets +1 difficulty for each <t>Conspirator</t> enemy at your location.  If you fail, place 1 clue on your location for each point you fail by.",
-                "traits": "Scheme.  Mystery.",
+                "text": "<rev> Falls du keine Hinweise kontrollierst, erhält <name> Nachrüsten. Ansonsten führe eine <willpower>-Probe (3) durch.  Erhöhe die Schwierigkeit dieser Fertigkeitsprobe um +1, für jeden <t>Verschwörer</t>-Gegner an deinem Ort. Falls die Probe misslingt, platziere 1 Hinweis auf deinem Ort für jeden Punkt, um den die Probe misslingt,",
+                "traits": "Komplott. Mysterium.",
                 "type": "treachery"
             },
             "back": {
@@ -557,14 +557,14 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "0d89da4d-8a3f-4961-ba2a-5a06a19b9c8e": {
-            "name": "Arsonist",
+            "name": "Brandstifter",
             "amount": 3,
             "project_number": 68,
             "front": {
                 "attack": "3",
                 "damage": 1,
                 "evade": "2",
-                "flavor_text": "Unlike the other agents here, this man isn't the least bit subtle about keeping evidence out of your hands.",
+                "flavor_text": "Im Gegensatz zu den anderen Agenten hier macht dieser Mann keinen Hehl daraus, dass er Beweismittel vor dir geheim hält.",
                 "health": "3",
                 "horror": 0,
                 "illustration": "./images/Pyro - Omer Vande Velde.jpg",
@@ -573,8 +573,8 @@
                 "illustration_scale": 1.08,
                 "illustrator": "Illus. Omer Vander Velde",
                 "level": "None",
-                "text": "<spawn> Furthest location from all investigators.\n<for> At the start of the enemy phase, if <name> is ready, you must (choose one):\n<bullet> Each investigator at <name>'s location discards an\n<t>Item</t>asset he or she controls or takes 1 direct damage.\n<bullet> Place 1 doom on <name>.",
-                "traits": "Humanoid.  Conspirator.",
+                "text": "<spawn> Am weitesten entfernter Ort von allen Ermittlern.\n<for> Falls <name> zu Beginn der Gegnerphase spielbereit ist, musst du entweder (wähle eins):\n<bullet> Jeder Ermittler am Ort von <name> legt eine <t>Gegenstand</t>-Vorteilskarte ab, die er kontrolliert oder nimmt 1 direkten Schaden.\n<bullet> Platziere 1 Verderben auf <name>.",
+                "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
             "back": {
@@ -584,12 +584,12 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "0e6a6848-09a0-4355-bba2-483fce9fb5ff": {
-            "name": "Burn Notice",
+            "name": "Zum Abschuss frei gegeben",
             "amount": 1,
             "project_number": 57,
             "front": {
                 "doom": "10",
-                "flavor_text": "These additional agents have sped up your schedule considerably.  If you don't deal with them, and soon, then they'll quickly erase everything you've worked to discover - if not you yourself.",
+                "flavor_text": "Die neu angekommenen Agenten haben deinen Zeitplan erheblich beschleunigt. Wenn du dich nicht um sie kümmerst – und zwar bald –, werden sie schnell alles auslöschen, was du mühsam entdeckt hast – wenn nicht sogar dich selbst.",
                 "illustration": "./images/Abandoned House - Saman Kazemi.jpg",
                 "illustration_pan_x": -1094,
                 "illustration_pan_y": -42,
@@ -597,20 +597,20 @@
                 "illustrator": "Illus. Saman Kazemi",
                 "index": "2a",
                 "level": "None",
-                "text": "<for> At the end of the round, if Tick Tock Men are at a location with any amount of clues on it: Place 1 doom on Tick Tock Men.\n<free> As a group, place 1<investigator> clues on your location: Remove 1 doom from Tick Tock Men.",
+                "text": "<for> Falls sich die Tick-Tock-Männer am Ende der Runde an einem Ort mit einer beliebigen Anzahl Hinweisen befinden: Platziere 1 Verderben auf Tick-Tock-Männer.\n<free> Platziere als Gruppe 1<investigator> Hinweise auf deinen Ort: Entferne 1 Verderben von Tick-Tock-Männer.",
                 "type": "agenda"
             },
             "back": {
                 "name": "Never Happened",
                 "index": "2b",
-                "text": "::: blockquote\nFor the first time all night, through all the commotion and violence, you hear a brief silence.  And then, a door slams shut.  Footsteps grow louder toward you.  Another door slams, and more footsteps join the first.  Louder and closer, more footsteps and more slamming doors.  You flee the mansion just ahead of a hail of bullets that stream after you, one of them striking your shoulder in the escape.\n:::\nEach undefeated investigator who has not resigned is defeated and takes a physical trauma.",
+                "text": "::: blockquote\nZum ersten Mal in dieser Nacht, inmitten all des Tumults und der Gewalt, herrscht für einen kurzen Moment Stille.  Dann schlägt eine Tür zu.  Schritte kommen immer lauter auf dich zu.  Eine weitere Tür schlägt zu, und weitere Schritte gesellen sich zu den ersten.  Lauter und näher, immer mehr Schritte und immer mehr zuschlagende Türen.  Du fliehst aus der Villa, knapp vor einem Kugelhagel, der dir nachjagt; eine der Kugeln trifft dich bei der Flucht an der Schulter.\n:::\nJeder unbesiegte Ermitter, der noch nicht aufgegeben hat, wird besiegt und erleidet ein körperliches Trauma.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "0ec91103-4c83-413b-ab26-8b444fd830cd": {
-            "name": "Warped Stonework",
+            "name": "Verformtes Mauerwerk",
             "amount": 2,
             "project_number": 302,
             "front": {
@@ -619,8 +619,8 @@
                 "illustration_pan_y": -13.0,
                 "illustrator": "Illus. Delyth Angharad",
                 "level": "None",
-                "text": "<rev> If there is no copy of <name> attached to your location, attach <name> to your location.  Otherwise, <name> gains surge.\nAttached location gains \"<b>Non-Euclidean</b> – Instead, take\n1 damage or 1 horror (choose one) and move directly to a location that is not connected to the attached location.\"\n<action> Choose and discard a card from your hand: Discard <name>.",
-                "traits": "Obstacle.  Paradox.",
+                "text": "<rev> Falls keine Kopie von <name> an deinen Ort angehängt ist, hänge <name> an deinen Ort an. Ansonsten erhält <name> Nachrüsten.\nDer Ort mit dieser Verstärkung erhält \"<b>Nicht-Euklidisch</b> – Stattdessen, nimm 1 Schaden oder 1 Horror (wähle eins) und bewege dich sofort an einen Ort, der nicht mit dem aktuellen Ort verbunden ist.\"\n<action> Wähle eine Karte von deiner Hand und lege sie ab: Lege <name> ab.",
+                "traits": "Hindernis. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -1036,7 +1036,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "1f6ad292-01d6-40db-abb0-80095639bcf6": {
-            "name": "Gegenvorhaben",
+            "name": "Gegenaktion",
             "amount": 1,
             "project_number": 280,
             "front": {
@@ -1085,7 +1085,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "1fb05fdb-a096-4442-881b-cb8ae88a55fb": {
-            "name": "Entry Hall",
+            "name": "Eingangshalle",
             "amount": 1,
             "project_number": 59,
             "front": {
@@ -1095,24 +1095,24 @@
                     "square",
                     "cross"
                 ],
-                "flavor_text": "The style of architecture suggests the old and regal\nhouses of Europe, with a high vaulted ceiling.",
+                "flavor_text": "Der architektonische Stil erinnert an die alten, herrschaftlichen Häuser Europas mit ihren hohen Gewölbedecken.",
                 "illustration": "./images/Entry Hall - Bow Qin.jpg",
                 "illustration_pan_x": -111.0,
                 "illustration_pan_y": 183.0,
                 "illustrator": "Illus. Bow Qin",
                 "level": "None",
                 "shroud": "3",
-                "text": "<action>: <b>Resign</b>.  You leave before the assailants can turn their full attentions toward you.\n<free> If there are no clues on <name>: Read <b>Evidence I</b> under <b>Scenario Interlude: Wycliffe's Evidence</b> in the Campaign Guide.",
-                "traits": "Ground Floor.",
+                "text": "<action>: <b>Aufgeben</b>. Du gehst, bevor die Agenten ihre volle Aufmerksamkeit auf dich richten können.\n<free> Falls sich keine Hinweise auf der <name> befinden: Lies <b>Beweise I</b> im Abschnitt <b>Szenario-Zwischenspiel: Wycliffes Beweise</b> im Kapagnenleitfaden.",
+                "traits": "Erdgeschoss.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Faintly lit by the outside street lights,\nthe manor's entrance resembles that of a mausoleum.",
+                "flavor_text": "Im schwachen Licht der Straßenlaternen gleicht der Eingang des Herrenhauses dem eines Mausoleums.",
                 "illustration": "./images/Entry Hall - Bow Qin.jpg",
                 "illustrator": "Illus. Bow Qin",
-                "traits": "Ground Floor.",
+                "traits": "Erdgeschoss.",
                 "type": "location_back"
             },
             "encounter_number": "6",
@@ -1455,25 +1455,26 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "2960cad8-e87b-4098-86fa-bd924ef652ab": {
-            "name": "Private Lives",
+            "name": "Privatleben",
             "amount": 1,
             "project_number": 54,
             "front": {
+                "difficulty": "EINFACH/NORMAL",
                 "entries": [
                     {
-                        "text": "-X.  X is the number of revealed locations with no clues on them\n(max -4).",
+                        "text": "-X. X ist die Anzahl der enthüllten Orte ohne Hinweise (max. -4).",
                         "token": "skull"
                     },
                     {
-                        "text": "-2.  If a <t>Conspirator</t>enemy is at your location, lose 1 resource.",
+                        "text": "-2. Falls sich ein <t>Verschwörer</t>-Gegener an deinem Ort befindet, verliere 1 Ressource.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-2.  -4 instead if your location is non-Euclidean.",
+                        "text": "-2. -4, falls der Ort nicht-Euklidisch ist.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-3.  If you fail, place 1 of your clues on your location.",
+                        "text": "-3.  Falls die Probe misslingt, platziere 1 deiner Hinweise auf dem Ort.",
                         "token": "elder_thing"
                     }
                 ],
@@ -1481,22 +1482,22 @@
                 "type": "chaos"
             },
             "back": {
-                "difficulty": "Hard/Expert",
+                "difficulty": "SCHWER/EXPERTE",
                 "entries": [
                     {
-                        "text": "-X.  X is the number of revealed locations with no clues on them.",
+                        "text": "-X. X ist die Anzahl der enthüllten Orte ohne Hinweise.",
                         "token": "skull"
                     },
                     {
-                        "text": "-3.  If a <t>Conspirator</t>enemy is at your location, lose 1 resource.",
+                        "text": "-3. Falls sich ein <t>Verschwörer</t>-Gegener an deinem Ort befindet, verliere 1 Ressource.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-3.  -5 instead if your location is non-Euclidean.",
+                        "text": "-3. -5, falls der Ort nicht-Euklidisch ist.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-4.  If you fail, place 1 of your clues on your location.",
+                        "text": "-4.  Falls die Probe misslingt, platziere 1 deiner Hinweise auf dem Ort.",
                         "token": "elder_thing"
                     }
                 ],
@@ -1506,19 +1507,19 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "29e46bb0-7350-4b33-96c0-da7674461c8c": {
-            "name": "Obscure Cipher",
+            "name": "Obskure Chiffre",
             "amount": 2,
             "project_number": 72,
             "front": {
-                "flavor_text": "Wycliffe's papers transition suddenly to a strange code.\nWhere have you seen this writing before?",
+                "flavor_text": "Wycliffes Aufzeichnungen gehen plötzlich in eine seltsame Schriftart über. Wo hast du diese Schrift schon einmal gesehen?",
                 "illustration": "./images/Cipher - Patxi Pierce.jpg",
                 "illustration_pan_x": 73,
                 "illustration_pan_y": -36,
                 "illustration_scale": 1.12,
                 "illustrator": "Illus. Patxi Pierce",
                 "level": "None",
-                "text": "<rev> Attach <name> to the revealed location with the most clues that does not have a copy of <name> attached.\nAttached location gets +2 shroud.  No more than 1 clue may be discovered from the attached location from a single action or effect.\n<for> After an investigator successfully investigates or discovers clues from a connecting location: Discard <name>.",
-                "traits": "Mystery.  Task.",
+                "text": "<rev> Hänge <name> an den enthüllten Ort mit den meisten Hinweisen an, an den noch keine Kopie von <name> angehängt ist.\nDer Ort mit dieser Verstärkung bekommt +2 Schleier. Ermittler können nicht mehr als 1 Hinweis an diesem Ort durch eine Aktion oder einen Effekt entdecken. \n<for>  Nachdem ein Ermittler an einem benachbarten Ort erfolgreich ermittelt oder einen Hinweis entdeckt: Lege <name> ab.",
+                "traits": "Mysterium. Aufgabe.",
                 "type": "treachery"
             },
             "back": {
@@ -2086,7 +2087,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "3c81e6ff-f7a2-44d0-91c2-baa10cbb47f1": {
-            "name": "Cleaner",
+            "name": "Aufräumer",
             "amount": 3,
             "project_number": 69,
             "front": {
@@ -2101,8 +2102,8 @@
                 "illustration_scale": 1.853,
                 "illustrator": "Illus. Flor Vasquez",
                 "level": "None",
-                "text": "Hidden.  Peril.\n<rev> Secretly add this card to your hand.\n<action> If you are at a location with a shroud value of 3 or less: Spawn <name> at your location.\n<for> At the end of the round, if <name> is in your hand: Reveal it, and it attacks you <i>(from your hand).</i>",
-                "traits": "Humanoid.  Conspirator.",
+                "text": "Verborgen. Wagnis.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<action> Falls du dich an einem Ort mit Schleierwert mit 3 oder mehr befindest: Bringe <name> an deinem Ort ins Spiel.\n<for> Falls sich <name> am Ende der Runde auf deiner Hand befindet: Enthülle ihn und er führt einen Angriff aus <i>(von deiner Hand).</i>",
+                "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
             "back": {
@@ -2302,12 +2303,12 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "44010bf4-0e53-4c9d-9734-dcae7c4407de": {
-            "name": "Active Crime Scene (v.I)",
+            "name": "Frischer Tatort (v.I)",
             "amount": 1,
             "project_number": 55,
             "front": {
                 "doom": "6",
-                "flavor_text": "The assassins are still somewhere in the manor, but just who are they?  They seem to be the same group that robbed the O'Bannions, but if they're not working for Wycliffe, then for whom?  Whatever secrets Wycliffe knew, they clearly don't want to be discovered by others, which makes your mission that much more important now.",
+                "flavor_text": "Die Attentäter befinden sich immer noch irgendwo im Anwesen, aber wer sind sie eigentlich? Es scheint sich um dieselbe Gruppe zu handeln, die die O’Bannions ausgeraubt hat, aber wenn sie nicht für Wycliffe arbeiten, für wen dann? Welche Geheimnisse Wycliffe auch immer kannte – offensichtlich wollen sie nicht, dass andere davon erfahren, was deine Mission jetzt umso wichtiger macht.",
                 "illustration": "./images/Abandoned House - Saman Kazemi.jpg",
                 "illustration_pan_x": -1094,
                 "illustration_pan_y": -42,
@@ -2318,9 +2319,9 @@
                 "type": "agenda"
             },
             "back": {
-                "name": "The Professionals",
+                "name": "Fachleute",
                 "index": "1b",
-                "text": "::: blockquote\nFootsteps sound from the front of the manor as a trio of dark suited men enter.  They say nothing, but observe for a moment before unpacking weapons and other tools from a briefcase.  The other agents within the manor all give them a wide berth with a clear deference of rank as the three men set to work.\n:::\nSpawn the set-aside Tick Tock Men at Entry Hall.  Shuffle the encounter discard pile back into the encounter deck.",
+                "text": "::: blockquote\nVon der Vorderseite des Anwesens sind Schritte zu hören, als drei Männer in dunklen Anzügen hereinkommen. Sie sagen nichts, sondern beobachten zunächst einen Moment lang die Lage, bevor sie Waffen und andere Ausrüstung aus einer Aktentasche herausholen. Die anderen Agenten im Anwesen machen alle einen großen Bogen um sie und zeigen dabei deutlich, dass sie sich ihrem Rang unterordnen, während die drei Männer sich an die Arbeit machen.\n:::\nDie beiseitegelegten Tick-Tack-Männer erscheinen in der Eingangshalle. Mische den Begegnungs-Ablagestapel in das Begegnungsdeck.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -2348,7 +2349,7 @@
             "encounter_set": "45b519ea-2c67-499e-9ba0-dd3cbadacc1d"
         },
         "44c31d29-c606-4a49-9807-315db3344c02": {
-            "name": "Living Room",
+            "name": "Wohnzimmer",
             "amount": 1,
             "project_number": 60,
             "front": {
@@ -2359,7 +2360,7 @@
                     "quote",
                     "hourglass"
                 ],
-                "flavor_text": "The room is welcoming, but the fireplace is strangely spotless.",
+                "flavor_text": "Das Zimmer ist gemütlich, aber der Kamin ist seltsamerweise makellos sauber.",
                 "illustration": "./images/Living Room - Emmanuelle Secordel.jpg",
                 "illustration_pan_x": -626,
                 "illustration_pan_y": -182,
@@ -2367,21 +2368,21 @@
                 "illustrator": "Illus. Emmanuelle Secordel",
                 "level": "None",
                 "shroud": "2",
-                "text": "<free> If you have \"found a strange ornament\": Put the set-aside Private Study location into play.\n<for> At the end of the round, if there are fewer than 1<investigator> clues on <name>: Add 1 clue to <name>.",
-                "traits": "Ground Floor.",
+                "text": "<free> Falls du <i>\"ein seltsames Schmuckstück gefunden hast\"</i>: Bringe das beiseiteglegte Studienzimmer ins Spiel.\n<for> Falls am Ende der Runde weniger als 1<investigator> Hinweise auf <name> befinden: Füge dem <name> 1 Hinweis aus dem Markervorrat hinzu.",
+                "traits": "Erdgeschoss.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The room directly adjoining the entrance hall is\na spacious parlor for entertaining guests.",
+                "flavor_text": "Der Raum, der direkt an die Eingangshalle angrenzt, ist ein geräumiges Wohnzimmer für den Empfang von Gästen.",
                 "illustration": "./images/Living Room - Emmanuelle Secordel.jpg",
                 "illustration_pan_x": -626,
                 "illustration_pan_y": -182,
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Emmanuelle Secordel",
-                "traits": "Ground Floor.",
+                "traits": "Erdgeschoss.",
                 "type": "location_back"
             },
             "encounter_number": "7",
@@ -3034,7 +3035,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "5901eb5a-23f7-4525-9da9-58d41d01c7a2": {
-            "name": "Acting on Orders",
+            "name": "Befehle befolgend",
             "amount": 1,
             "project_number": 67,
             "front": {
@@ -3042,12 +3043,12 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nThe final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n:::\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n::: center\n<b>Victory 2.</b>",
+                "text": "::: blockquote\nDas letzte Mitglied der seltsamen Gruppe sackt gegen eine Wand zusammen und rutscht tot zu Boden. Du holst tief Luft und suchst die dunklen Ecken des Raums nach weiteren Opfern ab, bevor du dich beruhigst und beginnst, die Leichen zu durchsuchen. Bei einem der Männer findest du einen geöffneten Brief, geschrieben auf Briefpapier von Wycliffes eigenem Schreibtisch und in seiner Handschrift.\n<font \"./fonts/DancingScript-Bold.ttf\">\nSehr geehrte Herren,\nwas die gestohlene Ladung betrifft, habe ich sehr kompetente Privatdetektive beauftragt, sie aufzuspüren. Ich versichere Ihnen, dass keine weiteren Anstrengungen erforderlich sein werden, um alle Artefakte wiederzubeschaffen.\nJ. Wycliffe\n</font>\nDu kannst nur vermuten, ob dieser Brief an den Arbeitgeber der Agenten geschickt oder einfach von ihnen abgefangen wurde, aber er lässt darauf schließen, dass Wycliffe versuchte, sie davon abzuhalten, sich an der Suche zu beteiligen.\n:::\nFüge diese Karte dem Siegpunktstapel hinzu und merke dir, dass du <i>\"Wycliffes Brief gefunden hast.\"</i>\n",
                 "type": "story",
-                "victory": "Victory 2."
+                "victory": "Sieg 2."
             },
             "back": {
-                "name": "Tick Tock Men",
+                "name": "Tick-Tack-Männer",
                 "attack": "3",
                 "damage": 1,
                 "evade": "3",
@@ -3058,9 +3059,9 @@
                 "illustration_pan_y": 1076,
                 "illustration_scale": 4,
                 "illustrator": "Illus. Raymond Bonilla",
-                "subtitle": "You're on Their Time",
-                "text": "Massive.\nTick Tock Men are considered to be at each revealed location.\n<for> After you defeat Tick Tock Men: Flip them over and resolve the text on their other side.",
-                "traits": "Humanoid.  Conspirator.  Elite.",
+                "subtitle": "Es läuft nach ihrer Zeit.",
+                "text": "Gewaltig.\nTick-Tack-Männer gelten als an jedem Ort befindlich.\n<for> Nachdem du Tick-Tack-Männer besiegt hast: Drehe diese Karte um und handle ihren Text ab.",
+                "traits": "Humanoid. Verschwörer. Elite.",
                 "type": "enemy"
             },
             "encounter_number": "14",
@@ -3259,12 +3260,12 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "627ab010-beec-4cf1-b0e6-1b586d97c1aa": {
-            "name": "Active Crime Scene (v.II)",
+            "name": "Frischer Tatort (v.II)",
             "amount": 1,
             "project_number": 56,
             "front": {
                 "doom": "6",
-                "flavor_text": "The assassins are still somewhere in the manor, but just who are they?  They seem to be the same group that robbed the O'Bannions, but if they're not working for Wycliffe, then for whom?  Whatever secrets Wycliffe knew, they clearly don't want to be discovered by others, which makes your mission that much more important now.",
+                "flavor_text": "Die Attentäter befinden sich immer noch irgendwo im Anwesen, aber wer sind sie eigentlich? Es scheint sich um dieselbe Gruppe zu handeln, die die O’Bannions ausgeraubt hat, aber wenn sie nicht für Wycliffe arbeiten, für wen dann? Welche Geheimnisse Wycliffe auch immer kannte – offensichtlich wollen sie nicht, dass andere davon erfahren, was deine Mission jetzt umso wichtiger macht.",
                 "illustration": "./images/Abandoned House - Saman Kazemi.jpg",
                 "illustration_pan_x": -1094,
                 "illustration_pan_y": -42,
@@ -3275,9 +3276,9 @@
                 "type": "agenda"
             },
             "back": {
-                "name": "Cleaning House",
+                "name": "Großputz",
                 "index": "1b",
-                "text": "::: blockquote\nAll at once, a great commotion sounds from the front of the house.  Men in dark suits file inside with weapons drawn and other tools at hand.  They spread throughout the manor with driven purpose, working to erase everything you're working toward.  Your interference has become a priority problem to these men.\n:::\nPut the set-aside Tick Tock Men into play next to the agenda deck.  Shuffle the encounter discard pile back into the encounter deck.",
+                "text": "::: blockquote\nPlötzlich ertönt vor dem Haus ein großer Tumult. Männer in dunklen Anzügen strömen mit gezogenen Waffen und weiteren Werkzeugen in der Hand ins Haus. Sie verteilen sich zielstrebig im ganzen Anwesen und versuchen, alles zunichte zu machen, worauf du hingearbeitet hast. Deine Einmischung ist für diese Männer zu einer prioritär \"zu bearbeitenden\" Problem geworden.\n:::\nBringe die beiseitegelegten Tick-Tack-Männer neben dem Agendadeck ins Spiel. Mische den Begegnungs-Ablagestapel in das Begegnungsdeck.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -3949,16 +3950,16 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "71a26982-b0ac-4e12-8dd8-216bb007a5e8": {
-            "name": "Covert Attack",
+            "name": "Versteckter Angriff",
             "amount": 3,
             "project_number": 70,
             "front": {
-                "flavor_text": "The agents seem to know this house inside and out, striking at you from where you least suspect them to.",
+                "flavor_text": "Die Agenten scheinen dieses Haus in- und auswendig zu kennen und greifen dich genau dort an, wo du es am wenigsten erwartest.",
                 "illustration": "./images/Dreamer - Mike Szabados.jpg",
                 "illustrator": "Illus. Mike Szabados",
                 "level": "None",
-                "text": "<rev> Test <agility> (3).  This test gets +1 difficulty if there is 4 or more doom on the current agenda.  If you fail, take 1 damage.  If you fail by 2 or more, <name> gains surge.",
-                "traits": "Scheme.",
+                "text": "<rev> Führe eine <agility>-Probe (3) durch. Erhöhe die Schwierigkeit dieser Fertigkeitsprobe um +1, falls sich 4 oder mehr Verderben auf der aktuellen Agenda befinden. Falls die Probe misslingt, nimm 1 Schaden. Falls die Probe um 2 oder mehr misslingt, erhält <name> Nachrüsten.",
+                "traits": "Komplott.",
                 "type": "treachery"
             },
             "back": {
@@ -3968,12 +3969,12 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "71bcae0f-b525-418d-b250-a3cfc430f892": {
-            "name": "Obituary in Progress",
+            "name": "Nachruf in Bearbeitung",
             "amount": 1,
             "project_number": 58,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "Somewhere in Wycliffe's manor lie the secrets to the Mycenaean expedition and your own employment to find the missing shipment.",
+                "flavor_text": "Irgendwo auf Wycliffes Anwesen verbergen sich die Geheimnisse der mykenischen Expedition und dein eigener Auftrag, die verschwundene Ladung zu finden.",
                 "illustration": "./images/Investigator - Camille Sule.jpg",
                 "illustration_pan_x": 902,
                 "illustration_pan_y": -85,
@@ -3981,13 +3982,13 @@
                 "illustrator": "Illus. Camille Sule",
                 "index": "1a",
                 "level": "None",
-                "text": "<obj> If at least 5 of the following are true, the investigators may choose to advance.\n<bullet> The investigators \"studied the architecture.\"\n<bullet> The investigators \"read the news clippings.\"\n<bullet> The investigators \"searched the secret room.\"\n<bullet> The investigators \"found Wycliffe's valet.\"\n<bullet> The investigators \"read Wycliffe's journal.\"\n<bullet> The investigators \"retrieved Wycliffe's letter.\"\n<bullet> In your Campaign Log, <i>the investigators\ninterviewed the broker.</i>",
+                "text": "<obj> Falls mindestens 5 der folgenden Bedingungen erfüllt sind,  darfst du wählen, vorzurücken.\n<bullet> Die Ermittler haben \"die Architektur studiert\".\n<bullet> Die Ermittler haben die \"die Zeitungsausschnitte gelesen.\"\n<bullet> Die Ermittler haben \"den geheimen Raum durchsucht.\"\n<bullet> Die Ermittler haben \"Wycliffes Diener gefunden.\"\n<bullet> Die Ermittler haben \"Wycliffes Tagebuch gelesen.\"\n<bullet> Die Ermittler haben \"Wycliffes Brief gefunden.\"\n<bullet> Im Kampagnenlogbuch wurde notiert, dass \"<i>die Ermittler den Makler interviewt haben.\"</i>",
                 "type": "act"
             },
             "back": {
                 "name": "Best Laid Plans",
                 "index": "1b",
-                "text": "::: blockquote\nFinally, the fog of deception surrounding the expedition is beginning to lift.  With the evidence you've gathered, you make your departure from the manor, sparing one final moment of silence for the murdered financier.\n:::\nIf the investigators found 5 or fewer pieces of evidence in Wycliffe's manor, (<resolution><b>R2</b>).\nIf the investigators found all 6 pieces of evidence in Wycliffe's manor, (<resolution><b>R3</b>).",
+                "text": "::: blockquote\nEndlich lichtet sich der Schleier der Täuschung, der die Expedition umgibt. Mit den Beweisen, die du gesammelt hast, verlässt du das Anwesen und gedenkst dem ermordeten Finanzier noch mit einem letzten Moment der Stille.\n:::\nFalls die Ermittler 5 oder weniger Beweisstücke in Wycliffes Anwesen gefunden haben, (<resolution><b>A2</b>).\nFalls die Ermittler alle 6 Beweisstücke in Wycliffes Anwesen gefunden haben, (<resolution><b>A3</b>).",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -4948,7 +4949,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "947347f6-78e5-4c64-ba44-3962d30c9635": {
-            "name": "Drafting Room",
+            "name": "Arbeitszimmer",
             "amount": 1,
             "project_number": 63,
             "front": {
@@ -4958,7 +4959,7 @@
                     "cross",
                     "crescent"
                 ],
-                "flavor_text": "Compared to the tidiness of the rest of the manor, the drafting room is stacked with papers, all haphazardly strewn about.",
+                "flavor_text": "Im Gegensatz zur Ordnung, die im restlichen Herrenhaus herrscht, ist das Arbeitszimmer mit Papieren vollgestopft, die alle wahllos verstreut liegen.",
                 "illustration": "./images/Drafting Room - Sushil Suryavanshi.jpg",
                 "illustration_pan_x": -1386,
                 "illustration_pan_y": 70,
@@ -4966,21 +4967,21 @@
                 "illustrator": "Illus. Sushil Suryavanshi",
                 "level": "None",
                 "shroud": "3",
-                "text": "<free> If you have 12 or more cards in your hand: Read <b>Evidence II</b> under <b>Scenario Interlude: Wycliffe's Evidence</b> in the Campaign Guide.\n<action> Spend any amount of clues: Draw 2 cards for each clue spent.",
-                "traits": "Second Floor.",
+                "text": "<free> Falls du 12 oder mehr Karten auf der Hand hast: Lies <b>Beweise II</b> im Abschnitt <b>Szenario-Zwischenspiel: Wycliffes Beweise</b> im Kapagnenleitfaden.\n<action> Gib eine beliebige Anzahl Hinweise aus: Ziehe 2 Karten pro ausgegebenem Hinweis.",
+                "traits": "Erster Stock.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Wycliffe may have been retired, but he still dedicated one room to be used as his office of architectural business.",
+                "flavor_text": "Wycliffe war zwar im Ruhestand, nutzte aber dennoch einen Raum als Büro für seine Tätigkeit als Architekt.",
                 "illustration": "./images/Drafting Room - Sushil Suryavanshi.jpg",
                 "illustration_pan_x": -1386,
                 "illustration_pan_y": 70,
                 "illustration_scale": 1.2,
                 "illustrator": "Illus. Sushil Suryavanshi",
-                "traits": "Second Floor.",
+                "traits": "Erster Stock.",
                 "type": "location_back"
             },
             "encounter_number": "10",
@@ -5568,7 +5569,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "a34ccd12-eb2a-46d5-a555-cf562f223570": {
-            "name": "Acting on Orders",
+            "name": "Befehle befolgend",
             "amount": 1,
             "project_number": 66,
             "front": {
@@ -5576,12 +5577,12 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nThe final member of the strange group collapses against a wall and slides down to the ground, dead.  You catch your breath and scan the darkened corners of the room for more before you calm yourself and begin to search the bodies.  On one of the men, you find an opened letter, written on stationery from Wycliffe's own desk, and in his hand.\n<image \"E:\\StrangeEons\\1 - Custom Campaigns\\Cyclopean Foundations\\03 - Private Lives\\Encounter Set\\Wycliffe Letter 2.png\" 2.0in>\nYou can only guess whether this letter was sent to the agents' employer or just intercepted by them, but it suggests that Wycliffe was trying to keep them from getting involved in the search.\n:::\nAdd this card to the victory display and remember that you \"retrieved Wycliffe's letter.\"\n::: center\n<b>Victory 2.</b>",
+                "text": "::: blockquote\nDas letzte Mitglied der seltsamen Gruppe sackt gegen eine Wand zusammen und rutscht tot zu Boden. Du holst tief Luft und suchst die dunklen Ecken des Raums nach weiteren Opfern ab, bevor du dich beruhigst und beginnst, die Leichen zu durchsuchen. Bei einem der Männer findest du einen geöffneten Brief, geschrieben auf Briefpapier von Wycliffes eigenem Schreibtisch und in seiner Handschrift.\n<font \"./fonts/DancingScript-Bold.ttf\">\nSehr geehrte Herren,\nwas die gestohlene Ladung betrifft, habe ich sehr kompetente Privatdetektive beauftragt, sie aufzuspüren. Ich versichere Ihnen, dass keine weiteren Anstrengungen erforderlich sein werden, um alle Artefakte wiederzubeschaffen.\nJ. Wycliffe\n</font>\nDu kannst nur vermuten, ob dieser Brief an den Arbeitgeber der Agenten geschickt oder einfach von ihnen abgefangen wurde, aber er lässt darauf schließen, dass Wycliffe versuchte, sie davon abzuhalten, sich an der Suche zu beteiligen.\n:::\nFüge diese Karte dem Siegpunktstapel hinzu und merke dir, dass du <i>\"Wycliffes Brief gefunden hast.\"</i>\n",
                 "type": "story",
-                "victory": "Victory 2."
+                "victory": "Sieg 2."
             },
             "back": {
-                "name": "Tick Tock Men",
+                "name": "Tick-Tack-Männer",
                 "attack": "3",
                 "damage": 1,
                 "evade": "3",
@@ -5592,9 +5593,9 @@
                 "illustration_pan_y": 1076,
                 "illustration_scale": 4,
                 "illustrator": "Illus. Raymond Bonilla",
-                "subtitle": "Sticking to Schedule",
-                "text": "Massive.\nIf there are no clues at Tick Tock Men's location, Tick Tock Men gain \"Patrol (location with most clues).\"\n<for> After you defeat Tick Tock Men: Flip them over and resolve the text on their other side.",
-                "traits": "Humanoid.  Conspirator.  Elite.",
+                "subtitle": "Zeitpläne sind einzuhalten.",
+                "text": "Gewaltig.\nFalls sich keine Hinweise am Ort der Tick-Tack-Männer befinden, erhält Tick-Tack-Männer „Patrouille (Ort mit den meisten Hinweisen).“\n<for> Nachdem du Tick-Tack-Männer besiegt hast: Drehe diese Karte um und handle ihren Text ab.",
+                "traits": "Humanoid. Verschwörer.  Elite.",
                 "type": "enemy"
             },
             "encounter_number": "13",
@@ -5750,14 +5751,14 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "a92b00b0-5cff-4e46-b9c8-6221f3c87470": {
-            "name": "Impossible Perspective",
+            "name": "Unmögliche Perspektive",
             "amount": 2,
             "project_number": 301,
             "front": {
                 "illustration": "./images/R'lyeh - Ellyson Ferrari Lifante.png",
                 "illustrator": "Illus. Ellyson Ferrari Lifante",
                 "level": "None",
-                "text": "<rev> Test <willpower> (3).  If you fail, take 1 horror and put <name> into play in your threat area.\nYour maximum hand size is reduced by 2.\n<for> After you discard 2 or more cards during upkeep: Discard <name>.",
+                "text": "<rev> Führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, nimm 1 Horror und bringe <name> in deiner Bedrohungs-<br>zone ins Spiel.\nDein Handkartenlimit ist um 2 gesenkt.\n<for> Nachdem du 2 oder mehr Karten während der Unterhaltsphase abgelegt hast: Lege <name> ab.",
                 "traits": "Paradox.",
                 "type": "treachery"
             },
@@ -5793,7 +5794,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "aa09bb7d-a0da-4e72-916d-916449786fc6": {
-            "name": "Servant's Quarters",
+            "name": "Bedienstetenunterkünfte",
             "amount": 1,
             "project_number": 62,
             "front": {
@@ -5803,7 +5804,7 @@
                     "cross",
                     "square"
                 ],
-                "flavor_text": "Wycliffe's manservant is lying facedown on the floor of the simple room with a bloody welt on the back of his head.",
+                "flavor_text": "Wycliffes Diener liegt mit dem Gesicht nach unten auf dem Boden des schlichten Zimmers, mit einer blutigen Beule am Hinterkopf.",
                 "illustration": "./images/Servants Quarters - Andrew Pshenishny.jpg",
                 "illustration_pan_x": -514,
                 "illustration_pan_y": -358,
@@ -5811,21 +5812,21 @@
                 "illustrator": "Illus. Andrew Pshenishny",
                 "level": "None",
                 "shroud": "2",
-                "text": "<free> Investigators at <name> discard cards from their hands as a group with a total of 4<investigator> skill icons: Read <b>Evidence V</b> under <b>Scenario Interlude: Wycliffe's Evidence</b> in the Campaign Guide.",
-                "traits": "Second Floor.",
+                "text": "<free> Ermittler an diesem Ort legen als Gruppe Karten mit insgesamt mindestens 4<investigator> beliebigen Fertigkeitssymbolen von der Hand ab: Lies <b>Beweise V</b> im Abschnitt <b>Szenario-Zwischenspiel: Wycliffes Beweise</b> im Kapagnenleitfaden.",
+                "traits": "Erster Stock.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The door to the valet's room is ajar,\nwith some faint light glowing near the floor.",
+                "flavor_text": "Die Tür zum Zimmer des Dieners steht einen Spalt breit offen, und am Boden ist ein schwaches Licht zu sehen.",
                 "illustration": "./images/Servants Quarters - Andrew Pshenishny.jpg",
                 "illustration_pan_x": -514,
                 "illustration_pan_y": -358,
                 "illustration_scale": 1.6,
                 "illustrator": "Illus. Andrew Pshenishny",
-                "traits": "Second Floor.",
+                "traits": "Erdgeschoss.",
                 "type": "location_back"
             },
             "encounter_number": "9",
@@ -6033,7 +6034,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "b3a5c241-7c90-4cfb-9f91-c00f5397db5b": {
-            "name": "Private Study",
+            "name": "Studierzimmer",
             "amount": 1,
             "project_number": 65,
             "front": {
@@ -6042,7 +6043,7 @@
                 "connections": [
                     "square"
                 ],
-                "flavor_text": "The small alcove behind the fireplace holds a desk filled with diagrams\nthat seem more like pseudoscience than grounded facts to you.",
+                "flavor_text": "In der kleinen Nische hinter dem Kamin steht ein Schreibtisch, auf dem sich Diagramme stapeln, die dir eher wie Pseudowissenschaft als wie fundierte Fakten erscheinen.",
                 "illustration": "./images/Private Study - Brad Savage.jpg",
                 "illustration_pan_x": -1178,
                 "illustration_pan_y": 222,
@@ -6050,21 +6051,21 @@
                 "illustrator": "Illus. Brad Savage",
                 "level": "None",
                 "shroud": "4",
-                "text": "<b>Non-Euclidean</b> – Reveal a random chaos token.  If you reveal a <tablet> or <auto_fail> token, cancel the effects of the move.\n<action>: Reveal 5 random tokens from the chaos bag.  Investigators at <name> may spend any amount of clues to reveal 5 additional tokens for every 1<investigator> clues spent.  If you reveal a <blessing> or <curse> token, reveal another token.  If you reveal 2 <tablet> and/or <elder_sign> tokens, read <b>Evidence III</b> under <b>Scenario Interlude: Wycliffe's Evidence</b> in the Campaign Guide.",
-                "traits": "Ground Floor.",
+                "text": "<b>Nicht-Euklidisch</b> – Enthülle einen zufälligen Chaosmarker. Falls du einen <tablet>- oder <auto_fail>-Marker enthüllst, hebe die Effekte der Bewegung auf.\n<action>: Enthülle 5 zufällige Marker aus dem Chaosbeutel. Ermittler im <name> dürfen eine beliebige Anzahl Hinweise ausgeben, um 5 zusätzliche Marker pro ausgegebenen 1<investigator> Hinweisen zu enthüllen. Falls du einen <blessing>- oder <curse>-Marker enthüllst, enthülle einen weiteren Marker. Falls du 2 <tablet>- und/oder <elder_sign>-Marker enthüllst, lies <b>Beweise III</b> im Abschnitt <b>Szenario-Zwischenspiel: Wycliffes Beweise</b> im Kapagnenleitfaden.",
+                "traits": "Erdgeschoss.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The ornament from Wycliffe's bedroom screws into place on the mantle and operates as a lever.  A safety latch clicks off, and the fireplace glides backward on two short rails.",
+                "flavor_text": "Das Ornament aus Wycliffes Schlafzimmer wird auf den Kaminsims geschraubt und dient als Hebel. Eine Sicherheitsverriegelung rastet aus, und der Kamin gleitet auf zwei kurzen Schienen nach hinten.",
                 "illustration": "./images/Private Study - Brad Savage.jpg",
                 "illustration_pan_x": -1178,
                 "illustration_pan_y": 222,
                 "illustration_scale": 2,
                 "illustrator": "Illus. Brad Savage",
-                "traits": "Ground Floor.",
+                "traits": "Erdgeschoss.",
                 "type": "location_back"
             },
             "encounter_number": "12",
@@ -6196,7 +6197,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "b9e55193-8004-4f61-8ee0-665551bce93e": {
-            "name": "Master Bedroom",
+            "name": "Schlafzimmer",
             "amount": 1,
             "project_number": 64,
             "front": {
@@ -6206,7 +6207,7 @@
                     "cross",
                     "slash"
                 ],
-                "flavor_text": "The assassins have already done a cursory search of the bedroom.  Anything left here will be well hidden indeed.",
+                "flavor_text": "Die Attentäter haben das Schlafzimmer bereits oberflächlich durchsucht. Was auch immer hier zurückgelassen wurde, wird sicherlich gut versteckt sein.",
                 "illustration": "./images/Master Bedroom - Kushagra Tiwari.jpg",
                 "illustration_pan_x": -802,
                 "illustration_pan_y": 244,
@@ -6214,27 +6215,27 @@
                 "illustrator": "Illus. Kushagra Tiwari",
                 "level": "None",
                 "shroud": "3",
-                "text": "<free> If there are no clues on <name>: Remember that you \"found a strange ornament.\"\n<free> Investigators at <name> spend 4<investigator> clues as a group: Read <b>Evidence IV</b> under <b>Scenario Interlude: Wycliffe's Evidence</b> in the Campaign Guide.",
-                "traits": "Second Floor.",
+                "text": "<free> Falls sich keine Hinweise auf <name> befinden: Merke dir, dass du <i>\"ein seltsames Schmuckstück gefunden hast\"</i>.\n<free> Ermittler können im <name> als Gruppe 4<investigator> Hinweise ausgeben: Lies <b>Beweise IV</b> im Abschnitt <b>Szenario-Zwischenspiel: Wycliffes Beweise</b> im Kapagnenleitfaden.",
+                "traits": "Erster Stock.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The door to Wycliffe's bedroom is wide open,\nand you can already see the furniture overturned.",
+                "flavor_text": "Die Tür zu Wycliffes Schlafzimmer steht weit offen, und man kann bereits die umgestürzten Möbel sehen.",
                 "illustration": "./images/Master Bedroom - Kushagra Tiwari.jpg",
                 "illustration_pan_x": -802,
                 "illustration_pan_y": 244,
                 "illustration_scale": 1.4,
                 "illustrator": "Illus. Kushagra Tiwari",
-                "traits": "Second Floor.",
+                "traits": "Erster Stock.",
                 "type": "location_back"
             },
             "encounter_number": "11",
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "bb1e28a9-427a-4c0b-a315-29cf2ce1ea20": {
-            "name": "Second Floor Hallway",
+            "name": "Flur im ersten Stock",
             "amount": 1,
             "project_number": 61,
             "front": {
@@ -6246,25 +6247,25 @@
                     "crescent",
                     "quote"
                 ],
-                "flavor_text": "The hallway seems to twist to and fro with each step you take.  Something about its architecture seems out of place.",
+                "flavor_text": "Der Flur scheint sich mit jedem Schritt hin und her zu winden. Irgendetwas an seiner Architektur wirkt fehl am Platz.",
                 "illustration": "./images/Hallway - Kristóf Lovas.jpg",
                 "illustration_pan_x": -245.0,
                 "illustration_pan_y": 212.0,
                 "illustrator": "Illus. Kristóf Lovas",
                 "level": "None",
                 "shroud": "4",
-                "text": "<b>Non-Euclidean</b> – Shuffle a non-weakness card from your hand back into your deck.",
-                "traits": "Second Floor.",
+                "text": "<b>Nicht-Euklidisch</b> – Mische eine Nicht-Schwäche-Karte von deiner Hand zurück in dein Deck.",
+                "traits": "Erster Stock.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "A short half-spiral staircase leads up from the entrance\nto another ornately designed hallway.",
+                "flavor_text": "Eine kurze, halbspiralförmige Treppe führt vom Eingang hinauf zu einem weiteren kunstvoll gestalteten Flur.",
                 "illustration": "./images/Hallway - Kristóf Lovas.jpg",
                 "illustrator": "Illus. Kristóf Lovas",
-                "traits": "Second Floor.",
+                "traits": "Erster Stock.",
                 "type": "location_back"
             },
             "encounter_number": "8",
@@ -6435,12 +6436,16 @@
                 "difficulty": "SCHWER/EXPERTE",
                 "entries": [
                     {
-                        "text": "-X. X ist die aktuelle Szenennummer plus 1.",
-                        "token": "skull"
+                        "text": "-X. X ist die Nummer der aktuelle Szene plus 1.",
+                        "token": [
+                            "skull"
+                        ]
                     },
                     {
                         "text": "-3.  Falls diese Probe misslingt, nimm 1 Schaden.",
-                        "token": "tablet"
+                        "token": [
+                            "tablet"
+                        ]
                     }
                 ],
                 "type": "chaos"
@@ -8386,7 +8391,7 @@
                 "illustrator": "Illus. Timo Peter",
                 "index": "3a",
                 "level": "None",
-                "text": "<obj> Falls mindestens 3 der folgenden Punkte zutreffen, können die Ermittler entscheiden, vorzurücken:\n<bullet> Die Ermittler „überwältigten den Angreifer“.\n<bullet> Die Ermittler „durchsuchten das Schiff“.\n<bullet> Die Ermittler „fanden das Ladungsverzeichnis“.\n<bullet> Die Ermittler „untersuchten die Leichen“.\n<bullet> Die Ermittler „sprachen mit einem Überlebenden“.",
+                "text": "<obj> Falls mindestens 3 der folgenden Bedingungen erfüllt sind, darfst du wählen, vorzurücken:\n<bullet> Die Ermittler „überwältigten den Angreifer“.\n<bullet> Die Ermittler „durchsuchten das Schiff“.\n<bullet> Die Ermittler „fanden das Ladungsverzeichnis“.\n<bullet> Die Ermittler „untersuchten die Leichen“.\n<bullet> Die Ermittler „sprachen mit einem Überlebenden“.",
                 "type": "act"
             },
             "back": {
@@ -8721,7 +8726,7 @@
     },
     "encounter_sets": {
         "0a678702-d627-4897-acb9-566b01a3c4f4": {
-            "name": "Unnatural Stone",
+            "name": "Unnatürlicher Stein",
             "icon": "./images/Unnatural Stone.png",
             "card_amount": 3,
             "order": 19
