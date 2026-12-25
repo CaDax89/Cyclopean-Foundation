@@ -262,24 +262,24 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "051b29d1-1716-4e0d-aa62-a45456449c38": {
-            "name": "Smoke Them Out",
+            "name": "Ausräuchern",
             "amount": 1,
             "project_number": 79,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "For the organization and resources these conspirators have, one or more of the brotherhood officers must be the traitors.  The six highest-ranking members are present tonight performing various duties, which gives you a chance of catching them here and now.",
+                "flavor_text": "Angesichts der Organisation und der Ressourcen, über die diese Verschwörer verfügen, muss es sich bei einem oder mehreren der Funktionäre der Bruderschaft um Verräter handeln. Die sechs ranghöchsten Mitglieder sind heute Abend anwesend und erfüllen verschiedene Aufgaben, was dir die Chance bietet, sie hier und jetzt zu erwischen.",
                 "illustration": "./images/Freemason - Gabriel Carvalho.jpg",
                 "illustration_pan_x": 700.0,
                 "illustrator": "Illus. Gabriel Carvalho",
                 "index": "2a",
                 "level": "None",
-                "text": "<free> Spend 3<investigator> clues as a group: Draw the top card of the Traitor Deck and put it into play at the location of the story asset with the same name.  Flip that story asset and resolve the text on the other side.\n<obj> If a <t>Traitor</t>enemy leaves play, you must immediately advance.",
+                "text": "<free> Gib als Gruppe 3<investigator> Hinweise aus: Ziehe die oberste Karte des Verräterdecks und bringe sie am Ort der gleichnamigen Storyvorteilskarte ins Spiel. Drehe die Storyvorteilskarte um und handle den Text auf der Rückseite ab.\n<obj> Falls ein <t>Verräter</t>-Gegner das Spiel verlässt, musst du sofort vorrücken.",
                 "type": "act"
             },
             "back": {
-                "name": "One Down",
+                "name": "Einer weniger",
                 "index": "2b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nThe man collapses down, but one last expression of accomplishment lingers on his face before he expires.  These traitors are fanatically devoted to their cause to the point where death means nothing to them.  Worse yet, the temple is still rife with saboteurs, which can only mean that there is at least one more traitor commanding them.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n::: blockquote\nYour target suddenly cuts and runs, surprisingly nimbly for his age, and disappears around a corner.  You attempt to pursue, but you find nothing but an empty hallway as you round the same corner.  Despite his disappearance, his agents continue their attacks on you, which must mean there is at least one more traitor still within the grand lodge giving them directions.\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
+                "text": "<b>Falls die Szene vorgerückt ist, weil ein <t>Verräter</t>-Gegner besiegt wurde:</b>\n::: blockquote\nDer Mann bricht zusammen, doch bevor er stirbt, ist noch ein letzter Ausdruck der Zufriedenheit auf seinem Gesicht zu sehen. Diese Verräter sind ihrer Sache so fanatisch ergeben, dass ihnen der Tod nichts bedeutet. Schlimmer noch: Im Tempel wimmelt es immer noch von Saboteuren, was nur bedeuten kann, dass es mindestens einen weiteren Verräter gibt, der ihnen Befehle erteilt.\n:::\nNotiere im Kampagnenlogbuch unter \"Getötete Kultisten\" den Namen des Gegners der besiegt wurde. Entferne die entsprechende Storyvorteilskarte aus dem Spiel.\n<b>Ansonste:</b>\n::: blockquote\nDein Gegenüber macht sich plötzlich aus dem Staub – überraschend flink für sein Alter – und verschwindet hinter einer Ecke. Du versuchst, ihm zu folgen, doch als du um dieselbe Ecke biegst, findest du nichts als einen leeren Flur vor. Trotz seines Verschwindens setzen seine Agenten ihre Angriffe auf dich fort, was bedeuten muss, dass sich mindestens noch ein Verräter in der Großloge befindet, der ihnen Anweisungen gibt.\n:::\nNotiere im Kampagnenlogbuch unter \"Lebende Kultisten\" den Namen des Gegners der das Spiel verlassen hat.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -1190,7 +1190,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "20682a1e-fb61-40f4-aeb6-04337383ac94": {
-            "name": "Grand Banqueting Hall",
+            "name": "Großer Festsaal",
             "amount": 1,
             "project_number": 84,
             "front": {
@@ -1202,27 +1202,27 @@
                     "circle",
                     "hourglass"
                 ],
-                "flavor_text": "An enormous statue of Benjamin Franklin stands on a pedestal at the back of the banqueting hall.  With his role as an early grand master of the lodge, it is easy to see why the masonic order would be proud to immortalize him in bronze.",
+                "flavor_text": "Im hinteren Teil des Festsaals steht eine riesige Statue von Benjamin Franklin auf einem Sockel. Angesichts seiner Rolle als einer der ersten Großmeister der Loge ist es leicht nachvollziehbar, warum der Freimaurerorden stolz darauf ist, ihn in Bronze verewigt zu haben.",
                 "illustration": "./images/Grand Banqueting Hall Edited.jpg",
                 "illustration_pan_x": -367,
                 "illustration_pan_y": -150,
                 "illustration_scale": 1.2,
                 "level": "None",
                 "shroud": "2",
-                "text": "<b>Non-Euclidean</b> -- Move an unengaged non-<t>Elite</t> enemy once toward you.  If an enemy engages you before completing the movement, it does not attack.",
-                "traits": "Masonic Temple.",
+                "text": "<b>Nicht-Euklidisch</b> -- Bewege den nächstgelegenen spielbereiten Nicht-<t>Elite</t>-Gegner, der nicht in einen Kampf verwickelt ist, ein Mal in Richtung deines Ortes. Falls ein Gegner dich angreift, bevor du deine Bewegung beendet hast, greift er nicht an.",
+                "traits": "Freimaurertempel.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Another spacious hall stretches before you, this one\nnormally available for lavish dinners and events.",
+                "flavor_text": "Vor dir liegt ein weiterer großzügiger Saal, der normalerweise für rauschende Abendessen und Veranstaltungen zur Verfügung steht.",
                 "illustration": "./images/Grand Banqueting Hall Edited.jpg",
                 "illustration_pan_x": -367,
                 "illustration_pan_y": -150,
                 "illustration_scale": 1.2,
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "11",
@@ -1591,7 +1591,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "30f5694f-d5fc-4c19-b385-838b6f76772f": {
-            "name": "The Traitorous Treasurer",
+            "name": "Verräterischer Großschatzmeister",
             "amount": 1,
             "project_number": 105,
             "front": {
@@ -1599,7 +1599,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nGlen Conroy pulls a jeweled knife from inside his blazer and raises it threateningly as he backs away.  Amid the standoff, he barks to his nearby minions to retrieve hidden caches of valuable weapons and artifacts scattered around the building.  His preparations will be a problem.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Glen Conroy and this card from the game.",
+                "text": "::: blockquote\nGlen Conroy zieht ein mit Edelsteinen besetztes Messer aus seinem Blazer und reckt es drohend in die Höhe, während er zurückweicht. Inmitten dieser Pattsituation befiehlt er seinen in der Nähe stehenden Handlangern mit schriller Stimme, die versteckten Vorräte an wertvollen Waffen und Artefakten zu holen, die im ganzen Gebäude verteilt sind. Seine Vorbereitungen werden uns Probleme bereiten.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Glen Conroy und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -1607,18 +1607,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "The grand treasurer keeps a close watch on all financial and logistical matters within the lodge.  These resources could be dangerous if turned against you.",
+                "cost": "---",
+                "flavor_text": "Der Großschatzmeister überwacht alle finanziellen und logistischen Angelegenheiten innerhalb der Loge genau. Diese Ressourcen könnten gefährlich werden, wenn sie gegen dich eingesetzt würden.",
                 "illustration": "./images/Architect - William Dargie 1.jpg",
                 "illustration_pan_x": 112,
                 "illustration_pan_y": 42,
                 "illustration_scale": 1.8867,
                 "illustrator": "Illus. William Dargie",
                 "level": "None",
-                "subtitle": "Grand Treasurer",
-                "text": "Investigators at Glen Conroy's location cannot gain more than 1 resource during the investigator phase.",
+                "subtitle": "Großschatzmeister",
+                "text": "Ermittler am Ort von Glen Conroy können nicht mehr als 1 Ressource während der Ermittlerphase erhalten.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freimaurer.",
                 "type": "asset"
             },
             "encounter_number": "42",
@@ -1793,7 +1793,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "36174700-35c6-4c7b-8d1b-6fd4b1e9ffa8": {
-            "name": "The Traitorous Senior Warden",
+            "name": "Verräterischer Erster Großaufseher",
             "amount": 1,
             "project_number": 110,
             "front": {
@@ -1801,7 +1801,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nWallace Thorpe utters unearthly syllables and a faint blue glow begins to emanate around him.  The man regards you cautiously, gauging whether or not you will make the first move or if he will, still a patient foe after being unmasked.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Wallace Thorpe and this card from the game.",
+                "text": "::: blockquote\nWallace Thorpe stößt unheimliche Laute aus, und ein schwacher blauer Schimmer beginnt, ihn zu umgeben. Der Mann mustert dich vorsichtig und lotet aus, ob du den ersten Schritt machen wirst oder ob er es tun wird – auch nachdem er entlarvt wurde, bleibt er ein geduldiger Gegner.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Wallace Thorpe und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -1809,42 +1809,42 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "Few men in the grand lodge are as somber and tight-lipped as the senior grand warden.  Is he a recluse by nature or a bearer of forbidden knowledge?",
+                "cost": "---",
+                "flavor_text": "Nur wenige Männer in der Großloge sind so ernst und wortkarg wie der Erste Großaufseher. Ist er von Natur aus ein Einsiedler oder ein Hüter verbotenen Wissens?",
                 "illustration": "./images/Architect - Hubert Von Herkomer.jpg",
                 "illustration_pan_x": -16,
                 "illustration_pan_y": 57,
                 "illustration_scale": 1.4,
                 "illustrator": "Illus. Hubert Von Herkomer",
                 "level": "None",
-                "subtitle": "Senior Grand Warden",
-                "text": "Wallace Thorpe's location get +1 shroud.",
+                "subtitle": "Erster Großaufseher",
+                "text": "Der Ort von Wallace Thorpe bekommt +1 Schleier.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freimaurer.",
                 "type": "asset"
             },
             "encounter_number": "47",
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "372aa98a-105e-4930-b15a-821e9053ee99": {
-            "name": "The Tyler of the Grand Lodge",
+            "name": "Der Tyler der Großloge",
             "amount": 1,
             "project_number": 78,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "An older man with a powerful frame stands just inside the entrance to the temple, glaring at you suspiciously.\nHe holds a sword in front of him in a ceremonial fashion, but he looks like he wouldn't hesitate to use it.  One way or another, you won't gain entry to the temple without dealing with him first.",
+                "flavor_text": "Ein älterer Mann von kräftiger Statur steht direkt am Eingang des Tempels und mustert dich misstrauisch.\nEr hält ein Schwert in zeremonieller Haltung vor sich, sieht aber so aus, als würde er nicht zögern, es einzusetzen. So oder so wirst du den Tempel nicht betreten können, ohne dich zuerst mit ihm auseinanderzusetzen.",
                 "illustration": "./images/Freemason - Gabriel Carvalho.jpg",
                 "illustration_pan_x": 700.0,
                 "illustrator": "Illus. Gabriel Carvalho",
                 "index": "1a",
                 "level": "None",
-                "text": "<obj> If you have taken a parley action on Luther Lynch, advance.\n<obj> If Luther Lynch is\ndefeated, advance.",
+                "text": "<obj> Falls du eine Verhandlung-Aktion auf Luther Lynch durchgeführt hast, rücke vor.\n<obj> Falls Luther Lynch besiegt worden ist, rücke vor.",
                 "type": "act"
             },
             "back": {
-                "name": "Into the Grand Lodge",
+                "name": "In die Großloge",
                 "index": "1b",
-                "text": "<b>If Luther Lynch is in the victory display:</b>\n::: blockquote\nWith the situation as urgent as it is, you decide that it isn't worth trying to explain yourself.  The man could be a cultist, for all you know, and is preventing your passage.  After a brief struggle, you render him unconscious and proceed further into temple.\n:::\nShuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.\n<b>If the investigators parleyed with Luther Lynch:</b>\n::: blockquote\nSomething about the imposing man strikes you as being more principled than the assailants you've encountered.  You show the man that you mean to help the masonic order and quickly explain some of the threats that you seek to prevent.  He looks back to the temple interior in thought before he slowly nods and stands to let you pass.  \"It is my duty to defend the grand lodge from those who seek to do it harm,\" he finally utters, \"and though you are uninitiated, you will help me perform this duty if I allow you to pass.\"\n:::\nDisengage Luther Lynch and flip him to his story asset side.  Shuffle the set-aside <i>Cult of Cthulhu</i>encounter set into the encounter deck.",
+                "text": "<b>Falls sich Luther Lynch im Siegpunktstapel befindet:</b>\n::: blockquote\nAngesichts der Dringlichkeit der Lage beschließt du, dass es sich nicht lohnt, dich zu rechtfertigen. Der Mann könnte, soweit du weißt, ein Sektenanhänger sein und dir den Weg versperren. Nach einem kurzen Kampf schlägst du ihn bewusstlos und dringst weiter in den Tempel vor.\n:::\nMische das beiseitegelegte Begegnungsset <i>Kult des Cthulhu</i> in das Begegnungsdeck.\n<b>Falls die Ermittler mit Luther Lynch verhandelt haben:</b>\n::: blockquote\nEtwas an diesem imposanten Mann vermittelt dir den Eindruck, dass er prinzipientreuer ist als die Angreifer, denen du bisher begegnet bist. Du machst dem Mann deutlich, dass du dem Freimaurerorden helfen willst, und erklärst ihm kurz einige der Gefahren, die du abwenden möchtest. Er blickt nachdenklich zurück ins Innere des Tempels, bevor er langsam nickt und aufsteht, um dich passieren zu lassen.  „Es ist meine Pflicht, die Großloge vor denen zu verteidigen, die ihr Schaden zufügen wollen“, sagt er schließlich, „und obwohl du kein Eingeweihter bist, wirst du mir helfen, diese Pflicht zu erfüllen, wenn ich dich passieren lasse.“\n:::\nLöse dich von Luther Lynch und drehe ihn auf seine Storyvorteilskarten um. Mische das beiseitegelegte Begegnungsset <i>Kult des Cthulhu</i> in das Begegnungsdeck.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -2282,7 +2282,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "40ce7750-6516-4be9-8d3c-37df2df1abd7": {
-            "name": "Marked (Definite Threat)",
+            "name": "Markiert (Eindeutige Bedrohung)",
             "amount": 2,
             "project_number": 100,
             "front": {
@@ -2292,8 +2292,8 @@
                 "illustration_scale": 2.414,
                 "illustrator": "Illus. Hoon",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> When you enter a <t>Cultist</t>enemy's location, or vice versa: Reveal <name> and place 1 doom on that enemy.\n<action> <action>: Discard <name>.",
-                "traits": "Scheme.  Terror.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald du dich an den Ort von einem <t>Kultist</t>-Gegner bewegt hast oder umgekehrt: Enthülle <name> und platziere 1 Verderben auf diesem Gegner.\n<action> <action>: Lege <name> ab.",
+                "traits": "Komplott. Schrecken.",
                 "type": "treachery"
             },
             "back": {
@@ -2502,31 +2502,31 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "4a4276a6-1b85-4bf3-b4d7-b75f6c2744e4": {
-            "name": "Third Degree",
+            "name": "Dritter Schritt",
             "amount": 1,
             "project_number": 81,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "Just how many of the Freemason elite have been chipping away at its foundations the whole time?",
+                "flavor_text": "Wie viele Mitglieder der Freimaurer-Elite haben die ganze Zeit über an deren Fundamenten genagt?",
                 "illustration": "./images/Freemason - Gabriel Carvalho.jpg",
                 "illustration_pan_x": 700.0,
                 "illustrator": "Illus. Gabriel Carvalho",
                 "index": "4a",
                 "level": "None",
-                "text": "<free> Spend 3<investigator> clues as a group: Draw the top card of the Traitor Deck and put it into play at the location of the story asset with the same name.  Flip that story asset and resolve the text on the other side.\n<obj> If a <t>Traitor</t>enemy leaves play, you must immediately advance.",
+                "text": "<free> Gib als Gruppe 3<investigator> Hinweise aus: Ziehe die oberste Karte des Verräterdecks und bringe sie am Ort der gleichnamigen Storyvorteilskarte ins Spiel. Drehe die Storyvorteilskarte um und handle den Text auf der Rückseite ab.\n<obj> Falls ein <t>Verräter</t>-Gegner das Spiel verlässt, musst du sofort vorrücken.",
                 "type": "act"
             },
             "back": {
-                "name": "Rule of Three",
+                "name": "Aller guten Verräter sind drei",
                 "index": "4b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nWith a final blow, the third traitor falls slain, and a stark silence washes over the grand lodge.  Without leadership remaining at the temple, the cult agents have no doubt moved on to other pursuits, which leaves you to figure out just what those pursuits may be.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n(<resolution><b>R3)\n<b>Otherwise:</b>\n::: blockquote\nThe third traitor vanishes, disappearing between ripples of air.  Their mastery of the spatial warping power have proved to be an infuriating obstacle, though you find yourself standing in silent halls.  The cult has retreated, but where to and for what purpose?\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.\n(<resolution><b>R3)",
+                "text": "<b>Falls die Szene vorgerückt ist, weil ein <t>Verräter</t>-Gegner besiegt wurde:</b>\n::: blockquote\nMit einem letzten Hieb fällt der dritte Verräter, und tiefe Stille breitet sich in der Großloge aus. Da im Tempel nun keine Führung mehr vorhanden ist, haben sich die Kultagenten zweifellos anderen Aufgaben zugewandt – und es bleibt dir überlassen, herauszufinden, worum es sich dabei genau handeln könnte.\n:::\nNotiere im Kampagnenlogbuch unter \"Getötete Kultisten\" den Namen des Gegners der besiegt wurde. Entferne die entsprechende Storyvorteilskarte aus dem Spiel.\n(<resolution><b>A3</b>)\n<b>Ansonsten:</b>\n::: blockquote\nDer dritte Verräter verschwindet und löst sich in Luftwellen auf. Ihre Beherrschung der Kraft der Raumverzerrung hat sich als ärgerliches Hindernis erwiesen, doch nun stehst du in stillen Hallen. Der Kult hat sich zurückgezogen, aber wohin und zu welchem Zweck?\n:::\nNotiere im Kampagnenlogbuch unter \"Lebende Kultisten\" den Namen des Gegners der das Spiel verlassen hat.\n(<resolution><b>A3</b>)",
                 "type": "act_back"
             },
             "encounter_number": "8",
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "4bb35a98-4b01-42f7-989b-ae77f412d1f6": {
-            "name": "The Traitorous Secretary",
+            "name": "Verräterrischer Großsekretär",
             "amount": 1,
             "project_number": 107,
             "front": {
@@ -2534,7 +2534,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nPaul Kellerman slinks back to the edges of the room, signalling his subordinates within the building.  The obstacles and attacks against you will be harder to avoid as long as he remains to coordinate them.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove\nPaul Kellerman and this card from the game.",
+                "text": "::: blockquote\nPaul Kellerman schleicht sich zurück an den Rand des Raums und gibt seinen Untergebenen im Gebäude Zeichen. Solange er dort bleibt, um die Angriffe zu koordinieren, wird es schwieriger sein, den Hindernissen und Angriffen auf dich auszuweichen.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Paul Kellerman und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -2542,18 +2542,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "It is a simple matter for the grand secretary of the lodge to control the flow of information.  Is this a habit of professional secrecy or action against you?",
+                "cost": "---",
+                "flavor_text": "Für den Sekretär der Loge ist es ein Leichtes, den Informationsfluss zu kontrollieren. Handelt es sich hierbei um die Wahrung des Berufsgeheimnisses oder um eine Maßnahme gegen dich?",
                 "illustration": "./images/Architect - Charles Tharp.jpg",
                 "illustration_pan_x": -532,
                 "illustration_pan_y": 28,
                 "illustration_scale": 1.6,
                 "illustrator": "Illus. Charles Tharp",
                 "level": "None",
-                "subtitle": "Grand Secretary",
-                "text": "Investigators at Paul Kellerman's location cannot draw more than 1 card during the investigator phase.",
+                "subtitle": "Großsekretär",
+                "text": "Ermittler am Ort von Paul Kellerman können nicht mehr als 1 Karte während der Ermittlerphase ziehen.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freimaurer.",
                 "type": "asset"
             },
             "encounter_number": "44",
@@ -2592,23 +2592,23 @@
                     "t",
                     "triangle"
                 ],
-                "flavor_text": "The masterful Italian architecture is brimming with symbols, imagery, and icons that could all point to a deeper secret or two.\n\n\n",
+                "flavor_text": "Die meisterhafte italienische Architektur strotzt nur so vor Symbolen, Bildwelten und Ikonen, die alle auf das eine oder andere tiefere Geheimnis hindeuten könnten.",
                 "illustration": "./images/Renaissance Hall Edited.jpg",
                 "illustration_pan_y": -380.0,
                 "level": "None",
                 "shroud": "5",
-                "text": "While you are investigating <name>, for the purposes of counting icons committed to this skill test, <willpower> icons count as matching icons, and <intellect> icons count as 2 matching icons.",
-                "traits": "Masonic Temple.",
+                "text": "Solange du am Ort von <name>  ermittelst, gelten <willpower>-Symbole für das Zählen der Fertigkeitssymbole, die zu dieser Probe beigetragen werden, als übereinstimmende Symbole, sowie <intellect>-Symbole als 2 übereinstimmende Symbole.",
+                "traits": "Freimaurertempel.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Perhaps the grandest of the ceremonial halls, it gives the appearance of a church within a church.",
+                "flavor_text": "Sie ist vielleicht der prächtigste aller Festsäle und wirkt wie eine Kirche in einer Kirche.",
                 "illustration": "./images/Renaissance Hall Edited.jpg",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "16",
@@ -2675,7 +2675,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "<dash>",
+                "cost": "---",
                 "health": "3",
                 "illustration": "./images/Architect - Taras Shevchenko.jpg",
                 "illustration_pan_x": 58,
@@ -2684,10 +2684,10 @@
                 "illustrator": "Illus. Taras Shevchenko",
                 "level": "None",
                 "sanity": "3",
-                "subtitle": "In Defense of the Order",
-                "text": "<name> may be assigned damage and/or horror dealt to any investigator at his location\n<reaction> At the start of the enemy phase: Move <name> to any investigator's location.  Investigators at any location may activate this ability.",
+                "subtitle": "Zur Verteidigung des Ordens",
+                "text": "<name> darf Schaden und/oder Horror zugewiesen werden, der einem beliebigen Ermittler am gleichen Ort zugefügt wird.\n<reaction> Zu Beginn der Gegnerphase: Bewege <name> an den Ort eines beliebigen Ermittlers.  Ermittler können diese Fähigkeitan von jedem Ort auslösen.",
                 "title": "<unique><name>",
-                "traits": "Ally.  Freemason.  Warden.",
+                "traits": "Verbündeter. Freimaurer. Wärter.",
                 "type": "asset"
             },
             "back": {
@@ -2702,12 +2702,12 @@
                 "illustration_pan_y": 1127,
                 "illustration_scale": 2,
                 "illustrator": "Illus. Taras Shevchenko",
-                "subtitle": "Tyler of the Grand Lodge",
-                "text": "<name> gets +1<investigator> health.\nAlert.\n<action> Spend 1<investigator> clues as a group: <b>Parley</b>.  You show him evidence of the infiltration here at the grand lodge.\n<action> In your Campaign Log, if <i>the investigators know the full story:</i><b>Parley</b>.  You explain the entire situation.",
+                "subtitle": "Tyler der Großloge",
+                "text": "<name> bekommt +1<investigator> Ausdauer.\nAlarmiert.\n<action> Gib als Gruppe 1<investigator> Hinweis aus: <b>Verhandlung.</b> Du legst ihm Beweise für die Infiltration der Großloge vor.\n<action> Falls im Kampagnenlogbuch notiert ist, dass <i>die Ermittler die ganze Geschichte kennen:</i> <b>Verhandlung.</b> Du erklärst ihm die gesamte Situation.",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Freemason.  Elite.",
+                "traits": "Humanoid. Freimaurer. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "encounter_number": "41",
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
@@ -3495,15 +3495,15 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "67d746d1-c825-4031-9614-c31bcc00bf4f": {
-            "name": "Cornered Rat",
+            "name": "Bedrängte Ratte",
             "amount": 3,
             "project_number": 98,
             "front": {
                 "illustration": "./images/Noir - Oleg Koreyba.jpg",
                 "illustrator": "Illus. Oleg Koreyba",
                 "level": "None",
-                "text": "<rev> Attach <name> to a <t>Cultist</t>enemy in play.  (Limit 1 copy of <name> per enemy).  If there are no <t>Cultist</t>enemies in play without a copy of <name> attached, <name> gains surge.\n<for> After an investigator engages or becomes engaged with the attached enemy: Attached enemy makes an immediate attack.\n<action>: Test <agility> (3).  If you succeed, discard <name>.  This test may be performed by investigators at connecting locations.",
-                "traits": "Tactic.",
+                "text": "<rev> Hänge <name> an einen <t>Kultist</t>-Gegner im Spiel an. (Nur 1 Kopie von <name> pro Gegner). Falls kein <t>Kultist</t>-Gegner ohne Kopie von <name> , erhält <name> Nachrüsten.\n<for> Nachdem ein Ermittler einen Gegner in den Kampf verwickelt oder in den Kampf verwickelt wird: Dieser Gegner führt sofort einen Angriff durch.\n<action>: Führe eine <agility>-Probe (3) durch. Falls die Probe gelingt, lege <name> ab. Diese Probe kann von Ermittlern an benachbarten Orten durchgeführt werden.",
+                "traits": "Taktik.",
                 "type": "treachery"
             },
             "back": {
@@ -3513,25 +3513,25 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "69955354-b407-4d91-a667-af3584c70805": {
-            "name": "Cracks in the Keystone",
+            "name": "Risse im Fundament",
             "amount": 1,
             "project_number": 75,
             "front": {
                 "doom": "5",
-                "flavor_text": "Even knowing the evil that lurks within the grand lodge, there is a foreboding atmosphere the moment you approach the doors.  Something more arcane than hitmen and cover-ups is lurking inside.",
+                "flavor_text": "Auch wenn du weißt, welches Unheil in der Großloge lauert, macht sich schon beim Näherkommen an die Türen eine bedrückende Atmosphäre breit. Im Inneren lauert etwas Geheimnisvolleres als Auftragskiller und Vertuschungsaktionen.",
                 "illustration": "./images/Cthulhu - Jakub Jagoda.jpg",
                 "illustration_pan_x": -1215.0,
                 "illustration_pan_y": -11.0,
                 "illustrator": "Illus. Jakub Jagoda",
                 "index": "1a",
                 "level": "None",
-                "text": "<for> When a <t>Traitor</t>enemy would leave play without being defeated: Move all doom on that enemy to the current agenda.",
+                "text": "<for> Sobald ein <t>Verräter</t>-Gegner das Spiel verlässt ohne besieht zu werden: Bewege sämtliches Verderben auf dem Gegner auf die aktuelle Agenda.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Spatial Stirring",
+                "name": "Räumliches Wirbeln",
                 "index": "1b",
-                "text": "<b>If there are 3 cards in the Traitor Deck:</b>\n::: blockquote\nA vibration ripples through the air, not physically harming you but changing the atmosphere ever so slightly.  Without your interference, this will likely be the mere beginning of something far worse.\n:::\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her deck: That investigator discards 1 additional card.\"\n<b>Otherwise:</b>\n::: blockquote\nWith the exposures already beginning, the remaining traitors are keeping their intentions masked.  If you weren't considered a threat before, you certainly are now.\n:::",
+                "text": "<b>Falls mehr als 3 Karten im Verräterdeck sind:</b>\n::: blockquote\nEine Schwingung breitet sich in der Luft aus, die dir zwar keinen körperlichen Schaden zufügt, aber die Atmosphäre ganz leicht verändert. Ohne dein Eingreifen wird dies wahrscheinlich nur der Anfang von etwas weitaus Schlimmerem sein.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel. Solange sie neben dem Agendadeck liegt, erhält es \"<for> Sobald ein Ermittler eine beliebige Anzahl Karten von seinem Deck ablegen würde: Der Ermittler legt eine zusätzliche Karte ab.\"\n<b>Ansonsten:</b>\n::: blockquote\nDa die Entlarvungen bereits begonnen haben, verbergen die verbleibenden Verräter ihre Absichten. Wenn du zuvor noch nicht als Bedrohung galtst, bist du es jetzt ganz sicher.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -3768,25 +3768,26 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "6f2410c6-d69b-4c80-b6f8-fa399f26c4fa": {
-            "name": "Crumbling Masonry",
+            "name": "Bröckelndes Maurerwerk",
             "amount": 1,
             "project_number": 74,
             "front": {
+                "difficulty": "EINFACH/NORMAL",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 4 - the number of cards in the Traitor Deck.",
+                        "text": "--X. X ist 4 - die Anzahl der Karten im Verräterdeck.",
                         "token": "skull"
                     },
                     {
-                        "text": "-2.  -4 instead if there is a <t>Traitor</t> enemy in play.",
+                        "text": "--2. --4, falls ein <t>Verräter</t>-Gegner im Spiel ist.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-2.  If this test fails, place 1 doom on the furthest <t>Conspirator</t>or <t>Cultist</t> enemy from you.",
+                        "text": "-2. Falls die Probe misslingt, platziere 1 Verderben auf dem am weitesten von dir entfernten <t>Verschwörer</t>- oder <t>Kultist</t>-Gegner.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-3.  If you have 1 or more encounter cards in your hand, take 1 horror.",
+                        "text": "--3. Falls du 1 oder mehr Begegnungskarten auf deiner Hand hast, nimm 1 Horror.",
                         "token": "elder_thing"
                     }
                 ],
@@ -3794,22 +3795,22 @@
                 "type": "chaos"
             },
             "back": {
-                "difficulty": "Hard/Expert",
+                "difficulty": "SCHWER/EXPERTE",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 5 - the number of cards in the Traitor Deck.",
+                        "text": "--X. X ist 5 - die Anzahl der Karten im Verräterdeck.",
                         "token": "skull"
                     },
                     {
-                        "text": "-3.  -5 instead if there is a <t>Traitor</t> enemy in play.",
+                        "text": "--3. --5, falls ein <t>Verräter</t>-Gegner im Spiel ist.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-3.  If this test fails, place 1 doom on the furthest <t>Conspirator</t>or <t>Cultist</t> enemy from you.",
+                        "text": "-3. Falls die Probe misslingt, platziere 1 Verderben auf dem am weitesten von dir entfernten <t>Verschwörer</t>- oder <t>Kultist</t>-Gegner.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-4.  If you have 1 or more encounter cards in your hand, take 1 horror.",
+                        "text": "--4. Falls du 1 oder mehr Begegnungskarten auf deiner Hand hast, nimm 1 Horror.",
                         "token": "elder_thing"
                     }
                 ],
@@ -3916,7 +3917,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "70c63c8e-ad50-4e49-9abf-d0f6933b2a28": {
-            "name": "Oriental Hall",
+            "name": "Orientalische Halle",
             "amount": 1,
             "project_number": 85,
             "front": {
@@ -3926,24 +3927,24 @@
                     "heart",
                     "hourglass"
                 ],
-                "flavor_text": "The Persian style of architecture lends the room a mystique of sacred and ancient times.  Many such details could be hidden in the beautiful designs in the upper arches.",
+                "flavor_text": "Der persische Architekturstil verleiht dem Raum den geheimnisvollen Charme heiliger und alter Zeiten. In den wunderschönen Verzierungen der oberen Bögen könnten sich viele solcher Details verbergen.",
                 "illustration": "./images/Oriental Hall Edited.jpg",
                 "illustration_pan_x": -101.0,
                 "illustration_pan_y": 220.0,
                 "level": "None",
                 "shroud": "5",
-                "text": "While you are investigating <name>, for the purposes of counting icons committed to this skill test, <agility> icons count as matching icons, and <intellect> icons count as 2 matching icons.",
-                "traits": "Masonic Temple.",
+                "text": "Solange du am Ort von <name>  ermittelst, gelten <agility>-Symbole für das Zählen der Fertigkeitssymbole, die zu dieser Probe beigetragen werden, als übereinstimmende Symbole, sowie <intellect>-Symbole als 2 übereinstimmende Symbole.",
+                "traits": "Freimaurertempel.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The Oriental Hall is the one most often used for ceremonies and events within the brotherhood.",
+                "flavor_text": "Die Orientalische Halle wird am häufigsten für Feierlichkeiten und Veranstaltungen innerhalb der Bruderschaft genutzt.",
                 "illustration": "./images/Oriental Hall Edited.jpg",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "12",
@@ -4108,7 +4109,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "75c48ed9-c225-492e-a29e-2c26260e60ef": {
-            "name": "Broad Street Entrance",
+            "name": "Broad Street Eingang",
             "amount": 1,
             "project_number": 82,
             "front": {
@@ -4117,27 +4118,27 @@
                 "connections": [
                     "cross"
                 ],
-                "flavor_text": "The temple is often open for guided tours, but only when the Freemasons aren't occupied with their own internal matters.  You doubt that this is one of those times.",
+                "flavor_text": "Der Tempel ist oft für Führungen geöffnet, allerdings nur, wenn die Freimaurer nicht gerade mit ihren eigenen internen Angelegenheiten beschäftigt sind. Du bezweifelst, dass dies gerade einer dieser Fälle ist.",
                 "illustration": "./images/edited/Broad Street Entrance Edited.png",
                 "illustration_pan_y": -1040.0,
                 "level": "None",
                 "shroud": "3",
-                "text": "<action>: <b>Resign</b>.  This proved to be too much to handle all at once.",
-                "traits": "Masonic Temple.",
+                "text": "<action>: <b>Aufgeben</b>. Das erwies sich als zu viel, um es auf einmal zu bewältigen.",
+                "traits": "Freimaurertempel.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The grand gothic entrance of the masonic temple boasts of a long architectural legacy.  One hundred and fifty years of skill and experience went towards its construction, and it has stood proudly for over fifty more.",
-                "traits": "Masonic Temple.",
+                "flavor_text": "Der prächtige gotische Eingang des Freimaurertempels blickt auf eine lange architektonische Tradition zurück. 150 Jahre handwerkliches Können und Erfahrung flossen in seinen Bau ein, und seit über 50 Jahren steht er nun schon stolz da.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "9",
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "75f70923-f7e6-46d1-a514-285d5cab35fd": {
-            "name": "Temple Offices",
+            "name": "Tempelverwaltung",
             "amount": 1,
             "project_number": 86,
             "front": {
@@ -4148,21 +4149,21 @@
                     "heart",
                     "hourglass"
                 ],
-                "flavor_text": "Most of the offices are unlocked right now, as the Freemasons still have business for the night and expected no prying eyes within their ranks.",
+                "flavor_text": "Die meisten Büros sind derzeit unverschlossen, da die Freimaurer noch bis in die Nacht hinein zu tun haben und nicht mit neugierigen Blicken in ihren Reihen rechnen.",
                 "illustration": "./images/Temple Offices Edited.jpg",
                 "level": "None",
                 "shroud": "3",
-                "text": "Investigators at <name> cannot play cards during the enemy phase or mythos phase.",
-                "traits": "Masonic Temple.",
+                "text": "Ermittler in der <name> können in der Gegnerphase und der Mythosphase keine Karten spielen.",
+                "traits": "Freimaurertempel.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Among the general private meeting rooms, each of the senior lodge officers have their private offices on the first floor.",
+                "flavor_text": "Neben den allgemeinen privaten Besprechungsräumen verfügt jeder der leitenden Amtsträger der Loge über ein eigenes Büro im ersten Stock.",
                 "illustration": "./images/Temple Offices Edited.jpg",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "13",
@@ -4289,7 +4290,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "7c9b6133-d253-4815-8ccc-0b6228939182": {
-            "name": "The Traitorous Deputy Master",
+            "name": "Verräterischer Stellvertretender Großmeister",
             "amount": 1,
             "project_number": 106,
             "front": {
@@ -4297,7 +4298,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nHector Sutton's eyes scan around you, as if focusing on something that did not exist in this reality.  He cracks his cane on a nearby pillar and the world seems to fold together at that point, shortening space.  Your brain rejects what it sees, but the man is ready to slow you down personally.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Hector Sutton and this card from the game.",
+                "text": "::: blockquote\nHector Suttons Blick schweift um dich herum, als würde er sich auf etwas konzentrieren, das in dieser Realität gar nicht existiert. Er schlägt mit seinem Stock gegen eine nahegelegene Säule, und in diesem Moment scheint sich die Welt zusammenzufalten, sodass der Raum kleiner wird. Dein Verstand weigert sich, das Gesehene zu akzeptieren, doch der Mann ist bereit, dich persönlich aufzuhalten.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Hector Sutton und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -4305,42 +4306,42 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "The deputy grand master is a man of action and ambition, but also an intellectual.  These qualities could make him a very dangerous potential foe.",
+                "cost": "---",
+                "flavor_text": "Der stellvertretende Großmeister ist ein Mann der Tat und voller Ehrgeiz, aber auch ein Intellektueller. Diese Eigenschaften könnten ihn zu einem sehr gefährlichen potenziellen Gegner machen.",
                 "illustration": "./images/Architect - Mary Harcourt.png",
                 "illustration_pan_x": -152,
                 "illustration_pan_y": 97,
                 "illustration_scale": 1.4,
                 "illustrator": "Illus. Mary Harcourt",
                 "level": "None",
-                "subtitle": "Deputy Grand Master",
-                "text": "The maximum hand size of investigators at Hector Sutton's location is reduced by 2.",
+                "subtitle": "Stellvertretender Großmeister",
+                "text": "Das Handkartenlimit jedes Ermittlers am Ort von Hector Sutton wird um 2 gesenkt.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freimaurer.",
                 "type": "asset"
             },
             "encounter_number": "43",
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "7cc3f74e-8555-45b1-81c4-559cd641c330": {
-            "name": "Next in Line",
+            "name": "Auf zum nächsten Ziel",
             "amount": 1,
             "project_number": 80,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "One traitor has surfaced, but how many more remain?",
+                "flavor_text": "Ein Verräter ist aufgeflogen, aber wie viele gibt es noch?",
                 "illustration": "./images/Freemason - Gabriel Carvalho.jpg",
                 "illustration_pan_x": 700.0,
                 "illustrator": "Illus. Gabriel Carvalho",
                 "index": "3a",
                 "level": "None",
-                "text": "<free> Spend 3<investigator> clues as a group: Draw the top card of the Traitor Deck and put it into play at the location of the story asset with the same name.  Flip that story asset and resolve the text on the other side.\n<obj> If a <t>Traitor</t>enemy leaves play, you must immediately advance.",
+                "text": "<free> Gib als Gruppe 3<investigator> Hinweise aus: Ziehe die oberste Karte des Verräterdecks und bringe sie am Ort der gleichnamigen Storyvorteilskarte ins Spiel. Drehe die Storyvorteilskarte um und handle den Text auf der Rückseite ab.\n<obj> Falls ein <t>Verräter</t>-Gegner das Spiel verlässt, musst du sofort vorrücken.",
                 "type": "act"
             },
             "back": {
-                "name": "Second Strike",
+                "name": "Zweiter Streich",
                 "index": "3b",
-                "text": "<b>If the act advanced because a <t>Traitor</t>enemy was defeated:</b>\n::: blockquote\nThe second traitor falls back with a gurgle, twitching and attempting to summon his strength for one final struggle, but failing.  The infiltrators continue to stalk the halls in the silence after his death, which means there is yet another commander to quash.\n:::\nIn your Campaign Log under \"Cultists Killed,\" record the name of the enemy that was defeated.  Remove the corresponding story card from the game.\n<b>Otherwise:</b>\n::: blockquote\nYou can't pin the second traitor down in time before he disappears in what can only be described as a crack in space.  The cultist followers still rally inside the temple, which can only mean that there is another rat to sniff out.\n:::\nIn your Campaign Log under \"Cultists Alive,\" record the name of the enemy that left play.",
+                "text": "<b>Falls die Szene vorgerückt ist, weil ein <t>Verräter</t>-Gegner besiegt wurde:</b>\n::: blockquote\nDer zweite Verräter sinkt mit einem Gurgeln zu Boden, zuckt noch einmal zusammen und versucht, seine Kräfte für einen letzten Kampf zu sammeln, scheitert jedoch. Die Eindringlinge schleichen in der Stille nach seinem Tod weiter durch die Gänge – was bedeutet, dass noch ein weiterer Kommandant ausgeschaltet werden muss.\n:::\nNotiere im Kampagnenlogbuch unter \"Getötete Kultisten\" den Namen des Gegners der besiegt wurde. Entferne die entsprechende Storyvorteilskarte aus dem Spiel.\n<b>Ansonsten:</b>\n::: blockquote\nDu schaffst es nicht, den zweiten Verräter rechtzeitig zu fassen, bevor er in etwas verschwindet, das man nur als Riss im Raum bezeichnen kann. Die Anhänger des Kultes versammeln sich weiterhin im Tempel, was nur bedeuten kann, dass es noch eine weitere Ratte aufzuspüren gilt.\n:::\nNotiere im Kampagnenlogbuch unter \"Lebende Kultisten\" den Namen des Gegners der das Spiel verlassen hat.",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -4709,7 +4710,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "8b438722-b23e-4d89-88af-594b3a3c7401": {
-            "name": "Masonic Library & Museum",
+            "name": "Freimaurer-Bibliothek & -Museum",
             "amount": 1,
             "project_number": 87,
             "front": {
@@ -4720,25 +4721,25 @@
                     "heart",
                     "circle"
                 ],
-                "flavor_text": "The display cases house statues and objets d'art, but several that could hold larger stones are conspicuously empty.",
+                "flavor_text": "In den Vitrinen sind Statuen und Kunstgegenstände ausgestellt, doch einige, in denen größere Steine Platz hätten, sind auffallend leer.",
                 "illustration": "./images/Masonic Library and Museum Edited.jpg",
                 "illustration_pan_x": -1380.0,
                 "illustration_pan_y": -632,
                 "illustration_scale": 2,
                 "level": "None",
                 "shroud": "X",
-                "text": "<name>'s shroud is equal to X, where X is the cost of the topmost card of your discard pile.  If the topmost card of your discard pile has no cost or 0 cost, X is equal to 3 instead.",
-                "traits": "Masonic Temple.",
+                "text": "Der Schleierwert von <name> entspricht den Kosten der obersten Karte deines Ablagestapels entspricht. Falls die oberste Karte deines Ablagestapels keine Kosten oder 0 Kosten hat, entspricht der Schleierwert 3.",
+                "traits": "Freimaurertempel.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "On the east end of the building, the brotherhood holds a library and museum for historical and archaeological treasures.  Some of these could be key to your investigation.",
+                "flavor_text": "Am östlichen Ende des Gebäudes unterhält die Bruderschaft eine Bibliothek und ein Museum für historische und archäologische Schätze. Einige davon könnten für deine Ermittlungen von entscheidender Bedeutung sein.",
                 "illustration": "./images/Masonic Library and Museum Edited.jpg",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "14",
@@ -4769,7 +4770,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "8d750c10-93fa-4212-828e-a88fc3222334": {
-            "name": "Marked (Possible Threat)",
+            "name": "Markiert (Mögliche Bedrohung)",
             "amount": 2,
             "project_number": 101,
             "front": {
@@ -4778,8 +4779,8 @@
                 "illustration_scale": 2.414,
                 "illustrator": "Illus. Hoon",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> When you enter a <t>Cultist</t>enemy's location, or vice versa: Reveal <name> and place 1 doom on that enemy.\n<action>: Discard <name>.",
-                "traits": "Scheme.  Terror.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald du dich an den Ort von einem <t>Kultist</t>-Gegner bewegt hast oder umgekehrt: Enthülle <name> und platziere 1 Verderben auf diesem Gegner.\n<action>: Lege <name> ab.",
+                "traits": "Komplott. Schrecken.",
                 "type": "treachery"
             },
             "back": {
@@ -4881,18 +4882,18 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "927fc951-1568-4122-ad5a-7e8e0c55d54b": {
-            "name": "Insular Suspects",
+            "name": "Solitäre Verdächtige",
             "amount": 3,
             "project_number": 99,
             "front": {
-                "flavor_text": "The lodge officers do not appreciate your presence,\nnor your prying into their secrets.",
+                "flavor_text": "Die Amtsträger der Loge schätzen weder deine Anwesenheit noch dein Herumschnüffeln in ihren Geheimnissen.",
                 "illustration": "./images/Masonic 1.jpg",
                 "illustration_pan_x": 140,
                 "illustration_pan_y": -120,
                 "illustration_scale": 0.9173,
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.\nAs an additional cost to investigate, play a card that discovers clues, or activate an ability or effect that discovers clues, spend 1 resource.\n<action> If there is a <t>Freemason</t>story asset at your location: <b>Parley</b>.  Test <willpower> or <intellect> (3).  If you succeed, discard <name>.",
-                "traits": "Mystery.  Terror.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel.\nAls zusätzliche Kosten, um  zu ermitteln, eine Karte zu spielen, eine Fähigkeit oder einen Effekt zu aktivieren der Hinweise entdeckt, gib 1 Ressource aus.\n<action> Falls sich eine <t>Freimaurer</t>-Storyvorteilskarte an deinem Ort befindet: <b>Verhandlung</b>. Führe eine <willpower>- oder <intellect>-Probe (3) durch. Falls die Probe gelingt, lege <name> ab.",
+                "traits": "Mysterium. Schrecken.",
                 "type": "treachery"
             },
             "back": {
@@ -5021,25 +5022,25 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "94a39f24-094f-416a-9a76-4f6a4d3f05f4": {
-            "name": "Schism in Secret",
+            "name": "Spaltung im Geheimen",
             "amount": 1,
             "project_number": 76,
             "front": {
                 "doom": "5",
-                "flavor_text": "Even though a war is commencing in the very halls of the grand lodge, the Freemasons are still uncooperative and suspicious of you.  Is it because of their adherence to tradition, or are they attempting to hide their own betrayals?",
+                "flavor_text": "Obwohl gerade in den Hallen der Großloge ein Krieg ausbricht, verhalten sich die Freimaurer dir gegenüber nach wie vor unkooperativ und misstrauisch. Liegt das an ihrer Traditionsverbundenheit, oder versuchen sie, ihren eigenen Verrat zu verbergen?",
                 "illustration": "./images/Cthulhu - Jakub Jagoda.jpg",
                 "illustration_pan_x": -1215.0,
                 "illustration_pan_y": -11.0,
                 "illustrator": "Illus. Jakub Jagoda",
                 "index": "2a",
                 "level": "None",
-                "text": "<for> When a <t>Traitor</t>enemy would leave play without being defeated: Move all doom on that enemy to the current agenda.",
+                "text": "<for> Sobald ein <t>Verräter</t>-Gegner das Spiel verlässt ohne besieht zu werden: Bewege sämtliches Verderben auf dem Gegner auf die aktuelle Agenda.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Profane Prayers",
+                "name": "Profane Gebete",
                 "index": "2b",
-                "text": "<b>If there are 2 or more cards in the Traitor Deck:</b>\n::: blockquote\nWhispers part the still air of the temple.  They are not uttered in any language devised by human minds, and send goose-bumps over your skin at the very sound of their syllables.  Now you begin to see the deeper source of this madness.\n:::\nMove this card next to the agenda deck.  While it is next to the agenda deck, it gains \"<for> When an investigator would discard any number of cards from his or her hand: That investigator discards 1 additional card.\"\n<b>Otherwise: </b>\n::: blockquote\nWith more of the officers unmasked as infiltrators, you have inspired hesitation in the enemy.  Whatever immortal force they serve, they are still mortal servants, and their dark work cannot be completed if you dispatch them all here and now.\n:::",
+                "text": "<b>Falls sich 2 oder mehr Karten im Verräterdeck befinden:</b>\n::: blockquote\nEin Flüstern durchbricht die stille Luft des Tempels. Es wird in keiner Sprache gesprochen, die von Menschen erfunden wurde, und schon beim bloßen Klang der Silben läuft dir ein Schauer über den Rücken. Du beginnst langsam, die tiefere Ursache dieses Wahnsinns zu erkennen.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel. Solange sie neben dem Agendadeck liegt, erhält es \"<for> Sobald ein Ermittler eine beliebige Anzahl Karten von seinem Deck ablegen würde: Der Ermittler legt eine zusätzliche Karte ab.\"\n<b>Ansonsten: </b>\n::: blockquote\nDa immer mehr Offiziere als Eindringlinge entlarvt wurden, hast du beim Feind Zweifel gesät. Welcher unsterblichen Macht sie auch dienen mögen – sie sind dennoch sterbliche Diener, und ihr finsteres Werk kann nicht vollendet werden, wenn du sie alle hier und jetzt aus dem Weg räumst.\n:::",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -5372,7 +5373,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "9d44927c-6aab-4897-a3b5-8b2e65445cc1": {
-            "name": "Wolves Among Sheep",
+            "name": "Wolf unter Schafen",
             "amount": 3,
             "project_number": 103,
             "front": {
@@ -5381,8 +5382,8 @@
                 "illustration_scale": 1,
                 "illustrator": "Illus. Unknown",
                 "level": "None",
-                "text": "<rev> Test <willpower> (3).  This test gets +1 difficulty for each <t>Traitor</t>enemy in play.  If there is a <t>Traitor</t>enemy at your location, treat each <cultist> and <elder_thing> token revealed during this test as <auto_fail> instead.  If you fail, take 1 horror.  If you fail by 2 or more, place 1 doom on the furthest enemy from your location.",
-                "traits": "Scheme.  Tactic.",
+                "text": "<rev> Führe eine <willpower>-Probe (3) durch. Erhöhe die Schwierigkeit für diese Fertigkeitsprobe um 1 für jeden <t>Verräter</t>-Gegner im Spiel. Falls sich ein <t>Verräter</t>-Gegner an deinem Ort befindet, behandle jeden <cultist>- und <elder_thing>-Marker, der während dieser Probe enthüllt wird stattdessen als <auto_fail>-Marker.  Falls die Probe misslingt, nimm 1 Horror. Falls die Probe um 2 oder mehr misslingt, platziere 1 Verderben auf dem am weitesten von dir entfernten Gegner.",
+                "traits": "Komplott. Taktik.",
                 "type": "treachery"
             },
             "back": {
@@ -5420,7 +5421,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "a0580208-d170-4a5f-af92-7e332feff6e7": {
-            "name": "Corinthian Hall",
+            "name": "Korinthische Halle",
             "amount": 1,
             "project_number": 90,
             "front": {
@@ -5430,25 +5431,25 @@
                     "t",
                     "square"
                 ],
-                "flavor_text": "As Greece is often cited as the birthplace of many branches of mathematics and sciences, it is a small wonder why the Freemasons would emulate its archaic style.",
+                "flavor_text": "Da Griechenland oft als Wiege vieler Zweige der Mathematik und der Naturwissenschaften bezeichnet wird, ist es kaum verwunderlich, dass die Freimaurer seinen archaischen Stil nachahmen.",
                 "illustration": "./images/Corinthian Hall Edited.jpg",
                 "illustration_pan_x": -198.0,
                 "illustration_pan_y": 23.0,
                 "illustration_scale": 1.37,
                 "level": "None",
                 "shroud": "5",
-                "text": "While you are investigating <name>, for the purposes of counting icons committed to this skill test, <combat> icons count as matching icons, and <intellect> icons count as 2 matching icons.",
-                "traits": "Masonic Temple.",
+                "text": "Solange du am Ort von <name>  ermittelst, gelten <combat>-Symbole für das Zählen der Fertigkeitssymbole, die zu dieser Probe beigetragen werden, als übereinstimmende Symbole, sowie <intellect>-Symbole als 2 übereinstimmende Symbole.",
+                "traits": "Freimaurertempel.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The Corinthian Hall is the masons' attempt to bring the classical grandeur of Greece to Pennsylvania.",
+                "flavor_text": "Die Korinthische Halle ist der Versuch der Freimaurer, die klassische Pracht Griechenlands nach Pennsylvania zu bringen.",
                 "illustration": "./images/Corinthian Hall Edited.jpg",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "17",
@@ -5642,12 +5643,12 @@
                 "illustration_pan_y": 1038,
                 "illustration_scale": 1.6,
                 "level": "None",
-                "subtitle": "Profane Theorist",
-                "text": "Hunter.  Aloof.\n<name>'s location and each connecting location gain \"<b>Non-Euclidean</b> – Look at the top card of your deck.  If it is not a weakness, remove it from the game.\"",
+                "subtitle": "Profaner Theoretiker",
+                "text": "Jäger. Zurückhaltend.\nDer Ort von <name> und jeder benachbarte Ort erhält \"<b>Nicht-Euklidisch</b> – Sieh dir die oberste Karte deines Decks an. Falls es keine Schwäche ist, entferne die Karte aus dem Spiel.\"",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -5769,25 +5770,25 @@
             "encounter_set": "0a678702-d627-4897-acb9-566b01a3c4f4"
         },
         "a9ebca7c-67cd-427a-883d-63ddbb6e11a2": {
-            "name": "Rapid Erosion",
+            "name": "Rasante Erosion",
             "amount": 1,
             "project_number": 77,
             "front": {
                 "doom": "5",
-                "flavor_text": "While many of the infiltrators attack you outright, the important members are finishing their preparations to evade you.  If you don't finish unmasking these traitors soon, they will escape and leave little for you to trace them.",
+                "flavor_text": "Während viele der Eindringlinge dich direkt angreifen, treffen die wichtigen Mitglieder gerade ihre letzten Vorbereitungen, um dir zu entkommen. Wenn du diese Verräter nicht bald entlarvst, werden sie fliehen und dir kaum Anhaltspunkte hinterlassen, um sie aufzuspüren.",
                 "illustration": "./images/Cthulhu - Jakub Jagoda.jpg",
                 "illustration_pan_x": -1215.0,
                 "illustration_pan_y": -11.0,
                 "illustrator": "Illus. Jakub Jagoda",
                 "index": "3a",
                 "level": "None",
-                "text": "<for> When a <t>Traitor</t>enemy would leave play without being defeated: Move all doom on that enemy to the current agenda.",
+                "text": "<for> Sobald ein <t>Verräter</t>-Gegner das Spiel verlässt ohne besieht zu werden: Bewege sämtliches Verderben auf dem Gegner auf die aktuelle Agenda.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Back into Obscurity",
+                "name": "Zurück in die Dunkelheit",
                 "index": "3b",
-                "text": "::: blockquote\nAnother force wracks your brain, like an echo of the first ripple but much stronger, and you feel your psyche being stretched and sheared.  You endure the pain for minutes on end until finally you collapse, utterly bewildered.  This must have been the final effort from the traitors to incapacitate you and give themselves a further advantage.  Unfortunately, it worked.\n:::\nEach investigator who has not resigned is defeated and suffers a mental trauma.",
+                "text": "::: blockquote\nEine weitere Kraft zerrt an deinem Verstand, wie ein Echo der ersten Welle, nur viel stärker, und du spürst, wie deine Psyche gedehnt und zerrissen wird. Du erträgst den Schmerz minutenlang, bis du schließlich völlig verwirrt zusammenbrichst. Das muss der letzte Versuch der Verräter gewesen sein, dich handlungsunfähig zu machen und sich selbst einen weiteren Vorteil zu verschaffen. Leider hat es funktioniert.\n:::\n Jeder Ermittler, der noch nicht aufgegben hat wird besiget und erleidet 1 seelisches Trauma.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -6072,7 +6073,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "b538fd5e-c419-412c-96aa-ef9bc03e751a": {
-            "name": "The Traitorous Master",
+            "name": "Verräterrischer Großmeister",
             "amount": 1,
             "project_number": 109,
             "front": {
@@ -6080,7 +6081,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nUlysses Hill stands proudly as cult agitators around the building all call to him to lead them in prayer.  The man obliges at once, shutting his eyes and mouthing foul words which you know in your heart to be profane.  This fanaticism fuels your enemies and drives them to horrors you can only guess at.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Ulysses Hill and this card from the game.",
+                "text": "::: blockquote\nUlysses Hill steht stolz da, während seine Anhänger rund um das Gebäude ihn auffordern, sie im Gebet anzuführen. Der Mann kommt dieser Bitte sofort nach, schließt die Augen und formt mit den Lippen obszöne Worte, von denen du im Innersten weißt, dass sie gotteslästerlich sind. Dieser Fanatismus beflügelt deine Feinde und treibt sie zu Gräueltaten, die du dir nur erahnen kannst.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Ulysses Hill und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -6088,18 +6089,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "The grand master is the center of attention in all lodge matters, whether ceremonial, clerical, or otherwise.\nGravitas like this could be an obstacle if he is a traitor.",
+                "cost": "---",
+                "flavor_text": "Der Großmeister steht bei allen Angelegenheiten der Loge im Mittelpunkt, seien sie zeremonieller, administrativer oder sonstiger Art. Eine solche Ausstrahlung könnte sich als Hindernis erweisen, sollte er ein Verräter sein.",
                 "illustration": "./images/Architect - Andrew W Mellon.jpg",
                 "illustration_pan_x": 112,
                 "illustration_pan_y": 36,
                 "illustration_scale": 3.0403,
                 "illustrator": "Illus. Andrew W. Mellon",
                 "level": "None",
-                "subtitle": "Grand Master",
-                "text": "<for> When Ulysses Hill's location is revealed: Place an additional 1<investigator> clues on that location from the token bank.",
+                "subtitle": "Großmeister",
+                "text": "<for> Sobald der Ort von Ulysses Hill enthüllt wird: Platziere 1<investigator> zusätzliche Hinweise aus dem Markervorrat auf den Ort.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freemason.",
                 "type": "asset"
             },
             "encounter_number": "46",
@@ -6339,7 +6340,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "bf590f81-dee1-4392-bbca-f9b30c501100": {
-            "name": "The Traitorous Junior Warden",
+            "name": "Verräterrischer Zweiter Großaufseher",
             "amount": 1,
             "project_number": 108,
             "front": {
@@ -6347,7 +6348,7 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nRodney Duvall's posture loosens, but his sharp eyes stay fixed upon you, a glint of malice beginning to rise behind them.  His slight smile remains, but he says nothing as he takes a handgun from his coat pocket.  He is ready -- eager even -- to end this deception and resume his duty of wholesale murder.\n:::\nMove this card next to the agenda deck.\n<for> At the end of the round, place 1 resource on this card from the token bank.\nIf there are 2 resources on this card, remove Rodney Duvall and this card from the game.",
+                "text": "::: blockquote\nRodney Duvalls Haltung lockert sich, doch sein scharfer Blick bleibt auf dich gerichtet, und hinter seinen Augen beginnt sich ein boshafter Schimmer abzuzeichnen. Sein leichtes Lächeln bleibt, doch er sagt nichts, während er eine Pistole aus seiner Manteltasche zieht. Er ist bereit – ja, sogar begierig darauf –, dieser Täuschung ein Ende zu setzen und seine Pflicht des Massenmords wieder aufzunehmen.\n:::\nBringe diese Karte neben dem Agendadeck ins Spiel.\n<for> Platziere am Ende der Runde 1 Ressource aus dem Markervorrat auf dieser Karte.\nFalls sich 2 Ressourcen auf dieser Karte befinden, entferne Rodney Duvall und diese Karte aus dem Spiel.",
                 "type": "story"
             },
             "back": {
@@ -6355,18 +6356,18 @@
                 "classes": [
                     "neutral"
                 ],
-                "cost": "-",
-                "flavor_text": "The junior grand warden is quietly observant, but has a talent for spotting you among the crowds.  Such scrutiny could be a major obstacle if he is indeed against you.",
+                "cost": "---",
+                "flavor_text": "Der stellvertretende Wärter ist ein stiller Beobachter, hat aber ein Gespür dafür, dich in der Menge ausfindig zu machen. Eine solche Beobachtungsgabe könnte ein großes Hindernis darstellen, sollte er tatsächlich gegen dich sein.",
                 "illustration": "./images/Architect - George Henry.jpg",
                 "illustration_pan_x": -97,
                 "illustration_pan_y": 136,
                 "illustration_scale": 2.2,
                 "illustrator": "Illus. George Henry",
                 "level": "None",
-                "subtitle": "Junior Grand Warden",
-                "text": "Investigators cannot move from Rodney Duvall's location on the same turn that they entered it.",
+                "subtitle": "Zweiter Großaufseher",
+                "text": "Die Ermittler können den Ort von Rodney Duvall , nicht in derselben Runde verlassen, in der sie sich an ihn bewegt haben.",
                 "title": "<unique><name>",
-                "traits": "Bystander.  Freemason.",
+                "traits": "Unbeteiligter. Freimaurer.",
                 "type": "asset"
             },
             "encounter_number": "45",
@@ -6563,12 +6564,12 @@
                 "illustration_scale": 2.4,
                 "illustrator": "Illus. William Dargie",
                 "level": "None",
-                "subtitle": "Keeper of Relics",
-                "text": "Hunter.  Aloof.\nEach other non-weakness enemy at <name>'s location and each connecting location gets +1 fight and deals +1 damage.",
+                "subtitle": "Hüter der Reliquien",
+                "text": "Jäger. Zurückhaltend.\nJeder andere Nicht-Schwäche-Gegner am Ort von <name> und an benachbarten Orten  bekommt +1 Kampf und fügt +1 Schaden zu.",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -6690,12 +6691,12 @@
                 "illustration_scale": 3.6,
                 "illustrator": "Illus. Andrew W. Mellon",
                 "level": "None",
-                "subtitle": "Fanatical Mastermind",
-                "text": "Aloof.\n<for> When any amount of doom is placed on another enemy in play: Either place 1 doom on <name> or he readies and attacks each investigator at his location (choose one).",
+                "subtitle": "Fanatischer Drahtzieher",
+                "text": "Zurückhaltend.\n<for> Sobald eine beliebige Menge Verderben auf einem Gegner im Spiel platziert wird: Platziere entweder 1 Verderben auf <name> oder er wird spielbereit gemacht und greift jeden Ermittler an seinem Ort an (wähle eins).",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -6838,12 +6839,12 @@
                 "illustration_scale": 1.52,
                 "illustrator": "Illus. Hubert Von Herkomer",
                 "level": "None",
-                "subtitle": "Sigil Sorcerer",
-                "text": "Hunter.  Alert.\n<for> After you succeed at attacking <name> by 1 or more: Seal all tokens revealed during that attack on <name> instead of returning them to the chaos bag.\n<action>: Test <intellect> (3).  If you succeed, release all tokens sealed on <name>.  This action does not provoke attacks of opportunity.",
+                "subtitle": "Siegelzauberer",
+                "text": "Jäger. Alarmiert.\n<for> Nachdem du <name> erfolgreich um 1 oder mehr angegriffen hast: Versiegle alle Marker, die während dem Angriff enthüllt wurden auf <name> anstatt sie in den Chaosbeutel zurückzulegen.\n<action>: Führe eine <intellect>-Probe (3) durch. Falls die Probe gelingt, setze alle auf <name>  versiegelten Marker frei. Diese Aktion provoziert keine Gelegenheitsangriffe.\n",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -6852,7 +6853,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "cca8583a-5370-4617-b4f9-26818c784643": {
-            "name": "Grand Staircase",
+            "name": "Große Treppe",
             "amount": 1,
             "project_number": 88,
             "front": {
@@ -6863,25 +6864,25 @@
                     "triangle",
                     "square"
                 ],
-                "flavor_text": "Masterfully painted portraits line the stairway in yet another display of tradition and pedigree.",
+                "flavor_text": "Meisterhaft gemalte Porträts säumen das Treppenhaus und zeugen einmal mehr von Tradition und Stammbaum.",
                 "illustration": "./images/Grand Staircase Edited.jpg",
                 "illustration_pan_y": 20.0,
                 "level": "None",
                 "shroud": "2",
-                "subtitle": "Second Floor",
-                "text": "<reaction> After you enter <name>: Move to another copy of <name>.  (Limit once per turn.)",
-                "traits": "Masonic Temple.",
+                "subtitle": "Erdgeschoss",
+                "text": "<reaction> Nachdem du die <name> betreten hast: Bewege dich zu einer anderen Kopie von <name>. (Nur ein Mal pro Zug.)",
+                "traits": "Freimaurertempel.",
                 "type": "location"
             },
             "back": {
-                "name": "Grand Staircase",
+                "name": "Große Treppe",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Every inch of the staircase lets visitors know the status and ceremony its owners hold.",
+                "flavor_text": "Jeder Zentimeter der Treppe vermittelt den Besuchern einen Eindruck vom Status und der Würde ihrer Besitzer.",
                 "illustration": "./images/Grand Staircase Edited.jpg",
-                "subtitle": "Second Floor",
-                "text": "If it is act 1, investigators cannot enter <name>.",
-                "traits": "Masonic Temple.",
+                "subtitle": "Erdgeschoss",
+                "text": "Falls Szene 1 aktuell ist, können Ermittler <name> nicht betreten.",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "15",
@@ -7159,7 +7160,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "d456ba45-a0d8-4211-ab73-f769c8d88f03": {
-            "name": "Marked (Priority Threat)",
+            "name": "Markiert (Kritische Bedrohung)",
             "amount": 2,
             "project_number": 102,
             "front": {
@@ -7168,8 +7169,8 @@
                 "illustration_scale": 2.414,
                 "illustrator": "Illus. Hoon",
                 "level": "None",
-                "text": "Peril.  Hidden.\n<rev> Secretly add this card to your hand.\n<for> When you enter a <t>Cultist</t>enemy's location, or vice versa: Reveal <name> and place 1 doom on that enemy.\n<action> <action> <action>: Discard <name>.",
-                "traits": "Scheme.  Terror.",
+                "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald du dich an den Ort von einem <t>Kultist</t>-Gegner bewegt hast oder umgekehrt: Enthülle <name> und platziere 1 Verderben auf diesem Gegner.\n<action> <action> <action>: Lege <name> ab.",
+                "traits": "Komplott. Schrecken.",
                 "type": "treachery"
             },
             "back": {
@@ -7308,7 +7309,7 @@
             "encounter_set": "c06a4536-a5ea-48b8-b816-9f7d935bb7cc"
         },
         "d86f9ed9-cb9f-4a33-b9f7-2d0147d57095": {
-            "name": "Grand Staircase",
+            "name": "Große Treppe",
             "amount": 1,
             "project_number": 83,
             "front": {
@@ -7320,24 +7321,24 @@
                     "quote",
                     "heart"
                 ],
-                "flavor_text": "The foyer gives all appearances of a quiet and stately institution, but it doesn't dispel the air of unease at all.",
+                "flavor_text": "Das Foyer vermittelt den Eindruck einer ruhigen und stattlichen Einrichtung, doch das Unbehagen lässt sich dadurch keineswegs vertreiben.",
                 "illustration": "./images/Grand Staircase Edited.jpg",
                 "illustration_pan_y": -900.0,
                 "level": "None",
                 "shroud": "2",
-                "subtitle": "First Floor",
-                "text": "<reaction> After you enter <name>: Move to another copy of <name>.  (Limit once per turn.)",
-                "traits": "Masonic Temple.",
+                "subtitle": "Erdgeschoss",
+                "text": "<reaction> Nachdem du die <name> betreten hast: Bewege dich zu einer anderen Kopie von <name>. (Nur ein Mal pro Zug.)",
+                "traits": "Freimaurertempel.",
                 "type": "location"
             },
             "back": {
-                "name": "Grand Staircase",
+                "name": "Große Treppe",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The entrance to the temple takes the first opportunity to show off the architecture with an ornate staircase curling up both sides of an open foyer.",
+                "flavor_text": "Schon am Eingang des Tempels wird die Architektur eindrucksvoll zur Geltung gebracht: Eine kunstvoll verzierte Treppe windet sich an beiden Seiten eines offenen Foyers empor.",
                 "illustration": "./images/Grand Staircase Edited.jpg",
-                "subtitle": "First Floor",
-                "traits": "Masonic Temple.",
+                "subtitle": "Erdgeschoss",
+                "traits": "Freimaurertempel.",
                 "type": "location_back"
             },
             "encounter_number": "10",
@@ -7498,12 +7499,12 @@
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Charles Tharp",
                 "level": "None",
-                "subtitle": "Cunning Coordinator",
-                "text": "Aloof.\nEach investigator gets -2 skill value during revelation effects and <action> abilities on encounter cards.",
+                "subtitle": "Listiger Koordinator",
+                "text": "Zurückhaltend.\nJeder Ermittler erhält --2 auf seinen Fertigkeitswert während Enthüllungseffekten und <action>-Fähigkeiten auf Begegnungskarten.",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -8233,12 +8234,12 @@
                 "illustration_scale": 2.2,
                 "illustrator": "Illus. George Henry",
                 "level": "None",
-                "subtitle": "Expert Assassin",
-                "text": "Hunter.  Retaliate.\n<for> After <name> attacks (even if that attack was canceled): <name> disengages and moves to a connecting location (empty if possible).",
+                "subtitle": "Meisterassassine",
+                "text": "Jäger. Zurückschlagen.\n<for> Nachdem <name> angegriffen hat (selbst wenn jener Angriff aufgehoben worden ist): <name> löst sich und bewegt sich an einen benachbarten Ort (leer, falls möglich).",
                 "title": "<unique><name>",
-                "traits": "Humanoid.  Conspirator.  Cultist.  Traitor.  Elite.",
+                "traits": "Humanoid. Verschwörer. Kultist. Verräter. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1.\n"
+                "victory": "Sieg 1.\n"
             },
             "back": {
                 "type": "encounter"
@@ -8271,7 +8272,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "f36eeb47-222d-496f-b222-fc32bace778b": {
-            "name": "Sleeper Agent",
+            "name": "Schläferagent",
             "amount": 2,
             "project_number": 97,
             "front": {
@@ -8286,8 +8287,8 @@
                 "illustration_scale": 1.6,
                 "illustrator": "Illus. Raúl Arbeloa-Santos",
                 "level": "None",
-                "text": "<spawn> Any connecting location (empty if possible).\nHunter.\n<for> After <name> enters a location: Each investigator at that location chooses and discards a card from his or her hand.",
-                "traits": "Humanoid.  Conspirator.  Cultist.",
+                "text": "<spawn> Beliebiger verbundener Ort (leer, falls möglich).\nHunter.\n<for> Nachdem <name> einen Ort betritt: Jeder Ermittler an diesem Ort wählt eine Karte von seiner Hand und legt sie ab.",
+                "traits": "Humanoid. Verschwörer. Kultist.",
                 "type": "enemy"
             },
             "back": {
@@ -8732,7 +8733,7 @@
             "order": 19
         },
         "2678a435-33eb-4254-9910-5f8baeaca2ff": {
-            "name": "Cult of Cthulhu",
+            "name": "Cthulhus Kult",
             "icon": "./images/Cult of Cthulhu.png",
             "card_amount": 2,
             "order": 13
@@ -8798,13 +8799,13 @@
             "order": 15
         },
         "b1e36002-76a8-4bfb-803d-ba6af90dfc7e": {
-            "name": "Private Lives",
+            "name": "Privatleben",
             "icon": "./images/Private Lives.png",
             "card_amount": 20,
             "order": 3
         },
         "c06a4536-a5ea-48b8-b816-9f7d935bb7cc": {
-            "name": "Architects of Chaos",
+            "name": "Architekten des Chaos",
             "icon": "./images/Architects of Chaos.png",
             "card_amount": 3,
             "order": 10
@@ -8832,7 +8833,7 @@
             "order": 6
         },
         "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f": {
-            "name": "Crumbling Masonry",
+            "name": "Bröckelndes Maurerwerk",
             "icon": "./images/Crumbling Masonry.png",
             "card_amount": 37,
             "order": 4
