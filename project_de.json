@@ -109,7 +109,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "03b942cf-cf5f-4ffb-ba1d-61504b723111": {
-            "name": "Jagged Facing",
+            "name": "Gezackte Wände",
             "amount": 1,
             "project_number": 219,
             "front": {
@@ -125,30 +125,30 @@
                 "illustrator": "Illus. Alex van der Linde",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- If you move from this location as the last action of your turn, take 1 horror.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Non-Euclidean</b> -- Falls du dich von diesem Ort mit deiner letzten Aktion weg bewegst, nimm 1 Horror.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "20",
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "03bcc95c-33db-4ed2-9991-df35fb90d83a": {
-            "name": "Pyroclastischer Strom",
+            "name": "Pyroklastischer Strom",
             "amount": 1,
             "project_number": 200,
             "front": {
@@ -308,7 +308,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "0624f722-e22f-46f0-a153-a604d5ef5f16": {
-            "name": "Converging Plates",
+            "name": "Konvergierende Platten",
             "amount": 1,
             "project_number": 221,
             "front": {
@@ -324,23 +324,23 @@
                 "illustrator": "Illus. Catherine Jean",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Choose a non-weakness card in your hand and shuffle it back into your deck.  If there are no clues on your location, you may draw a card.\n\n",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Wähle eine Nicht-Schwäche-Karte aus deiner Hand und mische sie in dein Deck zurück. Falls sich keine Hinweise auf deinem Ort befinden, darfst du eine Karte ziehen.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "22",
@@ -468,15 +468,15 @@
             "encounter_set": "618863e3-4779-4216-9c0a-3700e74bf5d6"
         },
         "08c72e50-1fb7-413c-b21c-e66048bd6881": {
-            "name": "Rain of Cinders",
+            "name": "Ascheregen",
             "amount": 2,
             "project_number": 233,
             "front": {
                 "illustration": "./images/Volcanic - Jules Everson.jpg",
                 "illustrator": "Illus. Jules Everson",
                 "level": "None",
-                "text": "<rev> Put <name> into play in your threat area.\n<for> At the end of your turn, if you did not move during your turn: Test <agility> (4).  If you fail, take 2 damage.\n<action> As your first action: Discard <name>.  You cannot take move actions during your turn.\n\n",
-                "traits": "Hazard.  Volcanic.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\n<for> Am Ende der Runde, falls du dich während deines Zuges nicht bewegt hast: Führe eine <agility>-Probe (4) durch. Falls die Probe misslingt, nimm 2 Schaden.\n<action> Als deine erste Aktion: Lege <name> ab.  Du kannst während deines Zuges keine Bewegungsaktionen nehmen.",
+                "traits": "Gefahr. Vulkan.",
                 "type": "treachery"
             },
             "back": {
@@ -533,25 +533,25 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "0cbfc53d-be95-46f4-9e9d-ed2bd837cd4e": {
-            "name": "The Dead God Stirs",
+            "name": "Der tote Gott erwacht",
             "amount": 1,
             "project_number": 237,
             "front": {
                 "doom": "5",
-                "flavor_text": "You tread in the domain of the dead dreamer Cthulhu.  How long will it be until he awakens?  You have no recourse but to work quicker than you ever have before, and hope beyond hope.",
+                "flavor_text": "Du betrittst das Reich des toten Träumers Cthulhu. Wie lange wird es dauern, bis er erwacht? Dir bleibt nichts anderes übrig, als schneller zu arbeiten als je zuvor und über alle Maßen zu hoffen.",
                 "illustration": "./images/Cthulhu - Jonny Hex.jpg",
                 "illustration_pan_x": -191.0,
                 "illustration_pan_y": 0.0,
                 "illustrator": "Illus. Jonny Hex",
                 "index": "1a",
                 "level": "None",
-                "text": "Clues cannot be discovered from <t>R'lyeh</t> locations whose orientation does not match the orientation of your investigator mini-card.\nEach location is connected to each other location during the enemy phase.",
+                "text": "Hinweise können von <t>R'lyeh</t>-Orten nur entdeckt werden, wenn die Orientierung des Ortes mit der Orientierung der Ermittler-Mini-Karte übereinstimmt.\nJeder Ort ist während der Gegnerphase mit jedem anderen Ort verbunden.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Awoken From Death",
+                "name": "Aus dem Tod erwacht",
                 "index": "1b",
-                "text": "::: blockquote\nA grinding sound reverberates throughout the island, the deep but shrill scraping of stone against stone.  Through the inconstant landscape rises a titanic figure, the only thing clearly visible on the island from any angle.  Its arms and wings raise as its booming voice carries terror through the air with it.  The lord of R'lyeh has awoken.\n:::\nSpawn the set-aside Cthulhu next to the agenda deck.  Place each of the set-aside copies of Inescapable Reach next to the agenda deck, facedown.\nPlace 1 horror on agenda 2a.",
+                "text": "::: blockquote\nEin knirschendes Geräusch hallt über die ganze Insel, das tiefe, doch schrille Reiben von Stein an Stein. Aus der wechselhaften Landschaft erhebt sich eine titanische Gestalt, das Einzige, was auf der Insel aus jedem Blickwinkel deutlich zu erkennen ist. Ihre Arme und Flügel erheben sich, während ihre dröhnende Stimme Schrecken durch die Luft trägt. Der Herrscher von R’lyeh ist erwacht.\n:::\nDer beiseite gelegte Gegner Cthulhu erscheint neben dem Agendadeck. Platziere jede beiseite gelegte Kopie von Unausweichliche Klauen mit der Rückseite nach oben neben dem Agendadeck.\nPlatziere 1 Horror auf Agenda 2a.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -738,7 +738,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "109276d7-c2c4-415f-98d6-a69193ec0e45": {
-            "name": "Haphazard Convergence",
+            "name": "Willkürliche Konvergenz",
             "amount": 2,
             "project_number": 232,
             "front": {
@@ -748,8 +748,8 @@
                 "illustration_scale": 2.7087,
                 "illustrator": "Illus. Marc Zimmermann",
                 "level": "None",
-                "text": "<rev> Put <name> into play in your threat area.\n<for> At the end of your turn, if you did not move during your turn: Test <willpower> (4).  If you fail, take 2 horror.\n<action> As your first action: Discard <name>.  You cannot take move actions during your turn.",
-                "traits": "Hazard.  Paradox.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\n<for> Am Ende der Runde, falls du dich während deines Zuges nicht bewegt hast: Führe eine <willpower>-Probe (4) durch. Falls die Probe misslingt, nimm 2 Horror.\n<action> Als deine erste Aktion: Lege <name> ab.  Du kannst während deines Zuges keine Bewegungsaktionen nehmen.",
+                "traits": "Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -833,7 +833,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "15f49f48-25c1-449b-8076-3affc188183d": {
-            "name": "Coiling Waves",
+            "name": "Windende Wellen",
             "amount": 1,
             "project_number": 228,
             "front": {
@@ -843,8 +843,8 @@
                 "illustration_scale": 1.6,
                 "illustrator": "Illus. Wasantha Ranjan",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the act deck and add 1<investigator> clues to Sukiman's Ship.  This effect cannot be canceled or ignored.\n<name> cannot leave play except through the <free> ability printed on it.\n<for> At the end of the investigator phase, if there are any clues on Sukiman's Ship: Each investigator discards the top 3 cards of his or her deck.\n<free> Spend 1<investigator> clues as a group: Flip <name> and move it beneath Sukiman's Ship, out of play.\n\n",
-                "traits": "Voyage.  Hazard.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Szenendeck ins Spiel und füge Sukimans Schiff 1<investigator> Hinweise hinzu. Kann nicht aufgehoben oder ignoriert werden.\n<name> kann das Spiel nur durch die aufgedruckte <free>-Fähigkeit verlassen.\n<for> Falls sich am Ende der Ermittlerphase eine beliebige Anzahl Hinweise auf Sukimans Schiff befinden: Jeder Ermittler legt die obersten 3 Karten seines Decks ab.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -854,7 +854,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "16d953df-2821-4a5c-b1e8-c98e102bfd91": {
-            "name": "Displaced Reef",
+            "name": "Entwurzeltes Riff",
             "amount": 1,
             "project_number": 212,
             "front": {
@@ -867,8 +867,8 @@
                 "illustrator": "Illus. Joseph Feely",
                 "level": "None",
                 "shroud": "4",
-                "text": "<rev> Put <name> into play.\n<free> During a test you are performing at <name>, take 1 horror: Reveal an additional token.  Choose and cancel a non-<auto_fail> token.  (Limit once per test.)\n<free> Spend 1<investigator> clues as a group: Move each investigator and enemy on <name> to Sukiman's Ship.  Flip <name> and move it beneath Sukiman's Ship, out of play.",
-                "traits": "Voyage.  Paradox.",
+                "text": "<rev> Bringe <name> ins Spiel.\n<free> Während einer Fertigkeitsprobe, die du an <name>  durchführst, nimm 1 Horror: Enthülle einen zusätlichen Marker.  Wähle von den enthüllten Markern 1 Nicht-<auto_fail>-Marker und hebe ihn auf (Nur ein Mal pro Runde.)\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Bewege jeden Ermittler und jeden Gegner auf <name> zu Sukimans Schiff. Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Paradox.",
                 "type": "location"
             },
             "back": {
@@ -884,7 +884,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "1704df6e-2d4c-4d66-9431-87506b17176e": {
-            "name": "Deep Progeny",
+            "name": "Tiefen-Nachwuchs",
             "amount": 2,
             "project_number": 268,
             "front": {
@@ -899,8 +899,8 @@
                 "illustration_scale": 2.8,
                 "illustrator": "Illus. Unknown",
                 "level": "None",
-                "text": "Hunter.  Retaliate.\nInvestigators engaged with <name> get -1 to each of their skills while the orientation of their investigator mini-card does not match their location's orientation.\n<for> After <name> engages you: Rotate your investigator mini-card 90 degrees counter-clockwise.",
-                "traits": "Monster.  Deep One.",
+                "text": "Jäger. Zurückschlagen.\nErmittler, die mit <name> in einen Kampf verwickelt sind, bekommen -1 auf jede Fertigkeit, solange die Orientierung ihrer kleinen Ermittlerkarte nicht mit der Orientierung des Ortes übereinstimmt.\n<for> Nachdem dich <name> in einen Kampf verwickelt: Rotiere deine kleine Ermittlerkarte 90° gegen den Uhrzeigersinn.",
+                "traits": "Monster. Tiefes Wesen.",
                 "type": "enemy"
             },
             "back": {
@@ -962,7 +962,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "1bbb055d-9356-49c0-ae17-3333f6a1b511": {
-            "name": "Star Spawn of Cthulhu",
+            "name": "Cthulhus Sternengezücht",
             "amount": 1,
             "project_number": 229,
             "front": {
@@ -977,11 +977,11 @@
                 "illustration_scale": 2,
                 "illustrator": "Illus. Loïc Muzy",
                 "level": "None",
-                "subtitle": "One Among Millions",
-                "text": "Hunter.  Alert.\n<for> When an <elder_sign> or <tablet> token is revealed at <name>'s location: Treat that token as a <elder_thing> token instead.",
-                "traits": "Monster.  Star Spawn.  Elite.",
+                "subtitle": "Einer von Millionen",
+                "text": "Jäger. Alarmiert.\n<for> Sobald ein <elder_sign>- oder <tablet>-Marker am Ort von <name> enthüllt wird: Behandle diesen Marker stattdessen als einen <elder_thing>-Marker.",
+                "traits": "Monster. Sternengezücht. Elite.",
                 "type": "enemy",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "type": "encounter"
@@ -1120,7 +1120,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "1fb21dd8-5066-4ba5-ad73-63cf14fb71fe": {
-            "name": "Smoldering Slope",
+            "name": "Schwelender Hang",
             "amount": 1,
             "project_number": 218,
             "front": {
@@ -1135,30 +1135,30 @@
                 "illustrator": "Illus. Sarinnet Chareanluk",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Reveal the top card of your deck.  If that card is a non-weakness asset, discard it.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Enthülle die oberste Karte deines Decks. Falls es eine Nicht-Schwäche-Vorteilskarte ist, lege sie ab.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "19",
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "202f390c-a7d3-4f6e-803a-01103e168261": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 254,
             "front": {
@@ -1170,20 +1170,20 @@
                 "illustrator": "Illus. Guang Yang",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Down.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees counter-clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung unten hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -1245,7 +1245,7 @@
                 "illustrator": "Illus. Quentin Collombet",
                 "level": "None",
                 "shroud": "2",
-                "text": "<name> ist mit jedem Ort  connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Move an unengaged enemy in play to any location connected to its location.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Bewege einen nicht in einen Kampf verwickelten Gegner an einen beliebigen zu diesem Ort benachbarten Ort.",
                 "traits": "Krakatau.",
                 "type": "location",
                 "victory": "Sieg 1."
@@ -1254,13 +1254,13 @@
                 "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
                 "traits": "Krakatau.",
                 "type": "location_back"
             },
@@ -1341,7 +1341,7 @@
             "encounter_set": "410afd34-0436-4c14-86b7-da5da6eed15b"
         },
         "257a2ff9-ad2e-47c8-832f-c4a433bf137e": {
-            "name": "Inescapable Reach (Up)",
+            "name": "Unausweichliche Klauen (Oben)",
             "amount": 1,
             "project_number": 263,
             "front": {
@@ -1351,8 +1351,8 @@
                 "illustration_scale": 0.6518,
                 "illustrator": "Illus. Dan Henk",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.  This effect cannot be canceled or ignored.  <name> cannot leave play.\nCthulhu is considered to be at each location that is oriented Up.\n<reaction> At the start of the investigator phase, place 1 doom on Cthulhu: Flip each copy of Inescapable Reach facedown.  This effect can cause the current agenda to advance.",
-                "traits": "Power.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel. Kann nicht aufgehoben oder ignoriert werden.  <name> kann das Spiel nicht verlassen.\nCthulhu gilt als an allen Orten mit der Orientierung oben befindlich.\n<reaction> Platziere zu Beginn der Ermittlerphase ein Verderben auf Cthulhu: Drehe jede Kopie von Unausweichliche Klauen auf ihre Rückseite. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
+                "traits": "Macht. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -1715,7 +1715,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "34e77ca7-6b0a-4950-b7aa-f554d998224e": {
-            "name": "The Veiled Pillar",
+            "name": "Die verschleierte Säule",
             "amount": 1,
             "project_number": 260,
             "front": {
@@ -1723,19 +1723,19 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nThe distortions of reality have hidden this pillar in a labyrinth of bent space.  It will take considerable time and concentration to properly navigate through.\n:::\nChoose an investigator at this location to test <intellect> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nThe diverging paths lead you through repetitive cycles and dead ends that tax your psyche with each fault.\n:::\nEach investigator at this location discards the top three cards of their deck.  The performing investigator discards an additional two cards and draws each weakness discarded.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nThe bent realities finally converge at the base of the pillar, giving you the opportunity to find and deface the most crucial carvings.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nDie Verzerrungen der Realität haben diese Säule in einem Labyrinth aus gekrümmtem Raum verborgen. Es wird viel Zeit und Konzentration erfordern, sich darin zurechtzufinden.\n:::\nWähle einen Ermittler an diesem Ort, der eine <intellect> + <agility>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist:</b>\n::: blockquote\nDie sich trennenden Wege führen dich durch sich wiederholende Zyklen und Sackgassen, die deine Psyche mit jedem Fehler auf eine harte Probe stellen.\n:::\nJeder Ermittler an diesem Ort legt die obersten 3 Karten seines Decks ab. Der Ermittler, der die Probe durchgeführt hat, legt zwei weitere Karten ab und zieht jede so abgelegte Schwäche.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nDie verzerrten Realitäten laufen schließlich am Sockel der Säule zusammen und bieten dir die Gelegenheit, die wichtigsten Gravuren zu finden und zu beschädigen.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -1764,7 +1764,7 @@
             "encounter_set": "410afd34-0436-4c14-86b7-da5da6eed15b"
         },
         "360b7be7-d13c-4a17-b64f-16b93da69b25": {
-            "name": "Basalt Columns",
+            "name": "Basaltsäulen",
             "amount": 1,
             "project_number": 211,
             "front": {
@@ -1778,8 +1778,8 @@
                 "illustration_pan_y": -49.0,
                 "level": "None",
                 "shroud": "4",
-                "text": "<rev> Put <name> into play.\n<free> Take 1 horror: Reduce <name>'s shroud by 2 until the end of your turn.  (Limit once per turn.)\n<free> Spend 1<investigator> clues as a group: Move each investigator and enemy on <name> to Sukiman's Ship.  Flip <name> and move it beneath Sukiman's Ship, out of play.",
-                "traits": "Voyage.",
+                "text": "<rev> Bringe <name> ins Spiel.\n<free> Nimm 1 Horror: Senke den Schleierwert von <name> um 2 bis zum Ende deines Zuges. (Nur ein Mal pro Zug.)\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Bewege jeden Ermittler und jeden Gegner auf <name> zu Sukimans Schiff. Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise.",
                 "type": "location"
             },
             "back": {
@@ -1880,7 +1880,7 @@
             "encounter_set": "a455e211-9a7e-4b3c-ba6a-b8aa94eb86d8"
         },
         "378a2669-cfa0-480b-a8b7-7c6df3344be4": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 249,
             "front": {
@@ -1892,20 +1892,20 @@
                 "illustrator": "Illus. Chris Cold",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Left.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 180 degrees or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung links hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 180° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -1913,7 +1913,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "37d9c048-3e76-4790-a0f8-f2181a7f10d5": {
-            "name": "Magma Pools",
+            "name": "Magmabecken",
             "amount": 1,
             "project_number": 220,
             "front": {
@@ -1929,23 +1929,23 @@
                 "illustrator": "Illus. Kamil Gronek",
                 "level": "None",
                 "shroud": "1",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Take 1 damage or place 1 of your clues on your location.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Nimm 1 Schaden oder platziere 1 deiner Hinweise auf deinem Ort.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "21",
@@ -2115,7 +2115,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "3d69e8d6-4e82-4713-82e9-670568a7dba0": {
-            "name": "Unstable Fissure",
+            "name": "Instabile Felsspalte",
             "amount": 1,
             "project_number": 217,
             "front": {
@@ -2130,23 +2130,23 @@
                 "illustrator": "Illus. Niklāvs Romeiko",
                 "level": "None",
                 "shroud": "2",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- If the top card of the encounter discard pile is a <t>Volcanic</t>or <t>Paradox</t>card, take 2 damage.\n<free> Place 1 of your clues on your location: Discard the top card of the encounter deck.  (Limit once per round.)",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Falls die oberste Karte des Begegnungs-Ablagestapels eine <t>Vulkan</t>- oder <t>Paradox</t>-Karte ist, nimm 2 Schaden.\n<free> Platziere 1 deiner Hinweise auf deinem Ort: Lege die oberste Karte des Begegnungsdecks ab. (Nur ein Mal pro Runde.)",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "18",
@@ -2208,7 +2208,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "3ed22d81-0d03-4a76-9504-0dc0da3f372f": {
-            "name": "Inescapable Reach (Down)",
+            "name": "Unausweichliche Klauen (Unten)",
             "amount": 1,
             "project_number": 266,
             "front": {
@@ -2219,8 +2219,8 @@
                 "illustration_scale": 0.6518,
                 "illustrator": "Illus. Dan Henk",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.  This effect cannot be canceled or ignored.  <name> cannot leave play.\nCthulhu is considered to be at each location that is oriented Down.\n<reaction> At the start of the investigator phase, place 1 doom on Cthulhu: Flip each copy of Inescapable Reach facedown.  This effect can cause the current agenda to advance.",
-                "traits": "Power.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel. Kann nicht aufgehoben oder ignoriert werden.  <name> kann das Spiel nicht verlassen.\nCthulhu gilt als an allen Orten mit der Orientierung unten befindlich.\n<reaction> Platziere zu Beginn der Ermittlerphase ein Verderben auf Cthulhu: Drehe jede Kopie von Unausweichliche Klauen auf ihre Rückseite. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
+                "traits": "Macht. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -2782,7 +2782,7 @@
             "encounter_set": "c06a4536-a5ea-48b8-b816-9f7d935bb7cc"
         },
         "5120c427-7671-4832-80c4-c9dbad1ef7d5": {
-            "name": "The Guarded Pillar",
+            "name": "Die bewachte Säule",
             "amount": 1,
             "project_number": 261,
             "front": {
@@ -2790,19 +2790,19 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nSpace around this pillar is strangely normal, but it lies nestled amid jagged rock ledges and treacherous chasms.  This trek will push your body to its limit.\n:::\nChoose an investigator at this location to test <combat> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nSeveral times, your footing slips and the looming terrain crushes down on you, battering your body terribly.\n:::\nEach investigator at this location takes 1 damage.\nThe performing investigator takes 1 additional damage.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou press on through the hazardous landscape, finally making your way to the sturdy pillar.  From there, it is a thankfully simple matter of leverage to dislodge its keystone.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nDie Umgebung dieser Säule wirkt seltsam normal, doch sie liegt eingebettet zwischen zerklüfteten Felsvorsprüngen und tückischen Abgründen. Diese Wanderung wird Ihren Körper an seine Grenzen bringen.\n:::\nWähle einen Ermittler an diesem Ort, der eine <combat> + <agility>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist:</b>\n::: blockquote\nMehrmals rutschst du aus, und das über dir aufragende Gelände stürzt auf dich herab und schlägt heftig auf deinen Körper ein. Mehrmals rutschst du aus, und das über dir aufragende Gelände stürzt auf dich herab und schlägt heftig auf deinen Körper ein.\n:::\nJeder Ermittler an diesem Ort nimmt 1 Schaden. Der Ermittler, der die Probe durchgeführt hat, nimmt 1 zusätzlichen Schaden.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nDu kämpfst dich durch die gefährliche Landschaft und gelangst schließlich zu der massiven Säule. Von dort aus ist es glücklicherweise nur noch eine Frage der Hebelwirkung, um ihren Schlussstein zu lösen.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.\n",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -2862,7 +2862,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "5446658d-4e19-4d45-8ece-e47dd7953212": {
-            "name": "Inescapable Reach (Left)",
+            "name": "Unausweichliche Klauen (Links)",
             "amount": 1,
             "project_number": 264,
             "front": {
@@ -2873,8 +2873,8 @@
                 "illustration_scale": 0.6518,
                 "illustrator": "Illus. Dan Henk",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.  This effect cannot be canceled or ignored.  <name> cannot leave play.\nCthulhu is considered to be at each location that is oriented Left.\n<reaction> At the start of the investigator phase, place 1 doom on Cthulhu: Flip each copy of Inescapable Reach facedown.  This effect can cause the current agenda to advance.",
-                "traits": "Power.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel. Kann nicht aufgehoben oder ignoriert werden.  <name> kann das Spiel nicht verlassen.\nCthulhu gilt als an allen Orten mit der Orientierung links befindlich.\n<reaction> Platziere zu Beginn der Ermittlerphase ein Verderben auf Cthulhu: Drehe jede Kopie von Unausweichliche Klauen auf ihre Rückseite. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
+                "traits": "Macht. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -2919,24 +2919,24 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "54f04e63-0f25-481a-aec6-9bf27f83f9f6": {
-            "name": "The Great Dreamer's Pursuit",
+            "name": "Das Streben des großen Träumers",
             "amount": 1,
             "project_number": 238,
             "front": {
                 "doom": "3",
-                "flavor_text": "The terrible squid-dragon bears down on you, but the warped terrain of R'lyeh makes it difficult to see just where and when it will strike at you.",
+                "flavor_text": "Der schreckliche Kalmar-Drache stürmt auf dich zu, doch das verzerrte Gelände von R'lyeh macht es schwer zu erkennen, wo und wann er dich angreifen wird.",
                 "illustration": "./images/Cthulhu - Jonny Hex.jpg",
                 "illustration_pan_x": -191.0,
                 "illustrator": "Illus. Jonny Hex",
                 "index": "2a",
                 "level": "None",
-                "text": "Clues cannot be discovered from <t>R'lyeh</t> locations whose orientation does not match the orientation of your investigator mini-card.\nEach location is connected to each other location during the enemy phase.\n<for> At the end of the mythos phase: Shuffle each facedown copy of Inescapable Reach together and flip X of them faceup, where X is equal to the amount of horror on this agenda.",
+                "text": "Hinweise können von <t>R'lyeh</t>-Orten nur entdeckt werden, wenn die Orientierung des Ortes mit der Orientierung der Ermittler-Mini-Karte übereinstimmt.\nJeder Ort ist während der Gegnerphase mit jedem anderen Ort verbunden.\n<for> Am Ende der Mythosphase: Mische alle verdeckten Kopien von Unausweichliche Klauen und drehe X auf ihre Vorderseite, wobei X der Anzahl an Horror auf dieser Agenda ist.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Master of Broken Space",
+                "name": "Meister des gebrochenen Raums",
                 "index": "2b",
-                "text": "<b>If there is fewer than 3 horror on this agenda:</b>\n::: blockquote\nThe pursuit drags on, and each moment brings the creature's thundering stride and lumbering grasp closer.\n:::\nPlace 1 horror on this agenda.  Flip back to agenda 2a.\n<b>Otherwise:</b>\n::: blockquote\nAs R'lyeh's angles swallow and shift everything that touch them, the island seems to open up around Cthulhu.  It is lord here, and you are trespassers in its unearthly domain.\n:::\nAdvance to agenda 3a.",
+                "text": "<b>Falls sich weniger als 3 Horror auf dieser Agenda befinden:</b>\n::: blockquote\nDie Verfolgungsjagd zieht sich hin, und mit jedem Augenblick kommen die donnernden Schritte und die schwerfälligen Greifbewegungen der Kreatur näher.\n:::\nPlatziere 1 Horror auf dieser Agenda. Drehe diese Agenda um.\n<b>Ansonsten:</b>\n::: blockquote\nDa die Ebenen von R'lyeh alles verschlingen und verwandeln, was mit ihnen in Berührung kommt, scheint sich die Insel um Cthulhu herum zu öffnen. Er ist hier der Herrscher, und du bist ein Eindringling in seinem überirdischen Reich.\n:::\nRücke zu Agenda 3a vor.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -3232,7 +3232,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "61dfa518-5cae-451e-b5da-683d2fc94565": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 245,
             "front": {
@@ -3241,20 +3241,20 @@
                 "illustrator": "Illus. Rick Kohler",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Up.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees counter-clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung oben hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -3605,7 +3605,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "6b4af13a-fb29-4f43-9fd5-cba6e7998b6e": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 253,
             "front": {
@@ -3616,20 +3616,20 @@
                 "illustrator": "Illus. Jason Juta",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Down.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung unten hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -3701,7 +3701,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "6d554e58-1b77-4931-8d5f-bcf29f7b50a9": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 247,
             "front": {
@@ -3710,20 +3710,20 @@
                 "illustrator": "Illus. Bob Pickman",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Left.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung links hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -4233,7 +4233,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "7c3ca0d0-fc48-428b-90c7-f91ef7f21b11": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 248,
             "front": {
@@ -4245,20 +4245,20 @@
                 "illustrator": "Illus. Daniele Afferni",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Left.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees counter-clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung links hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -4509,12 +4509,12 @@
             "encounter_set": "d592c9e5-11ad-4c9a-894f-863d601813b7"
         },
         "860056e1-9a68-4eb2-86a8-e4dee37f39c9": {
-            "name": "Reverse Architectured",
+            "name": "Umgekehrte Architektur",
             "amount": 1,
             "project_number": 241,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "These pillars -- made in imitation of the unknowable -- must be toppled.  Only once they lie in broken ruin can this unnatural place return to whence it came.",
+                "flavor_text": "Diese Säulen – die in Nachahmung des Unerkennbaren errichtet wurden – müssen gestürzt werden. Erst wenn sie in Trümmern liegen, kann dieser unnatürliche Ort dorthin zurückkehren, woher er gekommen ist.",
                 "illustration": "./images/Stone - David Garcia Forés.jpg",
                 "illustration_pan_x": 867,
                 "illustration_pan_y": -402,
@@ -4522,13 +4522,13 @@
                 "illustrator": "Illus. David Garcia Forés",
                 "index": "2a",
                 "level": "None",
-                "text": "<action>: Rotate your investigator mini-card 90 degrees clockwise or counter-clockwise.  Any investigator may place 1 of their clues on their location to reduce this ability's cost by 1 action (to a <free> ability instead).\nEach <t>R'lyeh</t>location gains \"<b>Non-Euclidean</b> -- Place 1 horror on this location.\"\n<reaction> After you move to a location, if the orientation of your investigator-mini card matches that location: Take a move action. (Limit 3 times per turn.)\n<obj> When a story card enters the victory display, you must immediately advance.",
+                "text": "<action>: Rotiere die Mini-Karte deines Ermittlers um 90° im oder gegen den Uhrzeigersinn. Ein beliebiger Ermittler darf 1 seiner Hinweis auf seinem Ort platzieren, um die Kosten dieser Fähigkeit um 1 Aktion zu senken (bis zu einer <free>-Fähigkeit).\nJeder <t>R'lyeh</t>-Ort erhält \"<b>Nicht-Euklidisch</b> -- Platziere 1 Horror auf diesem Ort.\"\n<reaction> Nachdem du dich an einen Ort bewegt hast, falls die Oriertierung deiner Ermittler-Mini-Karte gleich der des Ortes ist: Nimm eine Bewegungsaktion. (Nur dreimal pro Zug.)\n<obj> Sobald eine Handlungskarrte dem Siegpunktstapel hinzugefügt wird, rücke sofort vor.",
                 "type": "act"
             },
             "back": {
-                "name": "Spatial Collapse",
+                "name": "Raumkollaps",
                 "index": "2b",
-                "text": "<b>If there are 1 or more Impossible Pillars in play:</b>\n::: blockquote\nAs the pillar crumbles and folds out of existence, space buckles and the island seems to turn on its end.  You dig your fingers into the soapy rock and pray that you're still right side up when the distortion recedes.\n:::\nFlip back to act 2a.\n<b>Otherwise:</b>\n::: blockquote\nThe final pillar cracks and dissolves into the fragmented atmosphere with a hollow echo.  Air and water rush in and around from all sides in a complete reversal of the event that brought R'lyeh to the surface.  The sky spins one direction and the ground in the opposite, but through it all you see the figure of Cthulhu reaching towards you in dark fury.\n:::\n(<resolution><b>R4</b>)\n\n\n",
+                "text": "<b>Falls sich 1 oder mehr Unmögliche Säulen im Spiel befinden:</b>\n::: blockquote\nWährend die Säule zerbröckelt und sich in Nichts auflöst, verformt sich der Raum, und die Insel scheint sich auf den Kopf zu stellen. Du krallst deine Finger in den seifigen Felsen und betest, dass du noch mit den Füßen nach unten stehst, wenn sich die Verzerrung wieder legt.\n:::\nDrehe diese Szene um.\n<b>Ansonsten:</b>\n::: blockquote\nDie letzte Säule zerbricht und löst sich mit einem hohlen Echo in der zersplitterten Atmosphäre auf. Luft und Wasser strömen von allen Seiten herein und umgeben dich – eine völlige Umkehrung des Ereignisses, das R’lyeh an die Oberfläche gebracht hatte. Der Himmel dreht sich in die eine Richtung und der Boden in die entgegengesetzte, doch inmitten all dessen siehst du die Gestalt von Cthulhu, die sich in finsterer Wut nach dir ausstreckt.\n:::\n(<resolution><b>A4</b>)",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -4674,7 +4674,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "8b056110-acae-4c5e-8269-ec8b3184c912": {
-            "name": "Steaming Cliffs",
+            "name": "Dampfende Klippen",
             "amount": 1,
             "project_number": 215,
             "front": {
@@ -4690,23 +4690,23 @@
                 "illustrator": "Illus. S Sofie S",
                 "level": "None",
                 "shroud": "4",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- The location you move to gets +2 shroud value until the end of the round.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Der Ort, an den du dich bewegst, bekommt +2 Schleier bis zum Ende der Runde.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "16",
@@ -4932,7 +4932,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "94610481-7d21-4b52-bf24-ba0fe1a6b6cf": {
-            "name": "Clouds of Ash",
+            "name": "Aschewolken",
             "amount": 3,
             "project_number": 231,
             "front": {
@@ -4942,8 +4942,8 @@
                 "illustration_scale": 1.2,
                 "illustrator": "Illus. Daniel Clasquin",
                 "level": "None",
-                "text": "<rev> Attach <name> to your location.\n<for> At the end of the round, each investigator at the attached location takes 1 damage or places 1 of their clues on their location (choose one).\n<action>: <b>Investigate</b>.  If you succeed, instead of discovering clues, discard <name>.  If you fail, discard the top 3 cards of your deck.",
-                "traits": "Hazard.  Volcanic.",
+                "text": "<rev> Hänge <name> an deinen Ort an.\n<for> Am Ende der Runde: Jeder Ermittler am Ort mit dieser Verstärkung nimmt 1 Schaden oder platziert 1 seiner Hinweise auf diesem Ort (wähle eins).\n<action>: <b>Ermitteln</b>. Falls die Probe gelingt, anstatt Hinweise zu entdecken, lege <name> ab. Falls die Probe misslingt, lege die obersten 3 Karten deines Decks ab.",
+                "traits": "Gefahr. Vulkan.",
                 "type": "treachery"
             },
             "back": {
@@ -5260,7 +5260,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "9bb7dd41-1472-4175-bcbb-45c08a401065": {
-            "name": "Ruins of R'lyeh",
+            "name": "Ruinen von R'lyeh",
             "amount": 1,
             "project_number": 242,
             "front": {
@@ -5269,7 +5269,7 @@
                 "connections": [
                     "star"
                 ],
-                "flavor_text": "Navigating the island takes every fiber of your concentration.  The looming monoliths and deep sea flora mix, overlap, and intersect without rhyme or reason.",
+                "flavor_text": "Sich auf der Insel zurechtzufinden, erfordert deine ganze Konzentration. Die hoch aufragenden Monolithen und die Tiefseepflanzen vermischen sich, überlagern sich und kreuzen sich ohne jeden Sinn und Verstand.",
                 "illustration": "./images/R'lyeh - Anton Kurbatov.png",
                 "illustration_pan_x": -909.0,
                 "illustration_pan_y": 207.0,
@@ -5277,14 +5277,14 @@
                 "illustrator": "Illus. Anton Kurbatov",
                 "level": "None",
                 "shroud": "3",
-                "text": "<b>Non-Euclidean</b> -- Shuffle your deck.\n<action>: <b>Move</b> directly to a revealed copy of Warped Island.\n<action>: <b>Move</b> directly to <name>.  Investigators at any copy of Warped Island may activate this ability.",
+                "text": "<b>Nicht-Euklidisch</b> -- Mische dein Deck.\n<action>: <b>Bewegen</b> direkt zu einer enthüllten Kopie von Verzerrte Insel.\n<action>: <b>Bewegen</b> direkt zu <name>.  Ermittler an einem beliebigen Ort Verzerrte Insel können diese Fähigkeit auslösen.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"Johansen and his men were awed by the cosmic majesty of this dripping Babylon of elder daemons, and must have guessed without guidance that it was nothing of this or\nof any sane planet.\"\n-- H.P. Lovecraft, The Call of Cthulhu",
+                "flavor_text": "„Johansen und seine Männer waren von der kosmischen Erhabenheit dieses triefenden Babylons der Ältesten Dämonen überwältigt und müssen ohne Hinweis erraten haben, dass es sich weder um diesen noch um irgendeinen anderen vernünftigen Planeten handelte.“\n-- H.P. Lovecraft, Cthulhus Ruf",
                 "illustration": "./images/R'lyeh - Anton Kurbatov.png",
                 "illustrator": "Illus. Anton Kurbatov",
                 "traits": "R'lyeh.",
@@ -5329,7 +5329,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "9c13db01-fe9c-44ad-8ff2-b049bc487c8f": {
-            "name": "Agent of the Deep",
+            "name": "Agent der Tiefe",
             "amount": 3,
             "project_number": 230,
             "front": {
@@ -5344,8 +5344,8 @@
                 "illustration_scale": 1.497,
                 "illustrator": "Illus. Stephane Lefort",
                 "level": "None",
-                "text": "Hunter.  Retaliate.\n<name> gets +1 fight and +1 damage if you have 10 or more <b>Notice</b> in the Campaign Log, and +1 fight and +1 evade if you have 20 or more <b>Notice</b> in the Campaign Log.",
-                "traits": "Humanoid.  Cultist.  Sorcerer.",
+                "text": "Jäger. Zurückschlagen.\n<name> bekommt +1 Kampf und +1 Schaden, falls du 10 oder mehr <b>Notizen</b> in deinem Kampagnenlogbuch hast (stattdessen +1 Kampf und +1 Entkommen, falls du 20 oder mehr <b>Notizen</b> hast).",
+                "traits": "Humanoid. Kultist. Zauberer.",
                 "type": "enemy"
             },
             "back": {
@@ -5396,7 +5396,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "9fe1d878-6d1c-4aa1-a1a2-7b80bfa6bb4c": {
-            "name": "The Fragmented Pillar",
+            "name": "Die fragmentierte Säule",
             "amount": 1,
             "project_number": 258,
             "front": {
@@ -5404,19 +5404,19 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nThis pillar is far more scattered than the others, existing in several overlapping dimensions at once.  You must travel between the same spaces and find where the base truly lies.\n:::\nChoose an investigator at this location to test <willpower> + <agility> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nYou can barely hold yourself together as you trudge through the twisted landscape, leaving bits as you go.\n:::\nEach investigator at this location loses 2 resources.\nThe performing investigator loses 2 additional resources.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou finally navigate to a point where each of the dimensions overlaps, and are able to vandalize the section of the pillar warping space around itself.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nDiese Säule ist weitaus verstreuter als die anderen und existiert gleichzeitig in mehreren sich überschneidenden Dimensionen. Du musst zwischen denselben Räumen hin- und herreisen und herausfinden, wo sich ihr wahrer Ursprung befindet.\n:::\nWähle einen Ermittler an diesem Ort, der eine <willpower> + <agility>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist</b>\n::: blockquote\nDu kannst dich kaum noch zusammenreißen, während du durch die verworrene Landschaft stapfst und dabei Stück für Stück von dir zurücklässt.\n:::\nJeder Ermittler an diesem Ort verliert 2 Ressourcen. Der Ermittler, der die Probe durchgeführt hat, verliert 2 zusätzliche Ressourcen.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nSchließlich gelangst du an einen Punkt, an dem sich alle Dimensionen überschneiden, und kannst den Abschnitt der Säule zerstören, der den Raum um sich herum verzerrt.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -5485,7 +5485,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "a1feaba6-f4d9-403c-a629-3c7a5a2b9a3f": {
-            "name": "The Arcane Pillar",
+            "name": "Die arkane Säule",
             "amount": 1,
             "project_number": 259,
             "front": {
@@ -5493,19 +5493,19 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nAn additional protective ward surrounds this pillar, wracking the bodies of anyone who approaches.  You will have to withstand this power as you work to unravel the seal around it.\n:::\nChoose an investigator at this location to test <intellect> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nEldritch energy flows through your body as you try to divert it away from the pillar, scoring your brain.\n:::\nEach investigator at this location discards a card from their hand at random.  The performing investigator discards an additional card at random.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou gradually grow familiar with the ebb and flow of the energy and divert it back at the pillar itself, tearing away a considerable chunk of stone in the process.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nEin zusätzlicher Schutzzauber umgibt diese Säule und quält die Körper aller, die sich ihr nähern. Du musst dieser Kraft standhalten, während du daran arbeitest, das Siegel um sie herum zu lösen.\n:::\nWähle einen Ermittler an diesem Ort, der eine <intellect> + <combat>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist:</b>\n::: blockquote\nUnerklärliche Energie strömt durch deinen Körper, während du versuchst, sie von der Säule abzulenken, und hinterlässt Spuren in deinem Gehirn.\n:::\nJeder Ermittler an diesem Ort legt eine Karte von seiner Hand ab. Der Ermittler, der die Probe durchgeführt hat, legt eine zusätzliche Karte zufällig von der Hand ab.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nNach und nach gewöhnst du dich an das Auf und Ab der Energie und lenkst sie direkt an der Säule zurück, wobei du ein beträchtliches Stück Stein herausreißt.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -5513,7 +5513,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "a20f5a56-ea58-4cdc-9572-be75dbc6ac75": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 251,
             "front": {
@@ -5522,20 +5522,20 @@
                 "illustrator": "Illus. Vincent Lebocey",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Right.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees counter-clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung rechts hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -5606,7 +5606,7 @@
             "encounter_set": "b1e36002-76a8-4bfb-803d-ba6af90dfc7e"
         },
         "a393fa8b-002b-481a-b854-d064f05d4ba1": {
-            "name": "Damned Dreamer",
+            "name": "Verdammter Träumer",
             "amount": 2,
             "project_number": 267,
             "front": {
@@ -5621,8 +5621,8 @@
                 "illustration_scale": 1.4,
                 "illustrator": "Illus. Arnaud Nguyen",
                 "level": "None",
-                "text": "Hunter.  Alert.\n<for> After <name> attacks you: Rotate your investigator mini-card 90 degrees counter-clockwise.",
-                "traits": "Humanoid.  Cultist.  Lunatic.",
+                "text": "Jäger. Alarmiert.\n<for> Nachdem dich <name> angreift: Rotiere deine Ermittler-Mini-Karte 90° gegen den Uhrzeigersinn.",
+                "traits": "Humanoid. Kultist. Verrückter.",
                 "type": "enemy"
             },
             "back": {
@@ -5681,7 +5681,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "a6942b0b-e90b-49bb-ad98-10c42a543e62": {
-            "name": "Dormant Mounds",
+            "name": "Schlummernde Hügel",
             "amount": 1,
             "project_number": 223,
             "front": {
@@ -5696,23 +5696,23 @@
                 "illustrator": "Illus. Reikhard Weixelbaum",
                 "level": "None",
                 "shroud": "4",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Take 1 horror or place 1 doom on an enemy or treachery in play.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Nimm 1 Horror oder platziere 1 Verderben auf einer Gegner- oder Verratskarte im Spiel.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "24",
@@ -5950,7 +5950,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "ad85b14f-d22f-43d5-89d6-7c59d813684c": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 244,
             "front": {
@@ -5962,20 +5962,20 @@
                 "illustrator": "Illus. Mushstone",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Up.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung oben hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -6322,7 +6322,7 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "bdcc21b3-8ae5-4b6e-8d18-e176c36042c9": {
-            "name": "Inconceivable Vistas",
+            "name": "Unvorstellbare Perspektiven",
             "amount": 3,
             "project_number": 270,
             "front": {
@@ -6332,8 +6332,8 @@
                 "illustration_scale": 3,
                 "illustrator": "Illus. Mario Garza",
                 "level": "None",
-                "text": "<rev> Test <willpower> (4).  If you fail, take 1 horror and rotate your investigator mini-card 90 degrees counter-clockwise.  If you fail by 2 or more, rotate your investigator mini-card an additional 90 degrees counter-clockwise.",
-                "traits": "Terror.  Paradox.",
+                "text": "<rev> Führe eine <willpower>-Probe (4) durch. Falls die Probe misslingt, nimm 1 Horror und rotiere deine kleine Ermittlerkarte um 90° gegen den Uhrzeigersinn. Falls die Probe um 2 oder mehr misslingt, rotiere deine kleine Ermittler-<br>karte um zusätzliche 90° gegen den Uhrzeigersinn.",
+                "traits": "Schrecken. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -6377,7 +6377,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "bf994faf-542d-4433-a5ac-c165d626becb": {
-            "name": "Spatial Ward",
+            "name": "Dimensionssiegel",
             "amount": 3,
             "project_number": 234,
             "front": {
@@ -6387,8 +6387,8 @@
                 "illustration_scale": 1.6,
                 "illustrator": "Illus. Phillip Crofts",
                 "level": "None",
-                "text": "<rev> Attach <name> to the location that is connected to the most other locations and does not have a copy of <name> attached.  If there are no connecting locations in play, <name> gains surge.\nInvestigators cannot move to the attached location through normal actions or player effects.\nEach connecting location gains \"<action> Take 1 horror or place 1 of your clues on your location: Discard <name>.\"",
-                "traits": "Hex.  Paradox.",
+                "text": "<rev> Hänge <name> an den Ort an, der mit den meisten anderen Orten verbunden ist und an den noch keine Kopie von <name> angehängt ist. Falls sich keine benachbarten Orte im Spiel befinden, erhält <name> Nachrüsten.\nErmittler können sich durch normale Aktionen oder Spielereffekte an den angehängten Ort bewegen.\nJeder benachbarte Ort erhält \"<action> Nimm 1 Horror oder platziere 1 deiner Hinweise auf deinem Ort: Lege <name> ab.\"",
+                "traits": "Verwünschung. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -6501,25 +6501,26 @@
             "encounter_set": "a455e211-9a7e-4b3c-ba6a-b8aa94eb86d8"
         },
         "c3c3401a-3419-4586-9efd-9894ef6188ae": {
-            "name": "Tomb of Dead Dreams",
+            "name": "Grab der toten Träume",
             "amount": 1,
             "project_number": 236,
             "front": {
+                "difficulty": "LEICHT/NORMAL",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 1 plus the number of Inescapable Reach cards in play.",
+                        "text": "-X. X ist gleich der Anzahl an Karten von Unausweichliche Klauen plus 1 im Spiel.",
                         "token": "skull"
                     },
                     {
-                        "text": "-3.  If the orientation of your location and your investigator mini-card do not match, take 1 horror.",
+                        "text": "-3. Falls die Orientierung deines Ortes und deiner Ermittler-Mini-<br>Karte nicht übereinstimmen, nimm 1 Horror.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-3.  If you fail, after this test resolves, rotate your investigator mini-card 90 degrees clockwise or counter-clockwise.",
+                        "text": "-3. Falls die Probe misslingt, nachdem diese Probe abgehandelt worden ist, rotiere deine Ermittler-<br>Mini-Karte 90° im oder gegen den Uhrzeigersinn.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-3.  If Cthulhu is at your location, this test automatically fails instead.",
+                        "text": "-3. Falls sich Cthulhu an deinem Ort befindet, misslingt diese Probe stattdessen automatisch.",
                         "token": "elder_thing"
                     }
                 ],
@@ -6527,22 +6528,22 @@
                 "type": "chaos"
             },
             "back": {
-                "difficulty": "Hard/Expert",
+                "difficulty": "SCHWER/EXPERTE",
                 "entries": [
                     {
-                        "text": "-X.  X is equal to 2 plus the number of Inescapable Reach cards in play.",
+                        "text": "-X. X ist gleich der Anzahl an Karten von Unausweichliche Klauen plus 2 im Spiel.",
                         "token": "skull"
                     },
                     {
-                        "text": "-4.  If the orientation of your location and your investigator mini-card do not match, take 1 horror.",
+                        "text": "-4. Falls die Orientierung deines Ortes und deiner Ermittler-Mini-<br>Karte nicht übereinstimmen, nimm 1 Horror.",
                         "token": "cultist"
                     },
                     {
-                        "text": "-4.  If you fail, after this test resolves, rotate your investigator mini-card 90 degrees clockwise or counter-clockwise.",
+                        "text": "-4. Falls die Probe misslingt, nachdem diese Probe abgehandelt worden ist, rotiere deine Ermittler-<br>Mini-Karte 90° im oder gegen den Uhrzeigersinn.",
                         "token": "tablet"
                     },
                     {
-                        "text": "-4.  If Cthulhu is at your location, this test automatically fails instead.",
+                        "text": "-4. Falls sich Cthulhu an deinem Ort befindet, misslingt diese Probe stattdessen automatisch.",
                         "token": "elder_thing"
                     }
                 ],
@@ -6621,20 +6622,20 @@
                 "illustrator": "Illus. Martina Brunsch",
                 "level": "None",
                 "shroud": "3",
-                "text": "<b>Non-Euclidean</b> -- Resolve each non-Euclidean effect on the location you would move to.\n<action> Exhaust an asset you control with a printed fight action: Reveal X random tokens from the chaos bag, where X is the maximum possible damage that asset is able to deal.  This action does not provoke attacks of opportunity.",
+                "text": "<b>Nicht-Euklidisch</b> -- Handle jeden Nicht-Euklidisch-Effekt des Ortes ab, an den du dich bewegst.\n<action> Erschöpfe eine Vorteilskarte, die du kontrollierst, mit einer aufgedruckten <b>Kampf</b>-Aktion: Enthülle X zufällige Marker aus dem Chaosbeutel, wobei X dem maximal möglichen Schaden entspricht, den diese Vorteilskarte zufügt. Diese Aktion provoziert keine Gelegenheitsangriffe.",
                 "traits": "Krakatau.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Spires of crooked stone rise from the top of the peak, but each path up the side of the volcano seems to fold around it.",
+                "flavor_text": "Vom Gipfel ragen schräge Steinspitzen empor, doch jeder Weg, der an der Seite des Vulkans hinaufführt, scheint sich um ihn herum zu winden.",
                 "illustration": "./images/Volcanic - Boyu Xu.jpg",
                 "illustration_pan_x": -418,
                 "illustration_pan_y": 191,
                 "illustration_scale": 2,
                 "illustrator": "Illus. Boyu Xu",
-                "text": "<for> When you would move to <name>: Engage each enemy at <name> and move to the location directly across <name> from your starting location.  Gain 1 clue from the token bank for each enemy engaged this way.  Do not reveal <name>.",
+                "text": "<for> Sobald du dich zu <name> bewegst: Verwickel jeden Gegner an <name> und bewege dich zu dem Ort gegnüber deiner Startposition. Gain 1 clue from the token bank for each enemy engaged this way. Enthülle <name> nicht.",
                 "traits": "Krakatau.",
                 "type": "location_back"
             },
@@ -6708,7 +6709,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "c74726a4-56d0-425d-af6c-86c53b3ea317": {
-            "name": "Cyclopean Acropolis",
+            "name": "Zyklopische Akropolis",
             "amount": 1,
             "project_number": 243,
             "front": {
@@ -6717,7 +6718,7 @@
                 "connections": [
                     "t"
                 ],
-                "flavor_text": "The sheer scale of the monolithic ruin fills you with dread.",
+                "flavor_text": "Die schiere Größe der monolithischen Ruine erfüllt dich mit Furcht.",
                 "illustration": "./images/R'lyeh - David Franco.jpg",
                 "illustration_pan_x": -42,
                 "illustration_pan_y": 90,
@@ -6725,15 +6726,15 @@
                 "illustrator": "Illus. David Franco",
                 "level": "None",
                 "shroud": "4",
-                "text": "<b>Non-Euclidean</b> -- Take 1 damage or 1 horror.\n<action>: <b>Move</b> to any revealed location.  After this movement concludes, you may rotate your investigator mini-card to any orientation.",
+                "text": "<b>Nicht-Euklidisch</b> -- Nimm 1 Schaden oder Horror.\n<action>: <b>Bewege</b> dich an einen beliebigen enthüllten Ort. Nachdem deine Bewegung beendet wurde, darfst du deine Ermittler-Mini-Karte in eine beliebige Orientierung drehen.",
                 "traits": "R'lyeh.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"The rest followed him, and looked curiously at the immense carved door with the now familiar squid-dragon bas-relief. It was, Johansen said, like a great barn-door;\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„Die anderen folgten ihm und betrachteten neugierig die riesige, geschnitzte Tür mit dem mittlerweile vertrauten reliefartigen Tintenfisch-Drachen-Motiv. Sie sah, wie Johansen sagte, aus wie eine große Scheunentür;“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - David Franco.jpg",
                 "illustration_pan_x": -42,
                 "illustration_pan_y": 90,
@@ -6772,7 +6773,7 @@
             "encounter_set": "fdb10e74-bc33-4a5b-8adf-867dd6079384"
         },
         "caf4982f-7c13-405b-924d-834805f40e1a": {
-            "name": "Inescapable Reach (Right)",
+            "name": "Unausweichliche Klauen (Rechts)",
             "amount": 1,
             "project_number": 265,
             "front": {
@@ -6783,8 +6784,8 @@
                 "illustration_scale": 0.6518,
                 "illustrator": "Illus. Dan Henk",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the agenda deck.  This effect cannot be canceled or ignored.  <name> cannot leave play.\nCthulhu is considered to be at each location that is oriented Right.\n<reaction> At the start of the investigator phase, place 1 doom on Cthulhu: Flip each copy of Inescapable Reach facedown.  This effect can cause the current agenda to advance.",
-                "traits": "Power.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel. Kann nicht aufgehoben oder ignoriert werden.  <name> kann das Spiel nicht verlassen.\nCthulhu gilt als an allen Orten mit der Orientierung rechts befindlich.\n<reaction> Platziere zu Beginn der Ermittlerphase ein Verderben auf Cthulhu: Drehe jede Kopie von Unausweichliche Klauen auf ihre Rückseite. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
+                "traits": "Macht. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -6794,7 +6795,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "cc4072d9-b23a-487d-a985-406242f15c6b": {
-            "name": "Emergent Island",
+            "name": "Auftauchende Insel",
             "amount": 1,
             "project_number": 210,
             "front": {
@@ -6810,8 +6811,8 @@
                 "illustrator": "Illus. Attila Herczeg",
                 "level": "None",
                 "shroud": "4",
-                "text": "<rev> Put <name> into play.\n<action>: Take an evade action.  This test's difficulty is equal to <name>'s shroud value.  If you fail, take 1 damage.\n<reaction> After you succeed at an evade action at <name>: Discover 1 clue from <name>.\n<free> Spend 1<investigator> clues as a group: Move each investigator and enemy on <name> to Sukiman's Ship.  Flip <name> and move it beneath Sukiman's Ship, out of play.",
-                "traits": "Voyage.",
+                "text": "<rev> Bringe <name> ins Spiel.\n<action>: Nimm eine Entkommen-Aktion. Die Schwierigkeit dieser Fertigkeitsprobe entspricht dem Schleierwert von <name>. Falls die Probe misslingt, nimm 1 Schaden.\n<reaction> Nachdem dir eine Entkommen-Aktion an <name> gelingt: Entdecke 1 Hinweis an diesem Ort.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Bewege jeden Ermittler und jeden Gegner auf <name> zu Sukimans Schiff. Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise.",
                 "type": "location"
             },
             "back": {
@@ -6958,7 +6959,7 @@
             "encounter_set": "98c45865-f974-40e5-b5b1-a63822c5dda3"
         },
         "ccf6300c-0a90-441f-8a63-565d07fe477e": {
-            "name": "Cultist Gunboat",
+            "name": "Kanonenboot des Kultes",
             "amount": 1,
             "project_number": 209,
             "front": {
@@ -6974,8 +6975,8 @@
                 "illustrator": "Illus. François Baranger",
                 "level": "None",
                 "shroud": "4",
-                "text": "<rev> Put <name> into play.\n<action>: Take a fight action.  This test's difficulty is equal to <name>'s shroud value.  If you fail, take 1 damage.\n<reaction> After you succeed at a fight action at <name>: Discover 1 clue from <name>.\n<free> Spend 1<investigator> clues as a group: Move each investigator and enemy on <name> to Sukiman's Ship.  Flip <name> and move it beneath Sukiman's Ship, out of play.",
-                "traits": "Voyage.  Vehicle.",
+                "text": "<rev> Bringe <name> ins Spiel.\n<action>: Nimm eine Kampfaktion. Die Schwierigkeit dieser Fertigkeitsprobe entspricht dem Schleierwert von <name>. Falls die Probe misslingt, nimm 1 Schaden.\n<reaction> Nachdem dir eine Kampfaktion an diesem Ortm <name> gelingt: Entdecke 1 Hinweis an diesem Ort.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Bewege jeden Ermittler und jeden Gegner auf <name> zu Sukimans Schiff. Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Fahrzeug.",
                 "type": "location"
             },
             "back": {
@@ -7061,7 +7062,7 @@
             "encounter_set": "eaa75c8c-eeb4-404c-8901-344babb96e16"
         },
         "cfc54067-1762-48ab-8406-9e533eb5c657": {
-            "name": "River of Lava",
+            "name": "Lava-Fluss",
             "amount": 1,
             "project_number": 214,
             "front": {
@@ -7078,23 +7079,23 @@
                 "illustrator": "Illus. Chaohui Wen",
                 "level": "None",
                 "shroud": "1",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- If there are any amount of clues on your location, take 1 damage.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- If there are any amount of clues on your location, take 1 damage.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "15",
@@ -7209,7 +7210,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "d5999030-2501-4547-a88e-5329c3f21f5b": {
-            "name": "Intersecting Seas",
+            "name": "Überschneidende Meere",
             "amount": 1,
             "project_number": 226,
             "front": {
@@ -7220,8 +7221,8 @@
                 "illustration_scale": 1.726,
                 "illustrator": "Illus. Sébastien del Grosso",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the act deck and add 1<investigator> clues to Sukiman's Ship.  This effect cannot be canceled or ignored.\n<name> cannot leave play except through the <free> ability printed on it.\n<for> At the end of the investigator phase, if there are any clues on Sukiman's Ship: Each investigator loses 3 resources.\n<free> Spend 1<investigator> clues as a group: Flip <name> and move it beneath Sukiman's Ship, out of play.\n\n",
-                "traits": "Voyage.  Hazard.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Szenendeck ins Spiel und füge Sukimans Schiff 1<investigator> Hinweise hinzu. Kann nicht aufgehoben oder ignoriert werden.\n<name> kann das Spiel nur durch die aufgedruckte <free>-Fähigkeit verlassen.\n<for> Falls sich am Ende der Ermittlerphase eine beliebige Anzahl Hinweise auf Sukimans Schiff befinden: Jeder Ermittler verliert 3 Ressourcen.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -7448,7 +7449,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "dc941a22-f9bd-4367-b8dc-7bba1b5deabb": {
-            "name": "Volatile Basin",
+            "name": "Volatiles Reservoir",
             "amount": 1,
             "project_number": 222,
             "front": {
@@ -7464,23 +7465,23 @@
                 "illustrator": "Illus. James Barrow",
                 "level": "None",
                 "shroud": "2",
-                "text": "<name> is connected to each location above, below, to the left, and to the right of it.\n<b>Non-Euclidean</b> -- Lose X resources, where X is the amount of clues on your location.",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.\n<b>Nicht-Euklidisch</b> -- Verliere X Ressourcen, wobei X die Anzahl der Hinweise auf deinem Ort ist.",
+                "traits": "Krakatau.",
                 "type": "location",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Twisted Caldera",
+                "name": "Verdrehte Caldera",
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "Each facet of the volcano is a dangerous mess, but could they hold the key to breaking the cult's wards?",
+                "flavor_text": "Jeder Teil des Vulkans ist ein gefährliches Durcheinander, aber könnten sie den Schlüssel zur Überwindung der Schutzzauber des Kultes in sich bergen?",
                 "illustration": "./images/Volcanic - Helene Rucquoy.jpg",
                 "illustration_pan_x": -400.0,
                 "illustration_pan_y": 185.0,
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Helene Rucquoy",
-                "text": "Twisted Caldera is connected to each location above, below, to the left, and to the right of it.",
-                "traits": "Krakatoa.",
+                "text": "Verdrehte Caldera ist mit jedem Ort darüber, darunter, links und rechts von ihm verbunden.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "23",
@@ -7516,7 +7517,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "ddfa3bc3-5093-47dd-a824-7fc5a670174c": {
-            "name": "Incalculable Angles",
+            "name": "Unberechenbare Winkel",
             "amount": 3,
             "project_number": 269,
             "front": {
@@ -7526,8 +7527,8 @@
                 "illustration_scale": 2,
                 "illustrator": "Illus. Mr. Loach",
                 "level": "None",
-                "text": "<rev> Test <agility> (3).  This test gets +1 difficulty and gains peril if the orientation of your investigator mini-card does not match your location's orientation.  If you fail, take 1 damage and move to a connecting location.",
-                "traits": "Hazard.  Paradox.",
+                "text": "<rev> Führe eine <agility>-Probe (3) durch. Diese Probe bekommt +1 Schwierigkeit und erhält Wagnig, falls die Orientierung deiner kleinen Ermittlerkarte nicht mit der Orientierung deines Ortes übereinstimmt. Falls die Probe misslingt, nimm 1 Schaden und bewege dich an einen benachbarten Ort.",
+                "traits": "Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -7537,26 +7538,26 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "de558c1e-7bfe-4d1c-9840-d9485a23a340": {
-            "name": "The Distorted Pillar",
+            "name": "Die verzerrte Säule",
             "amount": 1,
             "project_number": 257,
             "front": {
                 "collection_icon": " ",
                 "collection_number": " ",
                 "level": "None",
-                "text": "::: blockquote\nThe island has twisted nearly upside down at the site of this pillar.  It will take all of your fortitude to perceive and climb the rock face, both physically and mentally.\n:::\nChoose an investigator at this location to test <willpower> + <combat> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nThrown completely off-center, you nearly lose your footing and are forced to jettison equipment to keep stable.\n:::\nEach investigator at this location discards an asset they control.  The performing investigator returns an additional asset they control to their hand.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou push through the disorienting climb to the pillar's base, building up your fortitude once more to force a load-bearing stone out of position.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nAn der Stelle, an der dieser Pfeiler steht, hat sich die Insel fast komplett auf den Kopf gestellt. Es wird deine ganze Standhaftigkeit erfordern, die Felswand zu erkennen und zu erklimmen – sowohl körperlich als auch geistig.\n:::\nWähle einen Ermittler an diesem Ort, der eine <willpower> + <combat>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist:</b>\n::: blockquote\nDa du völlig aus dem Gleichgewicht gerätst, verlierst du fast den Halt und bist gezwungen, Ausrüstung abzuwerfen, um das Gleichgewicht zu halten.\n:::\nJeder Ermittler an diesem Ort legt eine Vorteilskarte ab, die er kontrolliert. Der Ermittler, der die Probe durchgeführt hat, schickt eine zusätzliche Vorteilskarte, die er kontrolliert, auf seine Hand zurück.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nDu kämpfst dich durch den verwirrenden Aufstieg zum Fuß der Säule und sammelst erneut all deine Kraft, um einen tragenden Stein aus seiner Verankerung zu lösen.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -7715,7 +7716,7 @@
             "encounter_set": "eb17d354-78da-48d3-80c9-193c6a53870e"
         },
         "e14b6852-d0db-4f4b-95a9-aceca8837cc4": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 255,
             "front": {
@@ -7727,20 +7728,20 @@
                 "illustrator": "Illus. Richard Benning",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Down.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 180 degrees or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung unten hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 180° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -7748,7 +7749,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "e308c1ed-b69d-4d80-8328-3ab90d51eeab": {
-            "name": "Wall of Water",
+            "name": "Wall aus Wasser",
             "amount": 1,
             "project_number": 225,
             "front": {
@@ -7759,8 +7760,8 @@
                 "illustration_scale": 0.934,
                 "illustrator": "Illus. Unknown",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the act deck and add 1<investigator> clues to Sukiman's Ship.  This effect cannot be canceled or ignored.\n<name> cannot leave play except through the <free> ability printed on it.\n<for> At the end of the investigator phase, if there are any clues on Sukiman's Ship: Each investigator takes 2 damage.\n<free> Spend 1<investigator> clues as a group: Flip <name> and move it beneath Sukiman's Ship, out of play.\n\n",
-                "traits": "Voyage.  Hazard.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Szenendeck ins Spiel und füge Sukimans Schiff 1<investigator> Hinweise hinzu. Kann nicht aufgehoben oder ignoriert werden.\n<name> kann das Spiel nur durch die aufgedruckte <free>-Fähigkeit verlassen.\n<for> Falls sich am Ende der Ermittlerphase eine beliebige Anzahl Hinweise auf Sukimans Schiff befinden: Jeder Ermittler nimmt 2 Schaden.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -7990,40 +7991,40 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "ecca4a39-ca3f-41c9-aadc-bba2da99711d": {
-            "name": "Volcanic Shore",
+            "name": "Vulkanische Küste",
             "amount": 1,
             "project_number": 224,
             "front": {
                 "clues": "0",
                 "connection": "hourglass",
-                "flavor_text": "The peak looms in the distance, its appearance shifting constantly from the fractured spaces cycling, giving you added perspective.",
+                "flavor_text": "Der Gipfel ragt in der Ferne empor, wobei sich sein Erscheinungsbild aufgrund der sich abwechselnden, zerklüfteten Landschaften ständig verändert und dir so eine zusätzliche Perspektive verschafft.",
                 "illustration": "./images/Volcanic - Martin Šantrůček.jpg",
                 "illustration_pan_x": -136.0,
                 "illustration_pan_y": 220.0,
                 "illustrator": "Illus. Martin Šantrůček",
                 "level": "None",
                 "shroud": "2",
-                "text": "<name> is connected to the location above it.\n<action>: Choose a card that has been removed from the game (but not exiled) and shuffle it back into its owner's deck.  (Limit once per game.)",
-                "traits": "Krakatoa.",
+                "text": "<name> ist mit dem Ort darüber verbunden.\n<action>: Wähle eine Karte, die aus dem Spiel entfernt wurde (nicht ins Exil geschickt) und mische sie zurück in das Deck ihres Besitzers. (Nur ein Mal pro Spiel.)",
+                "traits": "Krakatau.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "The rocky slope dips unevenly into the sea,\nfreshly hardened from lava floes.",
+                "flavor_text": "Der felsige Hang fällt uneben ins Meer ab, das erst kürzlich durch Lavaströme erstarrt ist.",
                 "illustration": "./images/Volcanic - Martin Šantrůček.jpg",
                 "illustration_pan_x": -37,
                 "illustration_pan_y": 240,
                 "illustration_scale": 0.8943,
                 "illustrator": "Illus. Martin Šantrůček",
-                "traits": "Krakatoa.",
+                "traits": "Krakatau.",
                 "type": "location_back"
             },
             "encounter_number": "25",
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "ecd726fa-a264-4f8a-bbf9-b0d327a97f36": {
-            "name": "Vertical Seascape",
+            "name": "Vertikales Meer",
             "amount": 1,
             "project_number": 227,
             "front": {
@@ -8034,8 +8035,8 @@
                 "illustration_scale": 1.296,
                 "illustrator": "Illus. Omar Souissi",
                 "level": "None",
-                "text": "<rev> Put <name> into play next to the act deck and add 1<investigator> clues to Sukiman's Ship.  This effect cannot be canceled or ignored.\n<name> cannot leave play except through the <free> ability printed on it.\n<for> At the end of the investigator phase, if there are any clues on Sukiman's Ship: Each investigator takes 2 horror.\n<free> Spend 1<investigator> clues as a group: Flip <name> and move it beneath Sukiman's Ship, out of play.\n\n",
-                "traits": "Voyage.  Hazard.  Paradox.",
+                "text": "<rev> Bringe <name> neben dem Szenendeck ins Spiel und füge Sukimans Schiff 1<investigator> Hinweise hinzu. Kann nicht aufgehoben oder ignoriert werden.\n<name> kann das Spiel nur durch die aufgedruckte <free>-Fähigkeit verlassen.\n<for> Falls sich am Ende der Ermittlerphase eine beliebige Anzahl Hinweise auf Sukimans Schiff befinden: Jeder Ermittler nimmt 2 Horror.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Drehe <name> um und platziere jene Karte verdeckt als nicht im Spiel befindlich unter Sukimans Schiff.",
+                "traits": "Reise. Gefahr. Paradox.",
                 "type": "treachery"
             },
             "back": {
@@ -8045,7 +8046,7 @@
             "encounter_set": "8534b166-b926-4d34-b4e1-c36cd66dab0b"
         },
         "ed793c11-8ea3-4b23-bf42-04ca3b76903f": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 250,
             "front": {
@@ -8054,20 +8055,20 @@
                 "illustrator": "Illus. Derek Weselake",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Right.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 90 degrees clockwise or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung rechts hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 90° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -8115,12 +8116,12 @@
             "encounter_set": "601830d5-3362-46e5-b261-2310f1af2d9f"
         },
         "ef665208-bc8d-40c5-88b9-502a956fd00d": {
-            "name": "Cyclopean Landscape",
+            "name": "Zyklopische Landschaft",
             "amount": 1,
             "project_number": 240,
             "front": {
                 "clues": "<dash>",
-                "flavor_text": "To find and destroy the pillars holding R'lyeh at the surface, you will first have to explore the island to make sense of its impossible perspectives.",
+                "flavor_text": "Um die Säulen zu finden und zu zerstören, die R'lyeh an der Oberfläche halten, musst du zunächst die Insel erkunden, um ihre unvorstellbaren Perspektiven zu verstehen.",
                 "illustration": "./images/Stone - David Garcia Forés.jpg",
                 "illustration_pan_x": 867,
                 "illustration_pan_y": -402,
@@ -8128,20 +8129,20 @@
                 "illustrator": "Illus. David Garcia Forés",
                 "index": "1a",
                 "level": "None",
-                "text": "<action>: Rotate your investigator mini-card 90 degrees clockwise or counter-clockwise.  Any investigator may place 1 of their clues on their location to reduce this ability's cost by 1 action (to a <free> ability instead).\n<reaction> After you defeat an enemy: Gain a clue from the token bank.\n<free> Spend 1<investigator> clues as a group: Choose and reveal 2 Warped Island locations in play.\n<obj> If each Warped Island location is revealed, you must immediately advance.",
+                "text": "<action>: Rotiere die Mini-Karte deines Ermittlers um 90° im oder gegen den Uhrzeigersinn. Ein beliebiger Ermittler darf 1 seiner Hinweis auf seinem Ort platzieren, um die Kosten dieser Fähigkeit um 1 Aktion zu senken (bis zu einer <free>-Fähigkeit).\n<reaction> Nachdem du einen Gegner besiegt hast: Erhalte einen Hinweis aus dem Markervorrat.\n<free> Gib als Gruppe 1<investigator> Hinweise aus: Wähle und enthülle 2 Orte Deformierte Insel im Spiel.\n<obj> Falls alle Orte Deformierte Insel enthüllt sind, rücke sofort vor.",
                 "type": "act"
             },
             "back": {
-                "name": "The Non-Euclidean Pillars",
+                "name": "Die Nicht-Euklidischen Säulen",
                 "index": "1b",
-                "text": "::: blockquote\nAfter all that you have seen, you are surprised to find some method to the madness at hand.  The perspectives make sense in highly specific circumstances, impossible to truly comprehend, but like advanced scientific theories still work in practice.  Through much trial and error, you finally can make your way to the bases of these pillars.\n:::\nPut each set-aside copy of Impossible Pillar into play in the following orientations (in order, until each Impossible Pillar is in play): Down, Right, Left, Up.",
+                "text": "::: blockquote\nNach allem, was du gesehen hast, bist du überrascht, dass das vorliegende Chaos doch eine gewisse Systematik aufweist. Die Sichtweisen ergeben unter ganz bestimmten Umständen Sinn – diese sind zwar unmöglich wirklich zu begreifen, funktionieren aber wie fortgeschrittene wissenschaftliche Theorien dennoch in der Praxis. Durch viel Ausprobieren gelangst du schließlich zu den Fundamenten dieser Säulen.\n:::\nBringe jede beiseite gelegte Kopie von Unmögliche Säule mit den folgenden Orientierungen ins Spiel (in Reihenfolge bis jede Unmögliche Säule ins Spiel): Runter, rechts, links, oben.",
                 "type": "act_back"
             },
             "encounter_number": "5",
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "f02c2711-3eda-4074-8ffe-cdb11d9abd63": {
-            "name": "The Ethereal Pillar",
+            "name": "Die ätherische Säule",
             "amount": 1,
             "project_number": 256,
             "front": {
@@ -8149,19 +8150,19 @@
                 "collection_number": " ",
                 "collection_total": " ",
                 "level": "None",
-                "text": "::: blockquote\nThe world around this pillar seems to be completely out of phase.  Only when you strain your mind to its limit does the pillar overlap with the island.\n:::\nChoose an investigator at this location to test <willpower> + <intellect> (4).  This test gets +2<investigator> difficulty.  An investigator at this location may exhaust Warped Idol or Immutable Sigil to give +2 skill value for this test.\n<b>If this test failed:</b>\n::: blockquote\nYou can feel your mind twisting as you attempt to attune yourself to the pillar, triggering intense agony in your brain.\n:::\nEach investigator at this location takes 1 horror.\nThe performing investigator takes 1 additional horror.\nProceed to <b>If this test succeeded</b>.\n<b>If this test succeeded:</b>\n::: blockquote\nYou continue to focus your mind for several intense minutes, keeping fixated on the pillar long enough for you to approach it and dislodge an unstable fragment.\n:::\nDiscard each card attached to this location and move this card to the victory display.  Move each investigator and enemy at this location to Ruins of R'lyeh.\n::: center\n<b>Victory 1.</b>",
+                "text": "::: blockquote\nDie Welt um diese Säule herum scheint völlig aus dem Takt zu sein. Erst wenn du deinen Verstand bis an seine Grenzen strapazierst, überschneidet sich die Säule mit der Insel.\n:::\nWähle einen Ermittler an diesem Ort, der eine  <willpower>  +  <intellect>-Probe (4) durchführt. Diese Probe bekommt +2<investigator> Schwierigkeit. Ein Ermittler an diesem Ort darf Verzerrtes Götzenbild oder Unveränderliches Siegel erschöpfen, um für diese Fertigkeitsprobe +2 auf den Fertigkeitswert zu erhalten.\n<b>Falls die Probe misslungen ist:</b>\n::: blockquote\nDu spürst, wie sich dein Geist verzerrt, während du versuchst, dich auf die Säule einzustimmen, was in deinem Gehirn intensive Qualen auslöst.\n:::\nJeder Ermittler an diesem Ort nimmt 1 Horror. Der Ermittler, der die Probe durchgeführt hat, nimmt 1 zusätzlichen Horror.\nFahre fort mit <b>Falls die Probe gelungen ist</b>.\n<b>Falls die Probe gelungen ist:</b>\n::: blockquote\nDu konzentrierst dich noch einige Minuten lang intensiv und hältst deinen Blick so lange auf die Säule gerichtet, bis du dich ihr nähern und ein instabiles Stück davon lösen kannst.\n:::\nLege alle an diesem Ort befindlichen Karten ab und füge diese Karte dem Siegpunktstapel hinzu. Bewege jeden Ermittler und Gegner an diesem Ort in die Ruinen von R'lyeh.",
                 "type": "story",
-                "victory": "Victory 1."
+                "victory": "Sieg 1."
             },
             "back": {
-                "name": "Impossible Pillar",
+                "name": "Unmögliche Säule",
                 "clues": "2<per>",
                 "illustration": "./images/Monolith - Gabriel Meireles.jpg",
                 "illustration_pan_x": -1742,
                 "illustration_pan_y": -384,
                 "illustration_scale": 2.4,
                 "shroud": "5",
-                "text": "Impossible Pillar is connected to each other location with the same orientation as itself, and vice versa.\n<action> Remove 2 horror from among other locations with the same orientation as Impossible Pillar: Discover a clue from Impossible Pillar.\n<free> If there are no clues on Impossible Pillar: Flip it and resolve the story text on its other side.",
+                "text": "Unmögliche Säule ist mit jedem anderen Ort mit der gleichen wie der eigenen Orientierung verbunden und umgekehrt.\n<action> Entferne 2 Horror von anderen Orten mit der gleichen Orientierung wie Unmögliche Säule: Entdecke 1 Hinweis von Unmögliche Säule.\n<free> Falls sich keine Hinweise auf Unmögliche Säule befinden: Drehe die Handlungskarte um und handle den Text auf der Rückseite ab.",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
@@ -8252,24 +8253,24 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "f2d967dd-d987-4fcc-ac1d-73edd1b01966": {
-            "name": "Dread Manifest",
+            "name": "Manifest des Schreckens",
             "amount": 1,
             "project_number": 239,
             "front": {
                 "doom": "5",
-                "flavor_text": "Terror courses through your body, pushing you onward, for if you falter, you already know the dire consequence.  Cthulhu has set its terrible sight upon you and it will not be denied.",
+                "flavor_text": "Terror durchströmt deinen Körper und treibt dich voran, denn wenn du ins Stocken gerätst, kennst du bereits die schrecklichen Folgen. Cthulhu hat seinen schrecklichen Blick auf dich gerichtet, und es gibt kein Entkommen.",
                 "illustration": "./images/Cthulhu - Jonny Hex.jpg",
                 "illustration_pan_x": -191.0,
                 "illustrator": "Illus. Jonny Hex",
                 "index": "3a",
                 "level": "None",
-                "text": "Clues cannot be discovered from <t>R'lyeh</t> locations whose orientation does not match the orientation of your investigator mini-card.\nEach location is connected to each other location during the enemy phase.\n<for> At the end of the mythos phase: Flip each facedown copy of Inescapable Reach faceup.\n\n",
+                "text": "Hinweise können von <t>R'lyeh</t>-Orten nur entdeckt werden, wenn die Orientierung des Ortes mit der Orientierung der Ermittler-Mini-Karte übereinstimmt.\nJeder Ort ist während der Gegnerphase mit jedem anderen Ort verbunden.\n<for> Am Ende der Mythosphase: Drehe jede Kopie von Unausweichliche Klauen auf ihre Vorderseite.",
                 "type": "agenda"
             },
             "back": {
-                "name": "Insurmountable",
+                "name": "Unüberwindbar",
                 "index": "3b",
-                "text": "::: blockquote\nThere is no escape now.  Cthulhu's webbed claws sweep down, mauling you savagely and scoring your mind with its unearthly voice.  This accursed island was once its tomb, but now it shall be yours.\n:::\n(<resolution><b>R1</b>)",
+                "text": "::: blockquote\nEs gibt jetzt kein Entkommen mehr. Cthulhus mit Schuppen bedeckte Klauen schlagen zu, zerfleischen dich brutal und hinterlassen mit ihrer unheimlichen Stimme tiefe Spuren in deinem Geist. Diese verfluchte Insel war einst sein Grab, doch nun soll sie deins werden.\n:::\n(<resolution><b>A1</b>)",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -8302,7 +8303,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "f4035c7c-4270-4fc3-b339-3948727d33d6": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 246,
             "front": {
@@ -8314,20 +8315,20 @@
                 "illustrator": "Illus. Guillem H. Pongiluppi",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Up.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 180 degrees or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung oben hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 180° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -8468,12 +8469,12 @@
                 "illustration_scale": 1.4,
                 "illustrator": "Illus. Darko Kreculj",
                 "level": "None",
-                "subtitle": "The Sleeper of R'lyeh",
-                "text": "Massive.\n<name> may be evaded with <willpower>.\n<for> When you would evade <name>: It does not exhaust.  Instead, flip the Inescapable Reach card matching your location's orientation facedown.\n<for> At the end of the enemy phase, flip each copy of Inescapable Reach facedown.",
+                "subtitle": "Der Schläfer von R'lyeh",
+                "text": "Gewaltig.\n<name> darf mit <willpower> entkommen werden.\n<for> Sobald du <name> entkommen würdest: Er wird nicht erschöpft. Drehe stattdessen die Kopie von Unausweichliche Klauen mit der gleichen Orientierung auf seine Rückseite.\n<for> Drehe am Ende der Gegnerphase alle Kopien von Unausweichliche Klauen auf ihre Rückseite.\n",
                 "title": "<unique><name>",
-                "traits": "Ancient One.  Elite.",
+                "traits": "Großer Alter. Elite.",
                 "type": "enemy",
-                "victory": "Victory <font \"./fonts/DejaVuSans.ttf\">Ϡ̸͎͉̂̔.</font>"
+                "victory": "Sieg <font \"./fonts/DejaVuSans.ttf\">Ϡ̸͎͉̂̔.</font>"
             },
             "back": {
                 "type": "encounter"
@@ -8482,7 +8483,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "f9c56308-954f-417a-a2b0-a5a581f6a9d3": {
-            "name": "World Turning On End",
+            "name": "Die Welt steht Kopf",
             "amount": 3,
             "project_number": 271,
             "front": {
@@ -8493,7 +8494,7 @@
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Leo Chong",
                 "level": "None",
-                "text": "<rev> If this is the first copy of <name> drawn this round, rotate each investigator mini-card 180 degrees.  Otherwise, it gains surge.",
+                "text": "<rev> Falls dies die erste Kopie von <name> ist, die diese Runde gezogen wurde, rotiere jede kleine Ermittlerkarte um 180°. Ansonsten erhält <name> Nachrüsten.",
                 "traits": "Paradox.",
                 "type": "treachery"
             },
@@ -8504,7 +8505,7 @@
             "encounter_set": "95aa749f-d8a2-4dcd-ba78-aad76482dde3"
         },
         "faf1a167-f802-4435-b739-e51f35d8f909": {
-            "name": "Warped Island",
+            "name": "Verzerrte Insel",
             "amount": 1,
             "project_number": 252,
             "front": {
@@ -8516,20 +8517,20 @@
                 "illustrator": "Illus. François Baranger",
                 "level": "None",
                 "shroud": "3",
-                "text": "<name> is connected to each other revealed <t>R'lyeh</t>location in play that is oriented Right.\n<b>Non-Euclidean</b> -- Rotate your investigator mini-card 180 degrees or discard the top card of your deck (choose one).",
+                "text": "<name> ist mit jedem anderen enthüllten <t>R'lyeh</t>-Ort im Spiel verbunden der die Orientierung rechts hat.\n<b>Nicht-Euklidisch</b> -- Rotiere deine Ermittler-Mini-Karte 180° mit oder gegen den Uhrzeigersinn oder lege die oberste Karte deines Decks ab (wähle eins).",
                 "traits": "R'lyeh.",
                 "type": "location"
             },
             "back": {
                 "connection": "<copy>",
                 "connections": "<copy>",
-                "flavor_text": "\"...vast angles and stone surfaces — surfaces too great to belong to any thing right or proper for this earth, and impious with horrible images and hieroglyphs.\"\n-- H.P. Lovecraft, The Call of Cthluhu",
+                "flavor_text": "„…weite Winkel und Steinflächen – Flächen, die zu groß sind, um zu irgendetwas zu gehören, was auf dieser Erde richtig oder angemessen wäre, und die mit schrecklichen Bildern und Hieroglyphen bedeckt sind.“\n-- H.P. Lovecraft, Cthluhus Ruf",
                 "illustration": "./images/R'lyeh - Mario Garza 2.jpg",
                 "illustration_pan_x": 12,
                 "illustration_pan_y": 250.0,
                 "illustration_scale": 2.234,
                 "illustrator": "Illus. Mario Garza",
-                "text": "Investigators cannot enter <name>.",
+                "text": "Ermittler können <name> nicht betreten.",
                 "traits": "R'lyeh.",
                 "type": "location_back"
             },
@@ -8785,13 +8786,13 @@
             "order": 7
         },
         "95aa749f-d8a2-4dcd-ba78-aad76482dde3": {
-            "name": "Tomb of Dead Dreams",
+            "name": "Grab der toten Träume",
             "icon": "./images/Tomb of Dead Dreams.png",
             "card_amount": 36,
             "order": 8
         },
         "98c45865-f974-40e5-b5b1-a63822c5dda3": {
-            "name": "Going Twice",
+            "name": "Zum Zweiten",
             "icon": "./images/Going Twice.png",
             "card_amount": 31,
             "order": 2
@@ -9076,7 +9077,50 @@
         "icon": "./images/Cyclopean Foundations.png",
         "meta": {
             "language": "de"
-        }
+        },
+        "export_profiles": [
+            {
+                "name": "Default",
+                "id": "318b0a84-def4-4071-982e-4db4291e8d74",
+                "entries": [
+                    {
+                        "id": "38722b03-5238-438d-8c79-16f3f6690d7e",
+                        "scope": {
+                            "card_ids": [],
+                            "encounter_set_ids": [],
+                            "type": "campaign"
+                        },
+                        "settings": {
+                            "azao_format": "jpeg",
+                            "azao_quality": 95,
+                            "back_output_path": "C:/Users/cdpog/Desktop/CF Export Kampagne/back.pdf",
+                            "export_images": true,
+                            "flavor": "azao",
+                            "folder": null,
+                            "format": "jpeg",
+                            "include_backs": false,
+                            "output_path": "C:/Users/cdpog/Desktop/CF Export Kampagne/Zyklopische Fundamente.pdf",
+                            "quality": 95,
+                            "rounded": false,
+                            "size": {
+                                "bleed": [
+                                    71,
+                                    71
+                                ],
+                                "bleed_preset": "ffg",
+                                "format": "jpeg",
+                                "preset": "print_ffg",
+                                "quality": 95,
+                                "trim": "ffg",
+                                "width_px": 1453
+                            },
+                            "vector_text": true
+                        },
+                        "type": "pdf"
+                    }
+                ]
+            }
+        ]
     },
     "type": "modification"
 }
