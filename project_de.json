@@ -602,7 +602,7 @@
                 "type": "agenda"
             },
             "back": {
-                "name": "Never Happened",
+                "name": "Nie geschehen",
                 "index": "2b",
                 "text": "::: blockquote\nZum ersten Mal in dieser Nacht, inmitten all des Tumults und der Gewalt, herrscht für einen kurzen Moment Stille. Dann schlägt eine Tür zu. Schritte kommen immer lauter auf dich zu. Eine weitere Tür schlägt zu, und weitere Schritte gesellen sich zu den ersten. Lauter und näher, immer mehr Schritte und immer mehr zuschlagende Türen. Du fliehst aus der Villa, knapp vor einem Kugelhagel, der dir nachjagt; eine der Kugeln trifft dich bei der Flucht an der Schulter.\n:::\nJeder unbesiegte Ermittler, der noch nicht aufgegeben hat, wird besiegt und erleidet ein körperliches Trauma.",
                 "type": "agenda_back"
@@ -816,7 +816,7 @@
                 "illustrator": "Illus. Michael Handt",
                 "level": "None",
                 "shroud": "2",
-                "text": "Als zusätzliche Kosten für das Ermitteln am Hafen von Arkham musst du entweder 1 Aktion verlieren oder eine Karte von deiner Hand wählen und ablegen.",
+                "text": "Als zusätzliche Kosten, um am Hafen von Arkham zu ermitteln, musst du entweder 1 Aktion verlieren oder eine Karte von deiner Hand wählen und ablegen.",
                 "traits": "Arkham.",
                 "type": "location"
             },
@@ -1026,7 +1026,7 @@
                 "illustration_scale": 1,
                 "illustrator": "Illus. Steven Ash",
                 "level": "None",
-                "text": "Verborgen. Wagnis.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald die Agenda vorrücken würde: Enthülle <name>, nimm insgesamt 3 Schaden und/oder Horror in beliebiger Kombination und lege <name> ab.\n<action> <action>: Lege <name> ab.",
+                "text": "Verborgen. Wagnis.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<for> Sobald die Agenda vorrücken würde: Enthülle <name>, nimm insgesamt 3 Schaden oder Horror (in beliebiger Kombination) und lege <name> ab.\n<action> <action>: Lege <name> ab.",
                 "traits": "Komplott. Taktik.",
                 "type": "treachery"
             },
@@ -2104,7 +2104,7 @@
                 "illustration_scale": 1.853,
                 "illustrator": "Illus. Flor Vasquez",
                 "level": "None",
-                "text": "Verborgen. Wagnis.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<action> Falls du dich an einem Ort mit einem Schleierwert von 3 oder mehr befindest: Bringe <name> an deinem Ort ins Spiel.\n<for> Falls sich <name> am Ende der Runde auf deiner Hand befindet: Enthülle ihn. Er führt sofort einen Angriff aus <i>(von deiner Hand).</i>",
+                "text": "Verborgen. Wagnis.\n<rev> Füge diese Karte geheim deiner Hand hinzu.\n<action> Falls du dich an einem Ort mit einem Schleierwert von 3 oder mehr befindest: Bringe <name> an deinem Ort ins Spiel.\n<for> Falls sich <name> am Ende der Runde auf deiner Hand befindet: Enthülle ihn. Er führt sofort einen Angriff durch <i>(von deiner Hand).</i>",
                 "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
@@ -4350,7 +4350,7 @@
             "encounter_set": "eaf151bb-1e4c-4f83-b1c1-3b90ad1e224f"
         },
         "7df2c20c-9bfa-42c7-b45c-48857fc2ed79": {
-            "name": "Fixer",
+            "name": "Problemlöser",
             "amount": 2,
             "project_number": 289,
             "front": {
@@ -4366,7 +4366,7 @@
                 "illustration_scale": 4,
                 "illustrator": "Illus. Liam Axelrod",
                 "level": "None",
-                "text": "Jäger. Zurückschlagen.\nFalls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit einer Klasse eines Ermittlers am Ort von <name> übereinstimmt, erhält <name> +1 Kampf und Alarmiert.",
+                "text": "Jäger. Zurückschlagen.\nFalls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit einer Klasse eines Ermittlers am Ort von <name> übereinstimmt, bekommt <name> +1 Kampf und erhält Alarmiert.",
                 "traits": "Humanoid. Verschwörer.",
                 "type": "enemy"
             },
@@ -4498,7 +4498,7 @@
                 "illustration_scale": 1.5289,
                 "illustrator": "Illus. Björn Lensig",
                 "level": "None",
-                "text": "Wagnis.\n<rev> Enthülle die obersten 3 Karten deines Decks. Du musst entweder (wähle eins):\n<bullet> Ziehe jede Schwäche und entferne jede andere Karte aus dem Spiel.\n<bullet> Mische jede enthüllte Karte wieder in dein Deck zurück. Platziere 1 Verderbensmarker auf die aktuelle Agenda. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
+                "text": "Wagnis.\n<rev> Enthülle die obersten 3 Karten deines Decks. Du musst entweder (wähle eins):\n<bullet> Ziehe jede Schwäche und entferne jede andere Karte aus dem Spiel.\n<bullet> Mische jede enthüllte Karte wieder in dein Deck zurück. Platziere 1 Verderben auf der aktuellen Agenda. Durch diesen Effekt kann die aktuelle Agenda vorrücken.",
                 "traits": "Omen.",
                 "type": "treachery"
             },
@@ -4895,7 +4895,7 @@
                 "illustration_pan_y": -120,
                 "illustration_scale": 0.9173,
                 "level": "None",
-                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel.\nAls zusätzliche Kosten, um zu ermitteln, eine Karte zu spielen oder eine Fähigkeit/ einen Effekt zu aktivieren der Hinweise entdeckt, gib 1 Ressource aus.\n<action> Falls sich eine <t>Freimaurer</t>-Storyvorteilskarte an deinem Ort befindet: <b>Verhandlung</b>. Lege eine <willpower>- oder <intellect>-Probe (3) ab. Falls die Probe gelingt, lege <name> ab.",
+                "text": "<rev> Bringe <name> neben dem Agendadeck ins Spiel.\nAls zusätzliche Kosten, um zu ermitteln oder zum Entdecken von Hinweisen eine Karte zu spielen bzw. eine Fähigkeit oder einen Effekt auszulösen, musst du 1 Ressource ausgeben.\n<action> Falls sich eine <t>Freimaurer</t>-Storyvorteilskarte an deinem Ort befindet: <b>Verhandlung</b>. Lege eine <willpower>- oder <intellect>-Probe (3) ab. Falls die Probe gelingt, lege <name> ab.",
                 "traits": "Mysterium. Schrecken.",
                 "type": "treachery"
             },
@@ -6490,7 +6490,7 @@
                 "illustration_scale": 0.8,
                 "illustrator": "Illus. Stefano Icardo",
                 "level": "None",
-                "text": "<rev> Lege eine <agility>-Probe (3) ab. Falls die Probe misslingt, bewegt sich der nächstgelegene <t>Verschwörer</t>-Gegner sofort zu deinem Ort und führt einen Angriff aus. Falls sich kein <t>Verschwörer</t>-Gegner im Spiel befindet, durchsuche das Begegnungsdeck und den Ablagestapel nach einem <t>Verschwörer</t>-Gegner und bringe ihn mit dir in einen Kampf verwickelt ins Spiel. Falls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit deiner Klasse übereinstimmt, kannst du keine Karten zu dieser Fertigkeitsprobe beitragen.",
+                "text": "<rev> Lege eine <agility>-Probe (3) ab. Falls die Probe misslingt, bewegt sich der nächstgelegene <t>Verschwörer</t>-Gegner sofort zu deinem Ort und führt einen Angriff durch. Falls sich kein <t>Verschwörer</t>-Gegner im Spiel befindet, durchsuche das Begegnungsdeck und den Ablagestapel nach einem <t>Verschwörer</t>-Gegner und bringe ihn mit dir in einen Kampf verwickelt ins Spiel. Falls eine <t>Gegenmaßnahme</t>-Verratskarte im Spiel ist, die mit deiner Klasse übereinstimmt, kannst du keine Karten zu dieser Fertigkeitsprobe beitragen.",
                 "traits": "Komplott.",
                 "type": "treachery"
             },
@@ -6726,7 +6726,7 @@
                 "illustrator": "Illus. David Franco",
                 "level": "None",
                 "shroud": "4",
-                "text": "<b>Nicht-Euklidisch</b> -- Nimm 1 Schaden oder Horror (wähle eins).\n<action>: <b>Bewege</b> dich an einen beliebigen enthüllten Ort. Nachdem deine Bewegung beendet wurde, darfst du deine kleine Ermittlerkarte in eine beliebige Orientierung drehen.",
+                "text": "<b>Nicht-Euklidisch</b> -- Nimm 1 Schaden oder Horror (wähle eins).\n<action>: <b>Bewegen</b>. Bewege dich an einen beliebigen enthüllten Ort. Nachdem deine Bewegung beendet wurde, darfst du deine kleine Ermittlerkarte in eine beliebige Orientierung rotieren.",
                 "traits": "R'lyeh.",
                 "type": "location",
                 "victory": "Sieg 1."
@@ -8270,7 +8270,7 @@
             "back": {
                 "name": "Unüberwindbar",
                 "index": "3b",
-                "text": "::: blockquote\nEs gibt jetzt kein Entkommen mehr. Cthulhus mit Schuppen bedeckte Klauen schlagen zu, zerfleischen dich brutal und hinterlassen mit ihrer unheimlichen Stimme tiefe Spuren in deinem Geist. Diese verfluchte Insel war einst sein Grab, doch nun soll sie deins werden.\n:::\n(<resolution><b>A1</b>)",
+                "text": "::: blockquote\nEs gibt jetzt kein Entkommen mehr. Cthulhus mit Schuppen bedeckte Klauen schlagen zu, zerfleischen dich brutal; seine unheimliche Stimme hinterlässt tiefe Spuren in deinem Geist. Diese verfluchte Insel war einst sein Grab, doch nun soll sie deins werden.\n:::\n(<resolution><b>A1</b>)",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -8494,7 +8494,7 @@
                 "illustration_scale": 1.8,
                 "illustrator": "Illus. Leo Chong",
                 "level": "None",
-                "text": "<rev> Falls dies die erste Kopie von <name> ist, die in dieser Runde gezogen wurde, drehe jede kleine Ermittlerkarte um 180°. Ansonsten erhält <name> Nachrüsten.",
+                "text": "<rev> Falls dies die erste Kopie von <name> ist, die in dieser Runde gezogen wurde, rotiere jede kleine Ermittlerkarte um 180°. Ansonsten erhält <name> Nachrüsten.",
                 "traits": "Paradox.",
                 "type": "treachery"
             },
